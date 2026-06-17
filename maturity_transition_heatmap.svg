@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="520" viewBox="0 0 920 520">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="74" y="42" font-family="Arial" font-size="24" font-weight="700">Top DARMM State Transitions</text>
+<line x1="74" y1="446" x2="846" y2="446" stroke="#5f6368"/>
+<line x1="74" y1="74" x2="74" y2="446" stroke="#5f6368"/>
+<rect x="74.0" y="74.0" width="32.9" height="372.0" fill="#2563eb"/>
+<text x="74.0" y="464" font-family="Arial" font-size="10" transform="rotate(35 74.0,464)">A/L2->B/L5</text>
+<rect x="112.9" y="127.1" width="32.9" height="318.9" fill="#2563eb"/>
+<text x="112.9" y="464" font-family="Arial" font-size="10" transform="rotate(35 112.9,464)">A/L1->A/L2</text>
+<rect x="151.8" y="127.1" width="32.9" height="318.9" fill="#2563eb"/>
+<text x="151.8" y="464" font-family="Arial" font-size="10" transform="rotate(35 151.8,464)">A/L1->C/L5</text>
+<rect x="190.7" y="180.3" width="32.9" height="265.7" fill="#2563eb"/>
+<text x="190.7" y="464" font-family="Arial" font-size="10" transform="rotate(35 190.7,464)">A/L2->A/L3</text>
+<rect x="229.6" y="233.4" width="32.9" height="212.6" fill="#2563eb"/>
+<text x="229.6" y="464" font-family="Arial" font-size="10" transform="rotate(35 229.6,464)">A/L1->A/L3</text>
+<rect x="268.5" y="286.6" width="32.9" height="159.4" fill="#2563eb"/>
+<text x="268.5" y="464" font-family="Arial" font-size="10" transform="rotate(35 268.5,464)">B/L1->C/L4</text>
+<rect x="307.4" y="286.6" width="32.9" height="159.4" fill="#2563eb"/>
+<text x="307.4" y="464" font-family="Arial" font-size="10" transform="rotate(35 307.4,464)">B/L2->C/L5</text>
+<rect x="346.3" y="286.6" width="32.9" height="159.4" fill="#2563eb"/>
+<text x="346.3" y="464" font-family="Arial" font-size="10" transform="rotate(35 346.3,464)">B/L2->D/L4</text>
+<rect x="385.2" y="286.6" width="32.9" height="159.4" fill="#2563eb"/>
+<text x="385.2" y="464" font-family="Arial" font-size="10" transform="rotate(35 385.2,464)">B/L2->D/L5</text>
+<rect x="424.1" y="286.6" width="32.9" height="159.4" fill="#2563eb"/>
+<text x="424.1" y="464" font-family="Arial" font-size="10" transform="rotate(35 424.1,464)">A/L2->B/L4</text>
+<rect x="463.0" y="286.6" width="32.9" height="159.4" fill="#2563eb"/>
+<text x="463.0" y="464" font-family="Arial" font-size="10" transform="rotate(35 463.0,464)">A/L2->C/L5</text>
+<rect x="501.9" y="286.6" width="32.9" height="159.4" fill="#2563eb"/>
+<text x="501.9" y="464" font-family="Arial" font-size="10" transform="rotate(35 501.9,464)">A/L2->A/L2</text>
+<rect x="540.8" y="339.7" width="32.9" height="106.3" fill="#2563eb"/>
+<text x="540.8" y="464" font-family="Arial" font-size="10" transform="rotate(35 540.8,464)">A/L2->A/L4</text>
+<rect x="579.7" y="339.7" width="32.9" height="106.3" fill="#2563eb"/>
+<text x="579.7" y="464" font-family="Arial" font-size="10" transform="rotate(35 579.7,464)">A/L2->A/L5</text>
+<rect x="618.6" y="339.7" width="32.9" height="106.3" fill="#2563eb"/>
+<text x="618.6" y="464" font-family="Arial" font-size="10" transform="rotate(35 618.6,464)">B/L1->D/L4</text>
+<rect x="657.5" y="339.7" width="32.9" height="106.3" fill="#2563eb"/>
+<text x="657.5" y="464" font-family="Arial" font-size="10" transform="rotate(35 657.5,464)">A/L1->A/L4</text>
+<rect x="696.4" y="339.7" width="32.9" height="106.3" fill="#2563eb"/>
+<text x="696.4" y="464" font-family="Arial" font-size="10" transform="rotate(35 696.4,464)">A/L1->B/L3</text>
+<rect x="735.3" y="339.7" width="32.9" height="106.3" fill="#2563eb"/>
+<text x="735.3" y="464" font-family="Arial" font-size="10" transform="rotate(35 735.3,464)">A/L1->B/L4</text>
+<rect x="774.2" y="339.7" width="32.9" height="106.3" fill="#2563eb"/>
+<text x="774.2" y="464" font-family="Arial" font-size="10" transform="rotate(35 774.2,464)">A/L5->A/L5</text>
+<rect x="813.1" y="339.7" width="32.9" height="106.3" fill="#2563eb"/>
+<text x="813.1" y="464" font-family="Arial" font-size="10" transform="rotate(35 813.1,464)">C/L4->C/L5</text>
+</svg>

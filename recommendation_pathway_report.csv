@@ -1,0 +1,517 @@
+category,state_before,state_after,outcome,project_count
+Visual Management,A/L2,A/L2,Failure,15
+Visual Management,A/L2,A/L2,Success,13
+Awareness Workshops,A/L1,A/L1,Success,11
+5S,A/L1,A/L2,Success,11
+Manual OEE Tracking,A/L3,A/L3,Failure,10
+Visual Management,A/L2,A/L3,Success,10
+Visual Management,B/L2,B/L2,Partial Success,9
+Awareness Workshops,A/L2,A/L3,Success,9
+Awareness Workshops,A/L1,A/L2,Success,9
+Awareness Workshops,A/L1,A/L1,Partial Success,8
+Spreadsheet Tracking,B/L3,B/L3,Partial Success,7
+Awareness Workshops,A/L1,A/L1,Failure,7
+Spreadsheet Tracking,B/L2,B/L2,Partial Success,7
+5S,B/L2,B/L3,Success,7
+Visual Management,A/L1,A/L1,Failure,7
+Manual OEE Tracking,B/L3,B/L3,Failure,7
+5S,A/L2,A/L2,Success,7
+5S,A/L2,A/L2,Failure,6
+Paper Checklists,A/L2,A/L3,Success,6
+Paper Checklists,A/L3,A/L3,Success,6
+Visual Management,B/L2,B/L3,Success,6
+Visual Management,A/L1,A/L2,Success,6
+Digital Inventory,A/L3,C/L5,Success,6
+5S,B/L1,B/L2,Success,6
+Spreadsheet Tracking,B/L2,B/L2,Success,6
+Visual Management,A/L1,A/L1,Partial Success,6
+Spreadsheet Tracking,B/L3,B/L3,Failure,5
+Manual OEE Tracking,A/L5,A/L5,Success,5
+5S,A/L2,A/L3,Success,5
+Manual OEE Tracking,A/L3,A/L5,Success,5
+Paper Checklists,A/L3,A/L4,Success,5
+Awareness Workshops,A/L2,A/L2,Success,5
+Paper Checklists,A/L3,A/L4,Failure,5
+5S,A/L1,A/L1,Partial Success,5
+Visual Management,A/L1,A/L1,Success,5
+Manual OEE Tracking,B/L3,B/L4,Success,5
+5S,A/L2,A/L4,Success,5
+Visual Management,B/L2,B/L2,Success,5
+Visual Management,A/L5,A/L5,Failure,5
+Visual Management,B/L2,B/L2,Failure,5
+Workforce Training,A/L4,B/L5,Partial Success,4
+Kaizen,A/L2,A/L3,Failure,4
+Kaizen,A/L2,A/L3,Success,4
+Kaizen,A/L3,A/L4,Success,4
+Awareness Workshops,A/L1,A/L2,Failure,4
+Awareness Workshops,A/L2,A/L3,Failure,4
+Workforce Training,A/L1,B/L2,Success,4
+Awareness Workshops,A/L5,A/L5,Failure,4
+Paper Checklists,A/L3,B/L4,Partial Success,4
+Visual Management,A/L2,A/L2,Partial Success,4
+5S,A/L2,A/L2,Partial Success,4
+Visual Management,B/L1,B/L1,Success,4
+Visual Management,A/L5,A/L5,Success,4
+Spreadsheet Tracking,B/L3,B/L3,Success,4
+Workforce Training,A/L1,A/L3,Success,4
+Workforce Training,A/L2,A/L3,Success,4
+5S,B/L2,B/L2,Success,4
+Paper Checklists,A/L2,A/L2,Failure,4
+Visual Management,A/L1,A/L2,Failure,4
+Manual OEE Tracking,A/L3,A/L4,Success,4
+Workforce Training,A/L1,B/L3,Success,4
+Paper Checklists,A/L2,A/L2,Partial Success,4
+Digital Defect Logs,B/L1,B/L2,Success,3
+Manual OEE Tracking,A/L5,A/L5,Partial Success,3
+Digital Inventory,B/L2,C/L3,Success,3
+Digital Defect Logs,B/L2,C/L3,Partial Success,3
+Digital Inventory,A/L2,B/L3,Partial Success,3
+Digital Inventory,A/L5,D/L5,Success,3
+Manual OEE Tracking,A/L4,A/L5,Success,3
+Manual OEE Tracking,A/L3,A/L5,Failure,3
+Kaizen,A/L3,A/L5,Success,3
+Manual OEE Tracking,A/L3,A/L3,Partial Success,3
+5S,A/L1,A/L1,Failure,3
+Manual OEE Tracking,B/L5,B/L5,Failure,3
+Paper Checklists,A/L1,A/L2,Success,3
+Workforce Training,C/L5,C/L5,Success,3
+Workforce Training,C/L4,D/L5,Success,3
+Workforce Training,B/L2,C/L3,Success,3
+Workforce Training,A/L5,C/L5,Success,3
+Workforce Training,A/L5,B/L5,Success,3
+Workforce Training,A/L2,B/L4,Success,3
+Workforce Training,A/L1,A/L2,Success,3
+Workforce Training,A/L1,A/L2,Failure,3
+Visual Management,B/L2,B/L3,Partial Success,3
+Visual Management,B/L1,B/L2,Partial Success,3
+Visual Management,A/L2,A/L3,Failure,3
+Visual Management,A/L1,A/L3,Success,3
+Visual Management,A/L1,A/L2,Partial Success,3
+DMAIC,C/L4,C/L5,Success,3
+Spreadsheet Tracking,B/L2,B/L3,Failure,3
+Paper Checklists,A/L3,B/L4,Success,3
+Paper Checklists,A/L3,A/L5,Partial Success,3
+Digital Checklists,B/L3,D/L4,Success,3
+Workforce Training,D/L5,D/L5,Success,3
+5S,B/L5,B/L5,Partial Success,3
+5S,B/L5,C/L5,Success,3
+5S,B/L1,B/L1,Partial Success,3
+5S,B/L1,B/L3,Success,3
+Awareness Workshops,A/L2,A/L2,Failure,3
+Awareness Workshops,A/L1,B/L3,Success,3
+Awareness Workshops,A/L1,A/L2,Partial Success,3
+5S,A/L1,A/L2,Partial Success,3
+5S,A/L1,A/L1,Success,3
+Kaizen,A/L3,A/L3,Partial Success,2
+5S,A/L2,A/L3,Failure,2
+5S,A/L2,A/L3,Partial Success,2
+Kaizen,A/L3,B/L4,Success,2
+Kaizen,A/L3,B/L5,Success,2
+Kaizen,A/L5,B/L5,Partial Success,2
+Workforce Training,A/L1,A/L1,Partial Success,2
+Kaizen,B/L2,B/L3,Partial Success,2
+Paper Checklists,A/L5,A/L5,Success,2
+Kaizen,B/L2,B/L3,Success,2
+5S,A/L2,B/L3,Success,2
+5S,A/L2,B/L5,Success,2
+Kaizen,B/L2,C/L5,Success,2
+Kaizen,B/L3,B/L3,Success,2
+Kaizen,B/L3,C/L5,Failure,2
+Visual Management,A/L5,B/L5,Failure,2
+Workforce Training,A/L2,A/L2,Failure,2
+Workforce Training,A/L2,A/L2,Partial Success,2
+Manual OEE Tracking,A/L3,A/L3,Success,2
+Workforce Training,A/L2,A/L2,Success,2
+Workforce Training,A/L2,A/L3,Failure,2
+Kaizen,A/L2,A/L5,Success,2
+Kaizen,A/L2,A/L4,Success,2
+DMAIC,B/L3,B/L4,Success,2
+Workforce Training,A/L2,A/L3,Partial Success,2
+Workforce Training,A/L2,A/L4,Success,2
+Kaizen,A/L2,A/L2,Failure,2
+Digital Inventory,B/L3,D/L4,Success,2
+Digital Inventory,B/L3,C/L5,Failure,2
+Digital Inventory,B/L2,D/L4,Success,2
+Workforce Training,A/L2,B/L5,Success,2
+Workforce Training,A/L3,A/L3,Partial Success,2
+DMAIC,B/L3,B/L5,Success,2
+DMAIC,B/L1,C/L3,Failure,2
+Visual Management,A/L5,A/L5,Partial Success,2
+Paper Checklists,A/L5,A/L5,Failure,2
+Paper Checklists,A/L2,A/L3,Partial Success,2
+5S,B/L2,B/L2,Failure,2
+5S,B/L2,B/L3,Failure,2
+Paper Checklists,A/L1,A/L4,Success,2
+Awareness Workshops,A/L2,A/L2,Partial Success,2
+Spreadsheet Tracking,B/L2,C/L3,Success,2
+Paper Checklists,A/L2,A/L2,Success,2
+Paper Checklists,A/L2,A/L4,Failure,2
+Manual OEE Tracking,A/L3,A/L4,Partial Success,2
+Paper Checklists,A/L3,A/L3,Failure,2
+Awareness Workshops,A/L1,B/L2,Success,2
+5S,B/L2,B/L4,Success,2
+Paper Checklists,A/L5,C/L5,Partial Success,2
+Paper Checklists,A/L3,B/L5,Failure,2
+Spreadsheet Tracking,B/L5,B/L5,Failure,2
+Visual Management,A/L1,A/L3,Partial Success,2
+Manual OEE Tracking,B/L3,C/L4,Success,2
+Manual OEE Tracking,B/L3,B/L4,Partial Success,2
+Manual OEE Tracking,B/L3,B/L4,Failure,2
+Awareness Workshops,A/L4,A/L4,Success,2
+Visual Management,A/L1,B/L3,Partial Success,2
+Spreadsheet Tracking,B/L2,C/L2,Success,2
+5S,B/L1,B/L2,Failure,2
+5S,B/L1,B/L1,Success,2
+Visual Management,A/L2,A/L3,Partial Success,2
+Spreadsheet Tracking,B/L2,B/L3,Partial Success,2
+Visual Management,A/L2,A/L4,Partial Success,2
+Visual Management,A/L4,A/L5,Partial Success,2
+Visual Management,A/L4,A/L5,Success,2
+Workforce Training,A/L3,B/L4,Partial Success,2
+Awareness Workshops,A/L5,B/L5,Success,2
+Manual OEE Tracking,A/L3,A/L5,Partial Success,2
+Workforce Training,A/L3,A/L5,Success,2
+DMAIC,B/L4,D/L5,Partial Success,2
+Workforce Training,A/L1,A/L3,Failure,2
+Digital Checklists,C/L2,D/L3,Success,2
+Workforce Training,B/L5,C/L5,Success,2
+Workforce Training,C/L2,C/L2,Success,2
+Digital Defect Logs,B/L3,C/L3,Success,2
+Digital Inventory,A/L2,A/L3,Failure,2
+5S,A/L1,A/L3,Partial Success,2
+Data Analytics,B/L3,D/L4,Success,2
+5S,A/L1,A/L3,Success,2
+Digital Inventory,A/L2,B/L4,Success,2
+Digital Inventory,A/L2,B/L5,Success,2
+Workforce Training,C/L4,C/L4,Success,2
+Digital Defect Logs,B/L3,C/L5,Partial Success,2
+Data Analytics,B/L3,B/L3,Failure,2
+DMAIC,B/L3,D/L5,Success,2
+DMAIC,C/L4,D/L5,Partial Success,2
+Workforce Training,B/L4,C/L5,Success,2
+Digital Inventory,A/L3,B/L5,Partial Success,2
+Workforce Training,B/L2,C/L4,Failure,2
+Digital Inventory,A/L3,C/L5,Failure,2
+Digital Checklists,C/L5,D/L5,Success,2
+Workforce Training,D/L5,D/L5,Failure,2
+Workforce Training,D/L4,D/L4,Partial Success,2
+Digital Inventory,A/L3,B/L5,Success,2
+Workforce Training,A/L3,B/L5,Partial Success,2
+Workforce Training,B/L5,C/L5,Partial Success,2
+Workforce Training,C/L5,C/L5,Failure,2
+Workforce Training,B/L2,B/L3,Success,2
+Digital Inventory,A/L3,B/L4,Success,2
+Workforce Training,B/L3,D/L5,Success,1
+5S,B/L1,C/L3,Failure,1
+5S,B/L2,B/L3,Partial Success,1
+Workforce Training,B/L5,B/L5,Success,1
+Workforce Training,B/L2,D/L5,Success,1
+Workforce Training,B/L5,B/L5,Failure,1
+5S,B/L2,B/L2,Partial Success,1
+Visual Management,A/L1,B/L3,Success,1
+Workforce Training,B/L4,D/L5,Success,1
+Workforce Training,B/L4,B/L4,Success,1
+5S,B/L1,C/L3,Success,1
+Visual Management,A/L1,A/L3,Failure,1
+Workforce Training,B/L4,D/L4,Failure,1
+Workforce Training,B/L4,D/L5,Partial Success,1
+Workforce Training,B/L4,B/L5,Success,1
+5S,B/L1,C/L2,Partial Success,1
+Workforce Training,B/L4,D/L5,Failure,1
+Visual Management,A/L1,A/L4,Success,1
+Visual Management,A/L1,B/L2,Failure,1
+Workforce Training,B/L3,C/L3,Partial Success,1
+Visual Management,A/L1,B/L2,Success,1
+Visual Management,A/L1,B/L3,Failure,1
+Workforce Training,B/L3,D/L4,Success,1
+5S,B/L1,B/L2,Partial Success,1
+Supply Chain Digitization,B/L4,D/L5,Success,1
+Supply Chain Digitization,C/L5,D/L5,Partial Success,1
+Spreadsheet Tracking,B/L5,B/L5,Success,1
+Workforce Training,D/L5,D/L5,Partial Success,1
+Spreadsheet Tracking,B/L2,B/L3,Success,1
+5S,B/L2,C/L3,Partial Success,1
+5S,B/L2,C/L3,Failure,1
+Workforce Training,C/L5,C/L5,Partial Success,1
+Spreadsheet Tracking,B/L3,B/L4,Failure,1
+Spreadsheet Tracking,B/L3,B/L4,Partial Success,1
+Spreadsheet Tracking,B/L3,B/L4,Success,1
+Spreadsheet Tracking,B/L3,C/L3,Success,1
+5S,A/L1,A/L2,Failure,1
+Spreadsheet Tracking,B/L3,C/L4,Success,1
+Spreadsheet Tracking,B/L3,C/L5,Failure,1
+Spreadsheet Tracking,B/L3,C/L5,Partial Success,1
+Spreadsheet Tracking,B/L5,B/L5,Partial Success,1
+Spreadsheet Tracking,B/L5,C/L5,Partial Success,1
+Workforce Training,B/L5,D/L5,Failure,1
+Supply Chain Digitization,B/L3,C/L4,Partial Success,1
+Workforce Training,C/L3,D/L5,Success,1
+Supply Chain Digitization,B/L3,C/L4,Success,1
+Workforce Training,C/L3,D/L5,Partial Success,1
+Supply Chain Digitization,B/L3,D/L4,Success,1
+Supply Chain Digitization,B/L4,B/L5,Failure,1
+Workforce Training,C/L3,D/L4,Partial Success,1
+Supply Chain Digitization,B/L4,C/L5,Partial Success,1
+Supply Chain Digitization,B/L4,D/L5,Failure,1
+Visual Management,A/L2,A/L5,Partial Success,1
+Supply Chain Digitization,B/L5,C/L5,Partial Success,1
+Supply Chain Digitization,C/L4,D/L5,Partial Success,1
+Workforce Training,C/L3,C/L3,Success,1
+Workforce Training,C/L2,D/L3,Success,1
+Visual Management,A/L2,A/L4,Success,1
+Workforce Training,A/L3,B/L3,Partial Success,1
+Visual Management,A/L2,B/L3,Failure,1
+Visual Management,A/L2,B/L4,Failure,1
+Workforce Training,A/L4,A/L5,Success,1
+5S,A/L1,A/L4,Success,1
+Workforce Training,A/L5,A/L5,Failure,1
+Workforce Training,A/L5,A/L5,Partial Success,1
+Workforce Training,A/L5,A/L5,Success,1
+Workforce Training,A/L5,B/L5,Failure,1
+Workforce Training,A/L1,B/L4,Partial Success,1
+Workforce Training,A/L5,B/L5,Partial Success,1
+5S,A/L2,A/L4,Failure,1
+Workforce Training,A/L1,A/L3,Partial Success,1
+Workforce Training,A/L5,C/L5,Failure,1
+Workforce Training,A/L5,C/L5,Partial Success,1
+5S,B/L2,C/L3,Success,1
+5S,A/L2,A/L4,Partial Success,1
+5S,A/L2,A/L5,Partial Success,1
+Workforce Training,A/L4,A/L5,Failure,1
+5S,A/L1,B/L3,Failure,1
+Workforce Training,A/L2,A/L4,Partial Success,1
+Workforce Training,A/L3,B/L5,Failure,1
+Workforce Training,A/L3,A/L5,Partial Success,1
+Workforce Training,A/L3,A/L4,Success,1
+Workforce Training,A/L3,A/L4,Partial Success,1
+Workforce Training,A/L3,A/L4,Failure,1
+Workforce Training,A/L3,A/L3,Failure,1
+Workforce Training,A/L2,C/L5,Success,1
+Workforce Training,A/L2,B/L5,Partial Success,1
+Workforce Training,A/L3,C/L5,Partial Success,1
+5S,A/L1,B/L2,Failure,1
+Workforce Training,A/L2,B/L3,Failure,1
+Workforce Training,A/L2,B/L2,Failure,1
+Workforce Training,A/L3,B/L5,Success,1
+Workforce Training,A/L2,A/L5,Success,1
+Workforce Training,A/L3,C/L5,Failure,1
+Visual Management,B/L5,C/L5,Success,1
+Visual Management,B/L5,C/L5,Partial Success,1
+Visual Management,B/L5,B/L5,Success,1
+Workforce Training,B/L2,B/L2,Success,1
+Visual Management,A/L5,C/L5,Partial Success,1
+Visual Management,A/L5,C/L5,Failure,1
+Workforce Training,B/L1,C/L3,Success,1
+Workforce Training,B/L1,D/L4,Partial Success,1
+5S,A/L5,A/L5,Success,1
+Workforce Training,B/L2,B/L2,Partial Success,1
+5S,A/L5,B/L5,Success,1
+5S,A/L5,A/L5,Partial Success,1
+Visual Management,A/L4,B/L5,Success,1
+Workforce Training,A/L3,B/L3,Failure,1
+Visual Management,A/L4,B/L4,Partial Success,1
+Workforce Training,B/L2,C/L5,Partial Success,1
+Visual Management,A/L4,A/L4,Success,1
+Visual Management,A/L4,A/L4,Failure,1
+Visual Management,B/L1,B/L1,Partial Success,1
+Visual Management,B/L1,B/L2,Failure,1
+Visual Management,B/L2,C/L5,Success,1
+Visual Management,B/L2,B/L3,Failure,1
+Visual Management,B/L2,C/L5,Partial Success,1
+Workforce Training,A/L5,D/L5,Success,1
+Workforce Training,B/L1,B/L2,Partial Success,1
+Visual Management,B/L2,C/L4,Success,1
+Visual Management,B/L2,B/L4,Success,1
+Workforce Training,B/L1,B/L2,Success,1
+5S,A/L4,A/L5,Failure,1
+Workforce Training,B/L1,C/L2,Partial Success,1
+5S,A/L4,A/L5,Success,1
+Workforce Training,B/L1,B/L3,Success,1
+5S,A/L4,B/L4,Partial Success,1
+Visual Management,B/L1,C/L4,Partial Success,1
+Visual Management,B/L1,B/L3,Partial Success,1
+5S,A/L4,B/L5,Partial Success,1
+Workforce Training,B/L2,B/L4,Success,1
+Awareness Workshops,A/L1,A/L3,Success,1
+5S,B/L2,C/L4,Success,1
+DMAIC,B/L3,C/L4,Partial Success,1
+Digital Inventory,A/L3,D/L5,Success,1
+Digital Inventory,A/L3,D/L5,Partial Success,1
+DMAIC,B/L3,D/L4,Failure,1
+Digital Inventory,A/L3,C/L5,Partial Success,1
+Digital Inventory,A/L3,B/L5,Failure,1
+Digital Inventory,A/L3,B/L4,Partial Success,1
+Digital Inventory,A/L3,B/L3,Partial Success,1
+Digital Inventory,A/L3,B/L3,Failure,1
+Digital Inventory,A/L3,A/L5,Partial Success,1
+Digital Inventory,A/L3,A/L5,Failure,1
+Digital Inventory,A/L3,A/L3,Success,1
+Digital Inventory,A/L3,A/L3,Failure,1
+Digital Inventory,A/L2,D/L5,Success,1
+Digital Inventory,A/L2,C/L5,Success,1
+Digital Inventory,A/L2,B/L5,Failure,1
+Digital Inventory,A/L2,B/L3,Success,1
+DMAIC,B/L3,D/L5,Partial Success,1
+Digital Inventory,A/L2,B/L2,Success,1
+Digital Inventory,A/L2,A/L5,Partial Success,1
+Digital Inventory,A/L5,B/L5,Success,1
+Digital Inventory,B/L2,C/L3,Failure,1
+Digital Inventory,A/L2,A/L3,Success,1
+Digital Inventory,B/L2,C/L3,Partial Success,1
+DMAIC,B/L1,C/L3,Success,1
+Kaizen,A/L3,A/L4,Partial Success,1
+Kaizen,A/L3,A/L4,Failure,1
+Kaizen,A/L2,B/L5,Success,1
+Kaizen,A/L2,B/L5,Partial Success,1
+Kaizen,A/L2,B/L4,Success,1
+Kaizen,A/L2,A/L3,Partial Success,1
+DMAIC,B/L3,B/L5,Partial Success,1
+Kaizen,A/L2,A/L2,Success,1
+Kaizen,A/L2,A/L2,Partial Success,1
+Digital Inventory,B/L3,D/L5,Success,1
+Digital Inventory,B/L3,D/L4,Partial Success,1
+Digital Inventory,B/L3,C/L3,Success,1
+Digital Inventory,B/L2,D/L5,Failure,1
+Digital Inventory,B/L2,D/L3,Success,1
+Digital Inventory,B/L2,C/L5,Success,1
+Digital Inventory,B/L2,C/L5,Partial Success,1
+Digital Inventory,B/L2,C/L5,Failure,1
+Digital Inventory,B/L2,C/L4,Success,1
+Digital Inventory,A/L2,A/L4,Failure,1
+Digital Inventory,A/L2,A/L2,Partial Success,1
+Spreadsheet Tracking,B/L1,C/L2,Success,1
+Digital Checklists,B/L3,C/L5,Success,1
+Digital Checklists,B/L3,C/L4,Success,1
+Digital Checklists,B/L3,C/L4,Partial Success,1
+Digital Checklists,B/L3,B/L5,Failure,1
+Data Analytics,C/L4,C/L4,Partial Success,1
+Data Analytics,B/L5,B/L5,Failure,1
+Data Analytics,B/L4,C/L5,Success,1
+Data Analytics,B/L4,C/L5,Failure,1
+Data Analytics,B/L4,C/L4,Success,1
+Data Analytics,B/L3,D/L5,Partial Success,1
+Data Analytics,B/L3,C/L4,Failure,1
+Data Analytics,B/L3,C/L3,Success,1
+Data Analytics,B/L3,B/L4,Failure,1
+DMAIC,C/L5,D/L5,Success,1
+DMAIC,B/L4,C/L5,Success,1
+DMAIC,C/L4,C/L5,Partial Success,1
+DMAIC,C/L3,C/L4,Failure,1
+DMAIC,C/L2,D/L4,Success,1
+DMAIC,C/L2,D/L4,Partial Success,1
+DMAIC,B/L5,C/L5,Success,1
+Digital Checklists,B/L3,C/L5,Failure,1
+DMAIC,B/L4,B/L4,Partial Success,1
+Digital Defect Logs,B/L3,D/L4,Partial Success,1
+Digital Checklists,B/L3,D/L5,Success,1
+Digital Defect Logs,B/L3,C/L4,Success,1
+Digital Defect Logs,B/L3,B/L4,Partial Success,1
+Digital Defect Logs,B/L3,B/L3,Partial Success,1
+Digital Defect Logs,B/L2,D/L5,Success,1
+Digital Defect Logs,B/L2,C/L5,Partial Success,1
+Digital Defect Logs,B/L2,C/L4,Success,1
+Digital Defect Logs,B/L2,C/L4,Partial Success,1
+Digital Defect Logs,B/L2,C/L3,Failure,1
+Digital Defect Logs,B/L2,C/L2,Success,1
+Digital Defect Logs,B/L2,B/L3,Success,1
+Digital Defect Logs,B/L2,B/L2,Failure,1
+DMAIC,B/L4,B/L4,Failure,1
+Digital Checklists,C/L5,C/L5,Partial Success,1
+Digital Checklists,C/L3,D/L5,Partial Success,1
+Digital Checklists,C/L3,C/L4,Success,1
+Digital Checklists,C/L3,C/L4,Failure,1
+Digital Checklists,C/L2,C/L2,Failure,1
+Digital Checklists,B/L5,C/L5,Success,1
+Digital Checklists,B/L5,C/L5,Partial Success,1
+Kaizen,A/L3,A/L5,Failure,1
+DMAIC,B/L1,C/L3,Partial Success,1
+Kaizen,A/L3,B/L4,Partial Success,1
+Paper Checklists,A/L2,B/L5,Failure,1
+Paper Checklists,A/L2,B/L3,Partial Success,1
+Paper Checklists,A/L2,A/L5,Success,1
+Paper Checklists,A/L2,A/L4,Success,1
+Paper Checklists,A/L1,B/L3,Success,1
+Paper Checklists,A/L1,B/L3,Partial Success,1
+Paper Checklists,A/L1,A/L3,Partial Success,1
+Paper Checklists,A/L1,A/L3,Failure,1
+Awareness Workshops,A/L2,A/L3,Partial Success,1
+Paper Checklists,A/L1,A/L2,Failure,1
+Awareness Workshops,A/L2,B/L2,Partial Success,1
+Manual OEE Tracking,B/L3,D/L5,Failure,1
+Manual OEE Tracking,B/L3,D/L4,Success,1
+Manual OEE Tracking,B/L3,C/L5,Failure,1
+Manual OEE Tracking,B/L3,C/L3,Partial Success,1
+Manual OEE Tracking,B/L3,B/L5,Success,1
+Awareness Workshops,A/L2,B/L3,Failure,1
+Manual OEE Tracking,B/L3,B/L3,Partial Success,1
+Manual OEE Tracking,B/L1,B/L1,Partial Success,1
+Manual OEE Tracking,A/L5,C/L5,Success,1
+Paper Checklists,A/L2,B/L4,Partial Success,1
+Paper Checklists,A/L3,A/L3,Partial Success,1
+Kaizen,A/L3,C/L5,Partial Success,1
+DMAIC,B/L4,D/L5,Success,1
+Spreadsheet Tracking,B/L1,B/L3,Success,1
+Spreadsheet Tracking,B/L1,B/L2,Success,1
+Spreadsheet Tracking,B/L1,B/L1,Success,1
+Process Automation,C/L2,C/L2,Failure,1
+Process Automation,B/L5,B/L5,Failure,1
+Process Automation,B/L4,D/L5,Partial Success,1
+Predictive Quality Analytics,C/L4,D/L5,Partial Success,1
+Paper Checklists,A/L5,D/L5,Success,1
+Paper Checklists,A/L5,C/L5,Failure,1
+Paper Checklists,A/L5,B/L5,Success,1
+Paper Checklists,A/L4,B/L5,Success,1
+Paper Checklists,A/L4,B/L5,Failure,1
+Paper Checklists,A/L4,B/L4,Success,1
+Paper Checklists,A/L4,B/L4,Partial Success,1
+Paper Checklists,A/L4,A/L5,Success,1
+Paper Checklists,A/L4,A/L4,Failure,1
+Paper Checklists,A/L3,B/L5,Partial Success,1
+5S,B/L5,C/L5,Failure,1
+5S,B/L5,D/L5,Success,1
+Manual OEE Tracking,A/L5,B/L5,Success,1
+Manual OEE Tracking,A/L5,B/L5,Partial Success,1
+Awareness Workshops,A/L4,A/L5,Failure,1
+Awareness Workshops,A/L4,A/L5,Success,1
+Kaizen,B/L3,C/L4,Failure,1
+Kaizen,B/L3,B/L5,Success,1
+Kaizen,B/L3,B/L4,Success,1
+Kaizen,B/L3,B/L4,Failure,1
+Kaizen,B/L3,B/L3,Partial Success,1
+Kaizen,B/L3,B/L3,Failure,1
+Kaizen,B/L2,C/L4,Success,1
+Kaizen,B/L2,C/L4,Partial Success,1
+Kaizen,B/L2,C/L3,Failure,1
+Kaizen,B/L2,B/L4,Partial Success,1
+Kaizen,B/L2,B/L4,Failure,1
+Kaizen,B/L2,B/L3,Failure,1
+Kaizen,B/L2,B/L2,Success,1
+Kaizen,B/L1,B/L3,Success,1
+Kaizen,A/L5,D/L5,Partial Success,1
+Kaizen,A/L5,C/L5,Success,1
+Kaizen,A/L5,C/L5,Partial Success,1
+Kaizen,A/L5,B/L5,Success,1
+Kaizen,A/L4,B/L5,Success,1
+Kaizen,B/L3,D/L4,Partial Success,1
+Kaizen,B/L3,D/L4,Success,1
+Kaizen,B/L3,D/L5,Failure,1
+Manual OEE Tracking,A/L3,B/L4,Success,1
+Manual OEE Tracking,A/L4,B/L5,Success,1
+Awareness Workshops,A/L5,A/L5,Success,1
+Manual OEE Tracking,A/L4,A/L5,Failure,1
+Manual OEE Tracking,A/L4,A/L4,Success,1
+Manual OEE Tracking,A/L4,A/L4,Failure,1
+Manual OEE Tracking,A/L3,B/L5,Success,1
+Manual OEE Tracking,A/L3,B/L5,Partial Success,1
+Awareness Workshops,A/L5,B/L5,Failure,1
+Manual OEE Tracking,A/L3,B/L4,Failure,1
+Kaizen,B/L3,D/L5,Success,1
+Manual OEE Tracking,A/L3,B/L3,Success,1
+Manual OEE Tracking,A/L3,B/L3,Failure,1
+Awareness Workshops,A/L5,C/L5,Failure,1
+DMAIC,B/L1,B/L3,Partial Success,1
+Manual OEE Tracking,A/L3,A/L4,Failure,1
+DMAIC,B/L1,B/L4,Success,1
+Kaizen,B/L5,D/L5,Failure,1
+Kaizen,B/L5,C/L5,Success,1
+Manual OEE Tracking,A/L3,B/L5,Failure,1

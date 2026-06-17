@@ -1,0 +1,18 @@
+{
+  "num_msmes": 100,
+  "horizon_months": 12,
+  "seed": 42,
+  "recommendations_per_month": 4,
+  "recommendation_library_size": 80,
+  "output_dir": "/Users/abelissac/Downloads/New Folder With Items/darmm-engine/darmm_abs_simulator/outputs",
+  "scenario": "baseline",
+  "monte_carlo_runs": 1,
+  "target_maturity": 75.0,
+  "save_outputs": true,
+  "generate_plots": true,
+  "sensitivity_samples": 7,
+  "monthly_capacity_refresh": 0.35,
+  "monthly_budget_refresh": 0.03,
+  "max_maturity": 100.0,
+  "metadata": {}
+}

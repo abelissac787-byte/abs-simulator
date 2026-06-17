@@ -1,0 +1,1002 @@
+agent_id,month_started,month_completed,recommendation_id,category,digital_before,lss_before,state_before,cost,expected_digital_gain,expected_lss_gain,utility_score,adoption_probability,project_success_probability,status,outcome,realized_digital_gain,realized_lss_gain,digital_after,lss_after,state_after,state_changed,digital_transitions,lss_transitions
+2,1,2,REC-0025,Visual Management,A,L2,A/L2,578.74,0.023,0.409,0.8253,0.6137,0.4367,completed,Failure,0.0015,0.027,A,L2,A/L2,False,0,0
+4,1,2,REC-0025,Visual Management,B,L2,B/L2,498.04,0.023,0.409,0.8513,0.6073,0.482,completed,Partial Success,0.0082,0.1465,B,L2,B/L2,False,0,0
+5,1,2,REC-0049,Awareness Workshops,A,L1,A/L1,1220.0,0.45,0.516,0.8779,0.6437,0.4835,completed,Failure,0.0296,0.034,A,L1,A/L1,False,0,0
+7,1,2,REC-0025,Visual Management,B,L2,B/L2,606.64,0.023,0.409,0.8814,0.6783,0.5416,completed,Success,0.0202,0.3588,B,L2,B/L2,False,0,0
+8,1,2,REC-0032,Spreadsheet Tracking,B,L2,B/L2,3247.18,0.416,0.185,0.7746,0.8802,0.7216,completed,Partial Success,0.1579,0.0702,B,L2,B/L2,False,0,0
+9,1,2,REC-0048,Visual Management,A,L1,A/L1,1138.93,0.092,0.702,0.864,0.8344,0.4778,completed,Partial Success,0.0344,0.2626,A,L1,A/L1,False,0,0
+9,1,2,REC-0001,5S,A,L1,A/L1,2603.25,0.053,0.972,0.7612,0.7172,0.4553,completed,Partial Success,0.0198,0.3636,A,L1,A/L1,False,0,0
+11,1,2,REC-0025,Visual Management,A,L2,A/L2,590.22,0.023,0.409,0.8212,0.5926,0.3891,completed,Failure,0.0014,0.0258,A,L2,A/L2,False,0,0
+14,1,2,REC-0032,Spreadsheet Tracking,B,L3,B/L3,3471.13,0.416,0.185,0.7445,0.8721,0.6024,completed,Partial Success,0.1543,0.0686,B,L3,B/L3,False,0,0
+20,1,2,REC-0003,Awareness Workshops,A,L5,A/L5,1076.08,0.403,0.503,0.8257,0.6491,0.4078,completed,Failure,0.0279,0.0348,A,L5,A/L5,False,0,0
+20,1,2,REC-0025,Visual Management,A,L5,A/L5,611.06,0.023,0.409,0.803,0.6187,0.4066,completed,Failure,0.0016,0.0283,A,L5,A/L5,False,0,0
+21,1,2,REC-0001,5S,B,L2,B/L2,2627.53,0.053,0.972,0.9143,0.9083,0.6131,completed,Success,0.044,0.8072,B,L2,B/L2,False,0,0
+21,1,2,REC-0048,Visual Management,B,L2,B/L2,1149.55,0.092,0.702,0.8232,0.8282,0.6,completed,Partial Success,0.0344,0.2623,B,L3,B/L3,True,0,1
+22,1,2,REC-0048,Visual Management,A,L2,A/L2,1198.04,0.092,0.702,0.8265,0.642,0.3279,completed,Partial Success,0.0317,0.2421,A,L2,A/L2,False,0,0
+22,1,2,REC-0001,5S,A,L2,A/L2,2738.38,0.053,0.972,0.8318,0.6124,0.3114,completed,Failure,0.0032,0.0596,A,L2,A/L2,False,0,0
+26,1,2,REC-0003,Awareness Workshops,A,L1,A/L1,952.63,0.403,0.503,0.7713,0.7532,0.4938,completed,Failure,0.0255,0.0318,A,L1,A/L1,False,0,0
+28,1,2,REC-0001,5S,A,L1,A/L1,2803.91,0.053,0.972,0.8475,1.0,0.6551,completed,Success,0.0462,0.8476,A,L2,A/L2,True,0,1
+28,1,2,REC-0049,Awareness Workshops,A,L1,A/L1,1214.04,0.45,0.516,0.7515,0.8645,0.6282,completed,Success,0.3924,0.45,A,L2,A/L2,False,0,0
+29,1,2,REC-0003,Awareness Workshops,A,L1,A/L1,912.82,0.403,0.503,0.869,0.6284,0.4304,completed,Success,0.3189,0.398,A,L1,A/L1,False,0,0
+30,1,2,REC-0048,Visual Management,B,L1,B/L1,1244.06,0.092,0.702,0.8251,0.9488,0.5593,completed,Success,0.0781,0.5958,B,L1,B/L1,False,0,0
+30,1,2,REC-0001,5S,B,L1,B/L1,2843.56,0.053,0.972,0.8506,0.9434,0.5448,completed,Success,0.045,0.825,B,L2,B/L2,True,0,1
+30,1,2,REC-0025,Visual Management,B,L1,B/L1,620.59,0.023,0.409,0.7728,0.8499,0.5396,completed,Partial Success,0.0088,0.1562,B,L2,B/L2,False,0,0
+31,1,2,REC-0048,Visual Management,B,L2,B/L2,1120.17,0.092,0.702,0.8646,0.6073,0.4553,completed,Partial Success,0.0334,0.2548,B,L2,B/L2,False,0,0
+33,1,2,REC-0001,5S,A,L2,A/L2,2740.8,0.053,0.972,0.7688,0.7384,0.471,completed,Failure,0.0034,0.0615,A,L2,A/L2,False,0,0
+33,1,2,REC-0048,Visual Management,A,L2,A/L2,1199.11,0.092,0.702,0.8655,0.7873,0.4608,completed,Success,0.0727,0.555,A,L2,A/L2,False,0,0
+36,1,2,REC-0001,5S,A,L1,A/L1,2341.1,0.053,0.972,0.8797,0.9093,0.572,completed,Success,0.0439,0.8046,A,L1,A/L1,False,0,0
+37,1,2,REC-0049,Awareness Workshops,A,L1,A/L1,965.66,0.45,0.516,0.7374,0.8566,0.5518,completed,Success,0.3724,0.4271,A,L1,A/L1,False,0,0
+44,1,2,REC-0003,Awareness Workshops,A,L2,A/L2,986.52,0.403,0.503,0.844,0.8134,0.4514,completed,Failure,0.0275,0.0343,A,L2,A/L2,False,0,0
+46,1,2,REC-0048,Visual Management,B,L2,B/L2,1170.08,0.092,0.702,0.8463,1.0,0.6616,completed,Success,0.0814,0.6212,B,L2,B/L2,False,0,0
+47,1,2,REC-0048,Visual Management,A,L2,A/L2,1155.57,0.092,0.702,0.8729,0.9975,0.6153,completed,Success,0.0763,0.5823,A,L2,A/L2,False,0,0
+48,1,2,REC-0001,5S,A,L2,A/L2,2439.01,0.053,0.972,0.7882,0.7044,0.5128,completed,Success,0.0428,0.7858,A,L2,A/L2,False,0,0
+50,1,2,REC-0003,Awareness Workshops,A,L1,A/L1,1035.66,0.403,0.503,0.8374,0.605,0.3487,completed,Failure,0.0248,0.0309,A,L1,A/L1,False,0,0
+51,1,2,REC-0001,5S,A,L1,A/L1,2344.34,0.053,0.972,0.8879,0.6745,0.5068,completed,Success,0.0421,0.7722,A,L2,A/L2,True,0,1
+52,1,2,REC-0025,Visual Management,A,L1,A/L1,493.63,0.023,0.409,0.8075,0.9718,0.6831,completed,Success,0.0199,0.3537,A,L1,A/L1,False,0,0
+52,1,2,REC-0049,Awareness Workshops,A,L1,A/L1,979.32,0.45,0.516,0.764,0.9043,0.662,completed,Partial Success,0.1751,0.2008,A,L1,A/L1,False,0,0
+52,1,2,REC-0003,Awareness Workshops,A,L1,A/L1,869.29,0.403,0.503,0.8612,0.9679,0.6455,completed,Partial Success,0.1568,0.1958,A,L1,A/L1,False,0,0
+53,1,2,REC-0048,Visual Management,B,L2,B/L2,1192.38,0.092,0.702,0.8298,0.9106,0.5742,completed,Success,0.075,0.5723,B,L2,B/L2,False,0,0
+54,1,2,REC-0048,Visual Management,B,L1,B/L1,1063.53,0.092,0.702,0.8582,0.6286,0.4429,completed,Success,0.0766,0.5845,B,L1,B/L1,False,0,0
+59,1,2,REC-0025,Visual Management,A,L1,A/L1,621.83,0.023,0.409,0.8146,0.6197,0.3722,completed,Partial Success,0.0085,0.1509,A,L1,A/L1,False,0,0
+61,1,2,REC-0001,5S,B,L1,B/L1,2395.31,0.053,0.972,0.8616,0.6527,0.4007,completed,Success,0.0425,0.7785,B,L1,B/L1,False,0,0
+64,1,2,REC-0025,Visual Management,B,L2,B/L2,581.22,0.023,0.409,0.7704,0.7507,0.5891,completed,Partial Success,0.0085,0.1519,B,L2,B/L2,False,0,0
+64,1,2,REC-0032,Spreadsheet Tracking,B,L2,B/L2,3460.62,0.416,0.185,0.774,0.7357,0.5751,completed,Success,0.3433,0.1527,B,L2,B/L2,False,0,0
+71,1,2,REC-0003,Awareness Workshops,A,L1,A/L1,1013.89,0.403,0.503,0.7731,0.7236,0.4933,completed,Success,0.3183,0.3972,A,L1,A/L1,False,0,0
+72,1,2,REC-0048,Visual Management,A,L2,A/L2,1117.69,0.092,0.702,0.81,0.8129,0.5122,completed,Success,0.0754,0.5753,A,L2,A/L2,False,0,0
+74,1,2,REC-0048,Visual Management,A,L2,A/L2,1246.89,0.092,0.702,0.8305,0.6523,0.3274,completed,Partial Success,0.0316,0.241,A,L2,A/L2,False,0,0
+74,1,2,REC-0001,5S,A,L2,A/L2,2850.03,0.053,0.972,0.838,0.6399,0.3185,completed,Success,0.0404,0.7415,A,L3,A/L3,True,0,1
+75,1,2,REC-0003,Awareness Workshops,A,L1,A/L1,999.9,0.403,0.503,0.8705,0.853,0.6008,completed,Partial Success,0.1456,0.1817,A,L1,A/L1,False,0,0
+78,1,2,REC-0048,Visual Management,B,L1,B/L1,1206.89,0.092,0.702,0.8205,0.9243,0.5632,completed,Success,0.0799,0.6096,B,L1,B/L1,False,0,0
+80,1,2,REC-0048,Visual Management,B,L2,B/L2,1201.23,0.092,0.702,0.8149,0.863,0.5767,completed,Failure,0.006,0.0461,B,L2,B/L2,False,0,0
+81,1,2,REC-0048,Visual Management,B,L1,B/L1,1213.27,0.092,0.702,0.8655,0.7871,0.5322,completed,Partial Success,0.0332,0.2536,B,L1,B/L1,False,0,0
+82,1,2,REC-0001,5S,A,L2,A/L2,2512.63,0.053,0.972,0.802,0.7762,0.5252,completed,Success,0.048,0.8809,A,L3,A/L3,True,0,1
+84,1,2,REC-0049,Awareness Workshops,A,L1,A/L1,1211.94,0.45,0.516,0.7409,0.8634,0.5992,completed,Success,0.3627,0.4159,A,L1,A/L1,False,0,0
+85,1,2,REC-0003,Awareness Workshops,A,L1,A/L1,927.44,0.403,0.503,0.7959,0.768,0.5654,completed,Success,0.3484,0.4349,A,L1,A/L1,False,0,0
+86,1,2,REC-0003,Awareness Workshops,A,L1,A/L1,887.95,0.403,0.503,0.8912,0.8938,0.6666,completed,Success,0.3415,0.4262,A,L1,A/L1,False,0,0
+88,1,2,REC-0001,5S,A,L2,A/L2,2723.81,0.053,0.972,0.8664,0.6306,0.4267,completed,Success,0.0396,0.7268,A,L2,A/L2,False,0,0
+88,1,2,REC-0003,Awareness Workshops,A,L2,A/L2,1046.85,0.403,0.503,0.8589,0.61,0.4162,completed,Failure,0.0241,0.0301,A,L2,A/L2,False,0,0
+89,1,2,REC-0001,5S,A,L1,A/L1,2780.45,0.053,0.972,0.8434,0.6567,0.4246,completed,Partial Success,0.02,0.3671,A,L1,A/L1,False,0,0
+91,1,2,REC-0048,Visual Management,A,L1,A/L1,1068.13,0.092,0.702,0.8496,0.9385,0.6207,completed,Success,0.075,0.5721,A,L1,A/L1,False,0,0
+92,1,2,REC-0048,Visual Management,B,L1,B/L1,1171.85,0.092,0.702,0.8392,0.9545,0.6386,completed,Success,0.0741,0.5655,B,L1,B/L1,False,0,0
+95,1,2,REC-0025,Visual Management,A,L2,A/L2,552.96,0.023,0.409,0.8441,0.634,0.4292,completed,Success,0.0176,0.3133,A,L2,A/L2,False,0,0
+99,1,2,REC-0003,Awareness Workshops,A,L1,A/L1,1091.32,0.403,0.503,0.8505,0.6259,0.4084,completed,Failure,0.0249,0.031,A,L1,A/L1,False,0,0
+99,1,2,REC-0048,Visual Management,A,L1,A/L1,1242.29,0.092,0.702,0.8685,0.6171,0.3997,completed,Success,0.0709,0.5412,A,L1,A/L1,False,0,0
+2,2,3,REC-0025,Visual Management,A,L2,A/L2,578.74,0.023,0.409,0.8246,0.6087,0.4338,completed,Success,0.0185,0.3295,A,L2,A/L2,False,0,0
+2,2,3,REC-0003,Awareness Workshops,A,L2,A/L2,1019.18,0.403,0.503,0.8428,0.6033,0.4162,completed,Success,0.3247,0.4053,A,L3,A/L3,True,0,1
+3,1,3,REC-0009,Spreadsheet Tracking,B,L3,B/L3,978.54,0.525,0.169,0.8229,0.8046,0.606,completed,Success,0.4346,0.1399,B,L3,B/L3,False,0,0
+3,2,3,REC-0032,Spreadsheet Tracking,B,L3,B/L3,3690.87,0.416,0.185,0.7966,0.7104,0.5584,completed,Partial Success,0.155,0.0689,B,L3,B/L3,False,0,0
+7,2,3,REC-0001,5S,B,L2,B/L2,2779.64,0.053,0.972,0.881,0.6733,0.5299,completed,Partial Success,0.0204,0.3738,B,L2,B/L2,False,0,0
+7,2,3,REC-0048,Visual Management,B,L2,B/L2,1216.1,0.092,0.702,0.8939,0.6613,0.5189,completed,Success,0.0786,0.6,B,L3,B/L3,True,0,1
+8,2,3,REC-0048,Visual Management,B,L2,B/L2,1093.26,0.092,0.702,0.859,0.8648,0.6579,completed,Partial Success,0.034,0.2591,B,L2,B/L2,False,0,0
+9,1,3,REC-0070,5S,A,L1,A/L1,1544.93,0.023,0.514,0.7242,0.6986,0.4737,completed,Failure,0.0015,0.0333,A,L1,A/L1,False,0,0
+10,1,3,REC-0047,5S,A,L2,A/L2,993.55,0.071,0.877,0.845,0.6229,0.3512,completed,Success,0.0521,0.6439,A,L2,A/L2,False,0,0
+11,1,3,REC-0027,Paper Checklists,A,L2,A/L2,1336.73,0.053,0.732,0.8407,0.6338,0.4153,completed,Failure,0.0034,0.0467,A,L2,A/L2,False,0,0
+13,1,3,REC-0026,Awareness Workshops,A,L5,A/L5,3060.08,0.373,0.546,0.8298,0.8577,0.6672,completed,Success,0.2969,0.4346,A,L5,A/L5,False,0,0
+15,2,3,REC-0025,Visual Management,A,L2,A/L2,536.72,0.023,0.409,0.7764,0.717,0.5875,completed,Failure,0.0014,0.025,A,L2,A/L2,False,0,0
+16,1,3,REC-0047,5S,A,L1,A/L1,1040.03,0.071,0.877,0.7715,0.9296,0.6424,completed,Success,0.0604,0.7458,A,L1,A/L1,False,0,0
+16,2,3,REC-0001,5S,A,L1,A/L1,2661.51,0.053,0.972,0.8262,0.9009,0.5922,completed,Success,0.0451,0.8266,A,L2,A/L2,True,0,1
+17,1,3,REC-0052,Manual OEE Tracking,A,L3,A/L3,909.14,0.108,0.512,0.7968,0.847,0.573,completed,Success,0.0881,0.4177,A,L3,A/L3,False,0,0
+18,1,3,REC-0072,Awareness Workshops,A,L1,A/L1,3967.83,0.391,0.597,0.783,0.9659,0.567,completed,Success,0.2914,0.4449,A,L1,A/L1,False,0,0
+18,1,3,REC-0026,Awareness Workshops,A,L1,A/L1,3457.09,0.373,0.546,0.8325,0.9647,0.5511,completed,Partial Success,0.1251,0.1831,A,L1,A/L1,False,0,0
+18,2,3,REC-0001,5S,A,L1,A/L1,2811.2,0.053,0.972,0.8154,0.8918,0.5097,completed,Success,0.0395,0.7244,A,L2,A/L2,True,0,1
+18,2,3,REC-0048,Visual Management,A,L1,A/L1,1229.9,0.092,0.702,0.8086,0.8335,0.4843,completed,Success,0.0686,0.5231,A,L3,A/L3,True,0,1
+19,2,3,REC-0032,Spreadsheet Tracking,B,L3,B/L3,3748.7,0.416,0.185,0.7445,0.7065,0.4288,completed,Partial Success,0.1434,0.0638,B,L3,B/L3,False,0,0
+26,1,3,REC-0072,Awareness Workshops,A,L1,A/L1,3498.46,0.391,0.597,0.8283,0.7774,0.4853,completed,Failure,0.0241,0.0368,A,L1,A/L1,False,0,0
+26,1,3,REC-0047,5S,A,L1,A/L1,968.57,0.071,0.877,0.799,0.7357,0.4729,completed,Failure,0.0044,0.0541,A,L1,A/L1,False,0,0
+26,2,3,REC-0049,Awareness Workshops,A,L1,A/L1,1073.21,0.45,0.516,0.7613,0.6808,0.4575,completed,Partial Success,0.156,0.1789,A,L1,A/L1,False,0,0
+27,2,3,REC-0025,Visual Management,A,L2,A/L2,598.7,0.023,0.409,0.8185,0.7519,0.5365,completed,Success,0.0183,0.3262,A,L2,A/L2,False,0,0
+28,1,3,REC-0026,Awareness Workshops,A,L1,A/L1,3448.14,0.373,0.546,0.8577,0.9854,0.6521,completed,Success,0.3175,0.4648,B,L3,B/L3,True,1,1
+28,2,3,REC-0048,Visual Management,A,L2,A/L2,1226.72,0.092,0.702,0.8404,0.9401,0.6227,completed,Failure,0.0063,0.0478,B,L3,B/L3,False,0,0
+29,1,3,REC-0070,5S,A,L1,A/L1,1409.52,0.023,0.514,0.8508,0.6028,0.4282,completed,Failure,0.0014,0.0312,A,L1,A/L1,False,0,0
+29,2,3,REC-0025,Visual Management,A,L1,A/L1,518.35,0.023,0.409,0.8456,0.5957,0.4252,completed,Partial Success,0.0079,0.1398,A,L1,A/L1,False,0,0
+30,2,3,REC-0048,Visual Management,B,L2,B/L2,1244.06,0.092,0.702,0.816,0.8313,0.5017,completed,Failure,0.0058,0.0445,B,L2,B/L2,False,0,0
+30,2,3,REC-0032,Spreadsheet Tracking,B,L2,B/L2,3695.08,0.416,0.185,0.6973,0.6909,0.4939,completed,Success,0.3296,0.1466,B,L2,B/L2,False,0,0
+31,1,3,REC-0009,Spreadsheet Tracking,B,L2,B/L2,882.09,0.525,0.169,0.8626,0.6227,0.469,completed,Partial Success,0.1891,0.0609,B,L2,B/L2,False,0,0
+31,2,3,REC-0048,Visual Management,B,L2,B/L2,1120.17,0.092,0.702,0.8637,0.6005,0.451,completed,Success,0.0737,0.562,B,L3,B/L3,True,0,1
+33,1,3,REC-0047,5S,A,L2,A/L2,1071.01,0.071,0.877,0.8048,0.7888,0.4846,completed,Success,0.0535,0.6612,A,L3,A/L3,True,0,1
+34,1,3,REC-0026,Awareness Workshops,A,L2,A/L2,3473.01,0.373,0.546,0.8147,0.8571,0.5022,completed,Success,0.2842,0.416,A,L2,A/L2,False,0,0
+34,1,3,REC-0047,5S,A,L2,A/L2,1103.58,0.071,0.877,0.8164,0.7925,0.4585,completed,Success,0.0541,0.6681,A,L3,A/L3,True,0,1
+35,1,3,REC-0047,5S,A,L2,A/L2,1037.18,0.071,0.877,0.8629,0.652,0.4441,completed,Failure,0.0048,0.0595,A,L2,A/L2,False,0,0
+36,1,3,REC-0026,Awareness Workshops,A,L1,A/L1,2878.99,0.373,0.546,0.83,0.8312,0.5586,completed,Success,0.2957,0.4328,A,L2,A/L2,True,0,1
+36,2,3,REC-0025,Visual Management,A,L1,A/L1,510.94,0.023,0.409,0.8207,0.7785,0.5278,completed,Failure,0.0015,0.0259,A,L2,A/L2,False,0,0
+36,2,3,REC-0049,Awareness Workshops,A,L1,A/L1,1013.66,0.45,0.516,0.8102,0.7511,0.5089,completed,Partial Success,0.1605,0.1841,A,L2,A/L2,False,0,0
+37,2,3,REC-0048,Visual Management,A,L1,A/L1,975.74,0.092,0.702,0.8183,0.8343,0.4967,completed,Partial Success,0.0321,0.2452,A,L1,A/L1,False,0,0
+37,2,3,REC-0025,Visual Management,A,L1,A/L1,486.74,0.023,0.409,0.7682,0.7667,0.4906,completed,Failure,0.0014,0.0254,A,L1,A/L1,False,0,0
+38,1,3,REC-0026,Awareness Workshops,A,L2,A/L2,3458.09,0.373,0.546,0.8186,0.8545,0.5057,completed,Success,0.2849,0.4171,A,L2,A/L2,False,0,0
+38,1,3,REC-0027,Paper Checklists,A,L2,A/L2,1389.92,0.053,0.732,0.8326,0.8222,0.4883,completed,Success,0.0405,0.5592,A,L3,A/L3,True,0,1
+38,2,3,REC-0048,Visual Management,A,L2,A/L2,1230.26,0.092,0.702,0.7922,0.7433,0.4475,completed,Success,0.0703,0.5362,A,L3,A/L3,False,0,0
+39,2,3,REC-0049,Awareness Workshops,A,L1,A/L1,1092.13,0.45,0.516,0.8608,0.64,0.4393,completed,Success,0.3874,0.4442,A,L1,A/L1,False,0,0
+41,1,3,REC-0047,5S,A,L2,A/L2,1010.94,0.071,0.877,0.7851,0.8903,0.6471,completed,Partial Success,0.0265,0.3268,A,L2,A/L2,False,0,0
+41,1,3,REC-0027,Paper Checklists,A,L2,A/L2,1278.74,0.053,0.732,0.8026,0.8825,0.6463,completed,Success,0.0439,0.6062,A,L3,A/L3,True,0,1
+41,2,3,REC-0025,Visual Management,A,L2,A/L2,564.62,0.023,0.409,0.7912,0.8388,0.6167,completed,Success,0.019,0.3387,A,L3,A/L3,False,0,0
+43,2,3,REC-0032,Spreadsheet Tracking,B,L2,B/L2,3538.42,0.416,0.185,0.7217,0.805,0.5938,completed,Success,0.3291,0.1464,B,L2,B/L2,False,0,0
+43,2,3,REC-0025,Visual Management,B,L2,B/L2,594.28,0.023,0.409,0.7884,0.855,0.5821,completed,Success,0.0182,0.3236,B,L2,B/L2,False,0,0
+44,1,3,REC-0047,5S,A,L2,A/L2,1003.04,0.071,0.877,0.817,0.8399,0.4769,completed,Partial Success,0.0258,0.3191,A,L2,A/L2,False,0,0
+45,1,3,REC-0009,Spreadsheet Tracking,B,L3,B/L3,845.29,0.525,0.169,0.8201,0.8157,0.6409,completed,Success,0.4447,0.1432,B,L3,B/L3,False,0,0
+46,1,3,REC-0009,Spreadsheet Tracking,B,L2,B/L2,921.39,0.525,0.169,0.7387,0.8903,0.6496,completed,Partial Success,0.1944,0.0626,B,L2,B/L2,False,0,0
+47,2,3,REC-0025,Visual Management,A,L2,A/L2,576.45,0.023,0.409,0.8218,0.9203,0.6014,completed,Partial Success,0.0081,0.1437,A,L2,A/L2,False,0,0
+48,1,3,REC-0027,Paper Checklists,A,L2,A/L2,1205.55,0.053,0.732,0.7797,0.7561,0.5674,completed,Partial Success,0.0184,0.2544,A,L3,A/L3,True,0,1
+48,2,3,REC-0003,Awareness Workshops,A,L2,A/L2,937.39,0.403,0.503,0.7875,0.676,0.4951,completed,Success,0.3112,0.3884,A,L3,A/L3,False,0,0
+49,1,3,REC-0070,5S,B,L1,B/L1,1567.02,0.023,0.514,0.8208,0.8275,0.4964,completed,Partial Success,0.008,0.1785,B,L1,B/L1,False,0,0
+49,1,3,REC-0009,Spreadsheet Tracking,B,L1,B/L1,909.68,0.525,0.169,0.7666,0.7622,0.4818,completed,Success,0.4051,0.1304,B,L1,B/L1,False,0,0
+49,1,3,REC-0047,5S,B,L1,B/L1,1031.81,0.071,0.877,0.8231,0.7882,0.4689,completed,Success,0.0548,0.6767,B,L2,B/L2,True,0,1
+50,2,3,REC-0048,Visual Management,A,L1,A/L1,1178.93,0.092,0.702,0.8317,0.5955,0.3465,completed,Failure,0.0056,0.0429,A,L1,A/L1,False,0,0
+52,1,3,REC-0070,5S,A,L1,A/L1,1342.29,0.023,0.514,0.7626,0.8546,0.6382,completed,Success,0.0186,0.415,A,L2,A/L2,True,0,1
+52,2,3,REC-0049,Awareness Workshops,A,L1,A/L1,979.32,0.45,0.516,0.7592,0.8443,0.6266,completed,Success,0.3634,0.4167,B,L2,B/L2,True,1,0
+52,2,3,REC-0048,Visual Management,A,L1,A/L1,989.55,0.092,0.702,0.8448,0.8709,0.5964,completed,Failure,0.0059,0.0453,B,L2,B/L2,False,0,0
+52,2,3,REC-0003,Awareness Workshops,A,L1,A/L1,869.29,0.403,0.503,0.8524,0.85,0.5797,completed,Success,0.3254,0.4062,B,L3,B/L3,True,0,1
+53,1,3,REC-0047,5S,B,L2,B/L2,1065.01,0.071,0.877,0.7748,0.9083,0.6031,completed,Success,0.0548,0.6767,B,L3,B/L3,True,0,1
+53,1,3,REC-0009,Spreadsheet Tracking,B,L2,B/L2,938.95,0.525,0.169,0.7221,0.7797,0.5629,completed,Failure,0.0324,0.0104,B,L3,B/L3,False,0,0
+55,1,3,REC-0009,Spreadsheet Tracking,B,L2,B/L2,960.97,0.525,0.169,0.8383,0.6227,0.4059,completed,Partial Success,0.174,0.056,B,L2,B/L2,False,0,0
+55,2,3,REC-0001,5S,B,L2,B/L2,2789.35,0.053,0.972,0.8504,0.5907,0.3798,completed,Failure,0.0031,0.0573,B,L2,B/L2,False,0,0
+56,2,3,REC-0032,Spreadsheet Tracking,B,L2,B/L2,3076.86,0.416,0.185,0.7401,0.7572,0.6836,completed,Success,0.3203,0.1424,B,L2,B/L2,False,0,0
+58,1,3,REC-0027,Paper Checklists,A,L3,A/L3,1336.73,0.053,0.732,0.8143,0.9734,0.6968,completed,Partial Success,0.0191,0.2641,A,L3,A/L3,False,0,0
+59,2,3,REC-0049,Awareness Workshops,A,L1,A/L1,1233.66,0.45,0.516,0.8346,0.6106,0.3543,completed,Failure,0.0282,0.0323,A,L1,A/L1,False,0,0
+59,2,3,REC-0048,Visual Management,A,L1,A/L1,1246.54,0.092,0.702,0.8248,0.5889,0.3457,completed,Failure,0.0058,0.0439,A,L1,A/L1,False,0,0
+59,2,3,REC-0001,5S,A,L1,A/L1,2849.22,0.053,0.972,0.8324,0.5763,0.3358,completed,Success,0.0414,0.7602,A,L2,A/L2,True,0,1
+60,2,3,REC-0048,Visual Management,A,L1,A/L1,1205.83,0.092,0.702,0.83,0.6301,0.3496,completed,Failure,0.0056,0.043,A,L1,A/L1,False,0,0
+61,1,3,REC-0009,Spreadsheet Tracking,B,L1,B/L1,825.22,0.525,0.169,0.8249,0.6491,0.4139,completed,Success,0.3992,0.1285,B,L2,B/L2,True,0,1
+62,1,3,REC-0026,Awareness Workshops,A,L2,A/L2,3458.09,0.373,0.546,0.8436,0.9934,0.6403,completed,Failure,0.0242,0.0354,A,L2,A/L2,False,0,0
+63,1,3,REC-0027,Paper Checklists,A,L3,A/L3,1207.15,0.053,0.732,0.7751,0.7541,0.5897,completed,Success,0.0464,0.6402,A,L3,A/L3,False,0,0
+66,1,3,REC-0027,Paper Checklists,A,L3,A/L3,1353.92,0.053,0.732,0.7928,0.9286,0.6086,completed,Success,0.0419,0.5783,A,L3,A/L3,False,0,0
+66,1,3,REC-0029,Manual OEE Tracking,A,L3,A/L3,902.16,0.095,0.865,0.8098,0.9252,0.5798,completed,Failure,0.006,0.0547,A,L3,A/L3,False,0,0
+67,1,3,REC-0052,Manual OEE Tracking,A,L3,A/L3,834.86,0.108,0.512,0.8321,0.5903,0.3324,completed,Success,0.0822,0.3896,A,L3,A/L3,False,0,0
+69,1,3,REC-0072,Awareness Workshops,A,L1,A/L1,3885.6,0.391,0.597,0.8386,0.6169,0.335,completed,Partial Success,0.1347,0.2057,A,L1,A/L1,False,0,0
+69,2,3,REC-0048,Visual Management,A,L1,A/L1,1204.42,0.092,0.702,0.8273,0.5894,0.3222,completed,Failure,0.0056,0.043,A,L1,A/L1,False,0,0
+69,2,3,REC-0001,5S,A,L1,A/L1,2752.94,0.053,0.972,0.86,0.5886,0.3128,completed,Success,0.0406,0.7442,A,L2,A/L2,True,0,1
+72,1,3,REC-0047,5S,A,L2,A/L2,998.29,0.071,0.877,0.8379,0.8557,0.5253,completed,Success,0.0556,0.6871,A,L3,A/L3,True,0,1
+72,2,3,REC-0048,Visual Management,A,L2,A/L2,1117.69,0.092,0.702,0.8071,0.7791,0.4945,completed,Success,0.0721,0.55,A,L4,A/L4,True,0,1
+74,1,3,REC-0026,Awareness Workshops,A,L2,A/L2,3504.85,0.373,0.546,0.8311,0.6193,0.323,completed,Success,0.288,0.4215,A,L3,A/L3,False,0,0
+76,2,3,REC-0003,Awareness Workshops,A,L2,A/L2,949.52,0.403,0.503,0.7797,0.7672,0.4888,completed,Success,0.3478,0.4342,A,L2,A/L2,False,0,0
+77,1,3,REC-0027,Paper Checklists,A,L2,A/L2,1417.11,0.053,0.732,0.7556,0.7761,0.5163,completed,Success,0.044,0.6084,A,L2,A/L2,False,0,0
+77,2,3,REC-0003,Awareness Workshops,A,L2,A/L2,1101.89,0.403,0.503,0.7633,0.6973,0.4501,completed,Success,0.3349,0.418,A,L3,A/L3,True,0,1
+78,1,3,REC-0070,5S,B,L1,B/L1,1637.12,0.023,0.514,0.7374,0.8826,0.5956,completed,Success,0.0193,0.4321,B,L2,B/L2,True,0,1
+78,2,3,REC-0001,5S,B,L1,B/L1,2758.6,0.053,0.972,0.8195,0.8827,0.54,completed,Success,0.0446,0.8172,B,L3,B/L3,True,0,1
+80,2,3,REC-0048,Visual Management,B,L2,B/L2,1201.23,0.092,0.702,0.8079,0.7816,0.5314,completed,Partial Success,0.0318,0.2425,B,L2,B/L2,False,0,0
+80,2,3,REC-0025,Visual Management,B,L2,B/L2,599.23,0.023,0.409,0.8188,0.7679,0.5255,completed,Partial Success,0.0079,0.1413,B,L2,B/L2,False,0,0
+81,1,3,REC-0070,5S,B,L1,B/L1,1645.76,0.023,0.514,0.7549,0.7233,0.5511,completed,Success,0.0171,0.3825,B,L1,B/L1,False,0,0
+84,2,3,REC-0025,Visual Management,A,L1,A/L1,610.88,0.023,0.409,0.7733,0.7925,0.5433,completed,Success,0.0173,0.3074,A,L2,A/L2,True,0,1
+84,2,3,REC-0048,Visual Management,A,L1,A/L1,1224.59,0.092,0.702,0.8175,0.783,0.5098,completed,Failure,0.0055,0.0422,A,L2,A/L2,False,0,0
+85,2,3,REC-0001,5S,A,L1,A/L1,2413.11,0.053,0.972,0.7892,0.7172,0.5357,completed,Partial Success,0.0194,0.3554,A,L1,A/L1,False,0,0
+86,2,3,REC-0025,Visual Management,A,L1,A/L1,504.23,0.023,0.409,0.8696,0.8508,0.6548,completed,Success,0.019,0.3386,A,L1,A/L1,False,0,0
+87,1,3,REC-0047,5S,B,L2,B/L2,984.7,0.071,0.877,0.8616,0.8291,0.6092,completed,Success,0.0568,0.7015,B,L2,B/L2,False,0,0
+88,2,3,REC-0003,Awareness Workshops,A,L2,A/L2,1046.85,0.403,0.503,0.8557,0.5854,0.4021,completed,Success,0.2932,0.366,A,L3,A/L3,True,0,1
+89,2,3,REC-0025,Visual Management,A,L1,A/L1,606.82,0.023,0.409,0.8148,0.6184,0.4198,completed,Failure,0.0015,0.0273,A,L1,A/L1,False,0,0
+91,1,3,REC-0047,5S,A,L1,A/L1,954.03,0.071,0.877,0.7966,0.9662,0.6657,completed,Partial Success,0.0244,0.3014,A,L1,A/L1,False,0,0
+91,1,3,REC-0026,Awareness Workshops,A,L1,A/L1,3002.37,0.373,0.546,0.8684,1.0,0.6607,completed,Partial Success,0.1282,0.1876,A,L2,A/L2,True,0,1
+91,2,3,REC-0001,5S,A,L1,A/L1,2441.43,0.053,0.972,0.8512,0.9299,0.6137,completed,Success,0.0405,0.7423,A,L2,A/L2,False,0,0
+91,2,3,REC-0025,Visual Management,A,L1,A/L1,532.83,0.023,0.409,0.7986,0.8612,0.6067,completed,Success,0.0176,0.3123,A,L3,A/L3,True,0,1
+92,1,3,REC-0047,5S,B,L1,B/L1,1046.67,0.071,0.877,0.7758,0.8458,0.6083,completed,Success,0.0543,0.6702,B,L2,B/L2,True,0,1
+93,2,3,REC-0003,Awareness Workshops,A,L2,A/L2,1068.62,0.403,0.503,0.7606,0.7332,0.449,completed,Success,0.3248,0.4054,A,L2,A/L2,False,0,0
+94,1,3,REC-0047,5S,A,L2,A/L2,1033.07,0.071,0.877,0.8457,0.6214,0.3792,completed,Success,0.0551,0.6803,A,L2,A/L2,False,0,0
+94,2,3,REC-0001,5S,A,L2,A/L2,2643.71,0.053,0.972,0.8456,0.5973,0.3637,completed,Failure,0.0033,0.0603,A,L2,A/L2,False,0,0
+94,2,3,REC-0025,Visual Management,A,L2,A/L2,576.98,0.023,0.409,0.8178,0.5664,0.3627,completed,Success,0.0178,0.3173,A,L3,A/L3,True,0,1
+95,1,3,REC-0027,Paper Checklists,A,L2,A/L2,1252.34,0.053,0.732,0.8571,0.6253,0.4288,completed,Failure,0.0033,0.0454,A,L2,A/L2,False,0,0
+96,1,3,REC-0029,Manual OEE Tracking,A,L4,A/L4,915.75,0.095,0.865,0.7844,0.9532,0.6002,completed,Success,0.0739,0.6731,A,L4,A/L4,False,0,0
+96,1,3,REC-0026,Awareness Workshops,A,L4,A/L4,3419.28,0.373,0.546,0.8137,0.9062,0.5718,completed,Success,0.2902,0.4249,A,L5,A/L5,True,0,1
+96,2,3,REC-0003,Awareness Workshops,A,L4,A/L4,1068.62,0.403,0.503,0.8081,0.8956,0.5565,completed,Failure,0.0251,0.0313,A,L5,A/L5,False,0,0
+96,2,3,REC-0025,Visual Management,A,L4,A/L4,606.82,0.023,0.409,0.744,0.7588,0.5223,completed,Partial Success,0.0081,0.1432,A,L5,A/L5,False,0,0
+97,1,3,REC-0047,5S,A,L2,A/L2,979.01,0.071,0.877,0.8299,0.8252,0.5043,completed,Success,0.0573,0.7083,A,L2,A/L2,False,0,0
+97,2,3,REC-0048,Visual Management,A,L2,A/L2,1096.1,0.092,0.702,0.7973,0.7272,0.4627,completed,Partial Success,0.0334,0.2551,A,L3,A/L3,True,0,1
+98,1,3,REC-0047,5S,A,L1,A/L1,994.5,0.071,0.877,0.8567,0.6571,0.3697,completed,Success,0.0564,0.6969,A,L1,A/L1,False,0,0
+98,1,3,REC-0026,Awareness Workshops,A,L1,A/L1,3129.74,0.373,0.546,0.8532,0.6388,0.3711,completed,Success,0.2964,0.4339,A,L2,A/L2,True,0,1
+99,1,3,REC-0047,5S,A,L1,A/L1,1109.59,0.071,0.877,0.8567,0.6606,0.4294,completed,Partial Success,0.024,0.2969,A,L2,A/L2,True,0,1
+99,2,3,REC-0025,Visual Management,A,L1,A/L1,619.71,0.023,0.409,0.8499,0.5862,0.3936,completed,Success,0.0173,0.3077,A,L2,A/L2,False,0,0
+1,1,4,REC-0028,Kaizen,B,L2,B/L2,1595.16,0.113,1.13,0.8722,0.8423,0.5058,completed,Success,0.082,0.82,B,L2,B/L2,False,0,0
+1,3,4,REC-0025,Visual Management,B,L2,B/L2,571.15,0.023,0.409,0.748,0.6184,0.447,completed,Partial Success,0.0075,0.1336,B,L3,B/L3,True,0,1
+2,1,4,REC-0028,Kaizen,A,L2,A/L2,1616.36,0.113,1.13,0.8628,0.6526,0.4294,completed,Success,0.0867,0.8673,A,L3,A/L3,False,0,0
+3,2,4,REC-0009,Spreadsheet Tracking,B,L3,B/L3,978.54,0.525,0.169,0.8175,0.7456,0.5693,completed,Failure,0.0345,0.0111,B,L3,B/L3,False,0,0
+4,2,4,REC-0009,Spreadsheet Tracking,B,L2,B/L2,786.2,0.525,0.169,0.8597,0.5904,0.4635,completed,Success,0.4203,0.1353,B,L2,B/L2,False,0,0
+5,2,4,REC-0026,Awareness Workshops,A,L1,A/L1,3465.05,0.373,0.546,0.875,0.6359,0.4903,completed,Success,0.2913,0.4263,A,L1,A/L1,False,0,0
+5,2,4,REC-0072,Awareness Workshops,A,L1,A/L1,3976.96,0.391,0.597,0.8759,0.6218,0.4718,completed,Success,0.3053,0.4662,A,L2,A/L2,True,0,1
+5,3,4,REC-0049,Awareness Workshops,A,L1,A/L1,1220.0,0.45,0.516,0.8717,0.5957,0.4531,completed,Failure,0.0281,0.0322,A,L2,A/L2,False,0,0
+6,1,4,REC-0045,Workforce Training,C,L5,C/L5,1741.27,0.259,0.431,0.8668,0.8234,0.5526,completed,Success,0.2228,0.3707,C,L5,C/L5,False,0,0
+6,1,4,REC-0010,Digital Checklists,C,L5,C/L5,5732.87,0.829,0.564,0.7765,0.7105,0.5168,completed,Partial Success,0.3208,0.2183,C,L5,C/L5,False,0,0
+8,1,4,REC-0024,5S,B,L2,B/L2,2091.28,0.105,0.608,0.8734,0.9896,0.7348,completed,Success,0.0872,0.5052,B,L2,B/L2,False,0,0
+9,2,4,REC-0070,5S,A,L1,A/L1,1544.93,0.023,0.514,0.7195,0.6513,0.4484,completed,Success,0.0178,0.3987,A,L2,A/L2,True,0,1
+10,1,4,REC-0002,Visual Management,A,L2,A/L2,1399.76,0.037,0.767,0.8617,0.6144,0.3442,completed,Failure,0.0022,0.0456,A,L2,A/L2,False,0,0
+10,1,4,REC-0004,Paper Checklists,A,L2,A/L2,1220.19,0.004,0.412,0.8176,0.5763,0.3393,completed,Success,0.003,0.3063,A,L3,A/L3,True,0,1
+11,1,4,REC-0045,Workforce Training,A,L2,A/L2,1904.83,0.259,0.431,0.86,0.6303,0.3868,completed,Success,0.2052,0.3415,A,L2,A/L2,False,0,0
+11,1,4,REC-0024,5S,A,L2,A/L2,2263.27,0.105,0.608,0.8311,0.583,0.3755,completed,Partial Success,0.0374,0.2168,A,L2,A/L2,False,0,0
+11,3,4,REC-0025,Visual Management,A,L2,A/L2,590.22,0.023,0.409,0.8197,0.5815,0.3832,completed,Failure,0.0015,0.0259,A,L2,A/L2,False,0,0
+12,1,4,REC-0045,Workforce Training,C,L2,C/L2,1619.32,0.259,0.431,0.88,0.8034,0.5321,completed,Success,0.1891,0.3146,C,L2,C/L2,False,0,0
+13,1,4,REC-0002,Visual Management,A,L5,A/L5,1369.91,0.037,0.767,0.8025,0.7938,0.6296,completed,Success,0.0281,0.5815,A,L5,A/L5,False,0,0
+14,1,4,REC-0012,Data Analytics,B,L3,B/L3,6719.37,1.091,0.395,0.9188,0.9948,0.5727,completed,Failure,0.0624,0.0226,B,L3,B/L3,False,0,0
+14,2,4,REC-0009,Spreadsheet Tracking,B,L3,B/L3,920.28,0.525,0.169,0.7502,0.8168,0.5627,completed,Partial Success,0.1689,0.0544,B,L3,B/L3,False,0,0
+15,1,4,REC-0045,Workforce Training,A,L2,A/L2,1732.16,0.259,0.431,0.889,0.8433,0.6082,completed,Partial Success,0.0902,0.15,A,L2,A/L2,False,0,0
+15,1,4,REC-0004,Paper Checklists,A,L2,A/L2,1180.2,0.004,0.412,0.7986,0.7605,0.6041,completed,Partial Success,0.0014,0.1434,A,L2,A/L2,False,0,0
+15,2,4,REC-0026,Awareness Workshops,A,L2,A/L2,3024.26,0.373,0.546,0.8111,0.7251,0.5785,completed,Partial Success,0.1299,0.1901,A,L2,A/L2,False,0,0
+16,1,4,REC-0024,5S,A,L1,A/L1,2227.38,0.105,0.608,0.8379,1.0,0.6575,completed,Success,0.0867,0.5022,A,L3,A/L3,True,0,1
+16,1,4,REC-0045,Workforce Training,A,L1,A/L1,1874.63,0.259,0.431,0.7819,0.9169,0.6214,completed,Success,0.2139,0.356,A,L3,A/L3,False,0,0
+16,1,4,REC-0071,Visual Management,A,L1,A/L1,1115.98,0.07,0.635,0.8058,0.9136,0.6185,completed,Partial Success,0.026,0.236,A,L3,A/L3,False,0,0
+18,1,4,REC-0024,5S,A,L1,A/L1,2352.65,0.105,0.608,0.8251,0.9832,0.5544,completed,Partial Success,0.0343,0.1985,A,L3,A/L3,False,0,0
+19,3,4,REC-0032,Spreadsheet Tracking,B,L3,B/L3,3748.7,0.416,0.185,0.7418,0.6775,0.4147,completed,Failure,0.0242,0.0108,B,L3,B/L3,False,0,0
+20,3,4,REC-0025,Visual Management,A,L5,A/L5,611.06,0.023,0.409,0.8017,0.6086,0.4012,completed,Partial Success,0.0088,0.1573,A,L5,A/L5,False,0,0
+21,1,4,REC-0024,5S,B,L2,B/L2,2198.94,0.105,0.608,0.865,0.8342,0.5879,completed,Success,0.0854,0.4948,B,L3,B/L3,False,0,0
+21,2,4,REC-0029,Manual OEE Tracking,B,L3,B/L3,865.39,0.095,0.865,0.8895,0.8401,0.5788,completed,Success,0.0773,0.7039,B,L4,B/L4,True,0,1
+22,1,4,REC-0024,5S,A,L2,A/L2,2291.71,0.105,0.608,0.8207,0.6223,0.3221,completed,Failure,0.0065,0.0375,A,L2,A/L2,False,0,0
+22,1,4,REC-0028,Kaizen,A,L2,A/L2,1669.14,0.113,1.13,0.8133,0.5856,0.2926,completed,Partial Success,0.0392,0.3918,A,L2,A/L2,False,0,0
+24,1,4,REC-0053,DMAIC,B,L4,B/L4,9935.63,0.079,1.117,0.8134,0.828,0.5968,completed,Partial Success,0.0312,0.4418,B,L4,B/L4,False,0,0
+24,1,4,REC-0045,Workforce Training,B,L4,B/L4,1803.39,0.259,0.431,0.8487,0.8263,0.5939,completed,Success,0.2276,0.3788,B,L4,B/L4,False,0,0
+25,1,4,REC-0045,Workforce Training,B,L2,B/L2,1960.11,0.259,0.431,0.8505,0.8271,0.5715,completed,Success,0.2049,0.3409,B,L2,B/L2,False,0,0
+25,3,4,REC-0025,Visual Management,B,L2,B/L2,607.35,0.023,0.409,0.7593,0.6716,0.528,completed,Partial Success,0.0082,0.1456,B,L2,B/L2,False,0,0
+25,3,4,REC-0032,Spreadsheet Tracking,B,L2,B/L2,3616.22,0.416,0.185,0.7629,0.6567,0.5143,completed,Partial Success,0.1481,0.0659,B,L2,B/L2,False,0,0
+26,2,4,REC-0026,Awareness Workshops,A,L1,A/L1,3048.14,0.373,0.546,0.7798,0.7132,0.4785,completed,Failure,0.0228,0.0334,A,L1,A/L1,False,0,0
+26,3,4,REC-0003,Awareness Workshops,A,L1,A/L1,952.63,0.403,0.503,0.7638,0.6754,0.4519,completed,Success,0.308,0.3844,A,L1,A/L1,False,0,0
+27,1,4,REC-0024,5S,A,L2,A/L2,2295.77,0.105,0.608,0.8333,0.8622,0.5922,completed,Success,0.0799,0.4626,A,L2,A/L2,False,0,0
+27,1,4,REC-0004,Paper Checklists,A,L2,A/L2,1316.49,0.004,0.412,0.7983,0.8131,0.5829,completed,Success,0.003,0.3134,A,L3,A/L3,True,0,1
+27,1,4,REC-0028,Kaizen,A,L2,A/L2,1672.09,0.113,1.13,0.8525,0.8332,0.5524,completed,Success,0.086,0.8597,A,L4,A/L4,True,0,1
+27,3,4,REC-0001,5S,A,L2,A/L2,2743.23,0.053,0.972,0.8689,0.7773,0.5244,completed,Success,0.0403,0.7395,A,L4,A/L4,False,0,0
+28,1,4,REC-0071,Visual Management,A,L1,A/L1,1175.69,0.07,0.635,0.8265,1.0,0.6773,completed,Partial Success,0.0266,0.2416,B,L3,B/L3,False,0,0
+28,2,4,REC-0026,Awareness Workshops,A,L2,A/L2,3448.14,0.373,0.546,0.8531,0.9237,0.6186,completed,Failure,0.0252,0.0369,B,L3,B/L3,False,0,0
+29,1,4,REC-0024,5S,A,L1,A/L1,1987.67,0.105,0.608,0.863,0.6422,0.4438,completed,Partial Success,0.0333,0.1931,A,L1,A/L1,False,0,0
+29,2,4,REC-0026,Awareness Workshops,A,L1,A/L1,2920.78,0.373,0.546,0.8644,0.589,0.4197,completed,Partial Success,0.1185,0.1734,A,L1,A/L1,False,0,0
+30,1,4,REC-0024,5S,B,L1,B/L1,2379.73,0.105,0.608,0.8576,1.0,0.5742,completed,Success,0.0806,0.4669,B,L3,B/L3,True,0,1
+30,2,4,REC-0009,Spreadsheet Tracking,B,L2,B/L2,979.65,0.525,0.169,0.7125,0.752,0.5174,completed,Partial Success,0.1814,0.0584,B,L3,B/L3,False,0,0
+33,1,4,REC-0028,Kaizen,A,L2,A/L2,1670.61,0.113,1.13,0.8544,0.759,0.4371,completed,Success,0.0822,0.8222,A,L4,A/L4,True,0,1
+33,2,4,REC-0027,Paper Checklists,A,L2,A/L2,1354.72,0.053,0.732,0.7489,0.67,0.4588,completed,Failure,0.0031,0.0426,A,L4,A/L4,False,0,0
+34,1,4,REC-0045,Workforce Training,A,L2,A/L2,1989.18,0.259,0.431,0.8806,0.859,0.464,completed,Success,0.1998,0.3325,A,L3,A/L3,False,0,0
+35,1,4,REC-0004,Paper Checklists,A,L2,A/L2,1273.78,0.004,0.412,0.8378,0.6228,0.4385,completed,Failure,0.0003,0.0278,A,L2,A/L2,False,0,0
+36,1,4,REC-0002,Visual Management,A,L1,A/L1,1288.84,0.037,0.767,0.8085,0.8356,0.5626,completed,Success,0.0278,0.5766,A,L3,A/L3,True,0,1
+36,2,4,REC-0070,5S,A,L1,A/L1,1389.35,0.023,0.514,0.8295,0.8047,0.5395,completed,Partial Success,0.0078,0.1739,A,L3,A/L3,False,0,0
+36,3,4,REC-0001,5S,A,L2,A/L2,2341.1,0.053,0.972,0.8648,0.7292,0.4751,completed,Partial Success,0.0179,0.3288,A,L3,A/L3,False,0,0
+37,1,4,REC-0071,Visual Management,A,L1,A/L1,935.15,0.07,0.635,0.8022,0.8735,0.5316,completed,Success,0.0528,0.4787,A,L2,A/L2,True,0,1
+37,2,4,REC-0026,Awareness Workshops,A,L1,A/L1,2742.68,0.373,0.546,0.8369,0.8951,0.5315,completed,Success,0.2812,0.4116,A,L2,A/L2,False,0,0
+37,2,4,REC-0072,Awareness Workshops,A,L1,A/L1,3147.86,0.391,0.597,0.7816,0.8269,0.5116,completed,Failure,0.0236,0.036,A,L2,A/L2,False,0,0
+37,3,4,REC-0049,Awareness Workshops,A,L1,A/L1,965.66,0.45,0.516,0.7239,0.6939,0.467,completed,Partial Success,0.1527,0.1751,A,L2,A/L2,False,0,0
+38,2,4,REC-0047,5S,A,L2,A/L2,1098.84,0.071,0.877,0.8222,0.8111,0.472,completed,Success,0.0537,0.6636,A,L4,A/L4,True,0,1
+39,1,4,REC-0002,Visual Management,A,L1,A/L1,1388.62,0.037,0.767,0.8546,0.6428,0.4455,completed,Success,0.0316,0.6553,A,L2,A/L2,True,0,1
+39,3,4,REC-0003,Awareness Workshops,A,L1,A/L1,969.42,0.403,0.503,0.8573,0.6319,0.4342,completed,Success,0.3443,0.4297,A,L2,A/L2,False,0,0
+40,1,4,REC-0006,Manual OEE Tracking,B,L1,B/L1,1557.59,0.197,0.852,0.778,0.8189,0.5491,completed,Partial Success,0.0687,0.2972,B,L1,B/L1,False,0,0
+40,1,4,REC-0024,5S,B,L1,B/L1,2085.86,0.105,0.608,0.8217,0.8095,0.5218,completed,Partial Success,0.0366,0.2121,B,L1,B/L1,False,0,0
+40,2,4,REC-0070,5S,B,L1,B/L1,1479.14,0.023,0.514,0.8204,0.7795,0.5104,completed,Success,0.0178,0.3985,B,L2,B/L2,True,0,1
+40,3,4,REC-0025,Visual Management,B,L1,B/L1,543.96,0.023,0.409,0.8103,0.7392,0.4915,completed,Partial Success,0.008,0.1427,B,L2,B/L2,False,0,0
+42,1,4,REC-0028,Kaizen,B,L3,B/L3,1322.43,0.113,1.13,0.8879,0.5996,0.5037,completed,Partial Success,0.0386,0.3862,B,L3,B/L3,False,0,0
+42,1,4,REC-0006,Manual OEE Tracking,B,L3,B/L3,1355.84,0.197,0.852,0.8896,0.58,0.5031,completed,Failure,0.012,0.0518,B,L3,B/L3,False,0,0
+43,1,4,REC-0028,Kaizen,B,L2,B/L2,1659.76,0.113,1.13,0.8669,1.0,0.6136,completed,Success,0.0888,0.8877,B,L3,B/L3,True,0,1
+44,3,4,REC-0003,Awareness Workshops,A,L2,A/L2,986.52,0.403,0.503,0.8358,0.7165,0.406,completed,Success,0.3158,0.3942,A,L2,A/L2,False,0,0
+45,1,4,REC-0028,Kaizen,B,L3,B/L3,1495.54,0.113,1.13,0.8693,0.8759,0.6434,completed,Success,0.0882,0.8816,B,L4,B/L4,True,0,1
+45,2,4,REC-0009,Spreadsheet Tracking,B,L3,B/L3,845.29,0.525,0.169,0.817,0.7787,0.617,completed,Success,0.4096,0.1318,C,L4,C/L4,True,1,0
+46,1,4,REC-0024,5S,B,L2,B/L2,2238.21,0.105,0.608,0.8475,0.9764,0.6344,completed,Success,0.0817,0.4731,B,L3,B/L3,True,0,1
+46,2,4,REC-0047,5S,B,L2,B/L2,1045.09,0.071,0.877,0.7755,0.8215,0.5793,completed,Success,0.0552,0.6824,B,L4,B/L4,True,0,1
+46,3,4,REC-0048,Visual Management,B,L2,B/L2,1170.08,0.092,0.702,0.8315,0.8322,0.5566,completed,Success,0.0716,0.5463,B,L4,B/L4,False,0,0
+47,1,4,REC-0004,Paper Checklists,A,L2,A/L2,1267.56,0.004,0.412,0.8352,1.0,0.6481,completed,Partial Success,0.0013,0.1379,A,L2,A/L2,False,0,0
+47,1,4,REC-0045,Workforce Training,A,L2,A/L2,1860.38,0.259,0.431,0.8242,0.9339,0.5955,completed,Success,0.1926,0.3205,A,L3,A/L3,True,0,1
+47,2,4,REC-0027,Paper Checklists,A,L2,A/L2,1305.53,0.053,0.732,0.801,0.8521,0.5811,completed,Partial Success,0.0177,0.2449,A,L3,A/L3,False,0,0
+47,2,4,REC-0026,Awareness Workshops,A,L2,A/L2,3248.14,0.373,0.546,0.8536,0.8727,0.5652,completed,Success,0.2773,0.406,A,L3,A/L3,False,0,0
+47,3,4,REC-0001,5S,A,L2,A/L2,2641.28,0.053,0.972,0.8408,0.8579,0.5497,completed,Partial Success,0.0177,0.3252,A,L4,A/L4,True,0,1
+48,1,4,REC-0004,Paper Checklists,A,L2,A/L2,1170.49,0.004,0.412,0.7912,0.7498,0.5474,completed,Success,0.0029,0.3011,A,L3,A/L3,False,0,0
+48,2,4,REC-0026,Awareness Workshops,A,L2,A/L2,2999.39,0.373,0.546,0.7988,0.6632,0.494,completed,Failure,0.0218,0.0319,A,L3,A/L3,False,0,0
+49,1,4,REC-0071,Visual Management,B,L1,B/L1,1107.16,0.07,0.635,0.8627,0.8771,0.5071,completed,Failure,0.0043,0.0389,B,L2,B/L2,False,0,0
+49,2,4,REC-0009,Spreadsheet Tracking,B,L1,B/L1,909.68,0.525,0.169,0.7602,0.6906,0.4448,completed,Success,0.4017,0.1293,C,L2,C/L2,True,1,0
+49,2,4,REC-0047,5S,B,L1,B/L1,1031.81,0.071,0.877,0.8167,0.7137,0.432,completed,Partial Success,0.0244,0.302,C,L2,C/L2,False,0,0
+49,3,4,REC-0001,5S,B,L2,B/L2,2640.47,0.053,0.972,0.8539,0.7286,0.4254,completed,Success,0.0406,0.7438,C,L3,C/L3,True,0,1
+50,1,4,REC-0045,Workforce Training,A,L1,A/L1,1898.0,0.259,0.431,0.8307,0.6193,0.3538,completed,Partial Success,0.0865,0.144,A,L1,A/L1,False,0,0
+51,1,4,REC-0045,Workforce Training,A,L1,A/L1,1651.23,0.259,0.431,0.8712,0.6496,0.4909,completed,Success,0.2106,0.3505,A,L2,A/L2,False,0,0
+53,1,4,REC-0024,5S,B,L2,B/L2,2280.87,0.105,0.608,0.8371,0.9415,0.5899,completed,Success,0.0784,0.4541,B,L3,B/L3,False,0,0
+53,2,4,REC-0047,5S,B,L2,B/L2,1065.01,0.071,0.877,0.7632,0.7624,0.5241,completed,Success,0.053,0.6551,B,L4,B/L4,True,0,1
+55,2,4,REC-0047,5S,B,L2,B/L2,1089.98,0.071,0.877,0.8494,0.6067,0.3917,completed,Failure,0.0041,0.0504,B,L2,B/L2,False,0,0
+55,3,4,REC-0025,Visual Management,B,L2,B/L2,608.76,0.023,0.409,0.8241,0.5711,0.3843,completed,Partial Success,0.0074,0.1323,B,L2,B/L2,False,0,0
+55,3,4,REC-0032,Spreadsheet Tracking,B,L2,B/L2,3624.64,0.416,0.185,0.8292,0.5589,0.3739,completed,Partial Success,0.1345,0.0598,B,L2,B/L2,False,0,0
+56,1,4,REC-0024,5S,B,L2,B/L2,1981.58,0.105,0.608,0.8694,0.9563,0.7424,completed,Success,0.0748,0.4331,B,L2,B/L2,False,0,0
+56,1,4,REC-0002,Visual Management,B,L2,B/L2,1303.54,0.037,0.767,0.8105,0.8858,0.7255,completed,Success,0.0264,0.5464,B,L3,B/L3,True,0,1
+56,1,4,REC-0045,Workforce Training,B,L2,B/L2,1667.76,0.259,0.431,0.8386,0.8837,0.7004,completed,Success,0.1845,0.307,B,L3,B/L3,False,0,0
+56,3,4,REC-0001,5S,B,L2,B/L2,2367.8,0.053,0.972,0.8518,0.7607,0.614,completed,Failure,0.003,0.0554,B,L3,B/L3,False,0,0
+57,1,4,REC-0045,Workforce Training,A,L2,A/L2,1868.93,0.259,0.431,0.7952,0.8723,0.6164,completed,Partial Success,0.0957,0.1592,A,L2,A/L2,False,0,0
+57,1,4,REC-0004,Paper Checklists,A,L2,A/L2,1273.39,0.004,0.412,0.8232,0.8693,0.611,completed,Success,0.0033,0.3382,A,L2,A/L2,False,0,0
+58,1,4,REC-0045,Workforce Training,A,L3,A/L3,1904.83,0.259,0.431,0.8055,0.9454,0.6636,completed,Partial Success,0.0946,0.1575,A,L3,A/L3,False,0,0
+58,1,4,REC-0004,Paper Checklists,A,L3,A/L3,1297.85,0.004,0.412,0.8335,0.9428,0.658,completed,Success,0.0032,0.3346,A,L3,A/L3,False,0,0
+58,2,4,REC-0052,Manual OEE Tracking,A,L3,A/L3,951.27,0.108,0.512,0.8047,0.8828,0.6241,completed,Success,0.0877,0.4158,A,L4,A/L4,True,0,1
+60,1,4,REC-0071,Visual Management,A,L1,A/L1,1155.67,0.07,0.635,0.8268,0.6329,0.3593,completed,Partial Success,0.0231,0.2095,A,L1,A/L1,False,0,0
+60,3,4,REC-0003,Awareness Workshops,A,L1,A/L1,1059.29,0.403,0.503,0.8297,0.594,0.3303,completed,Success,0.2955,0.3688,A,L1,A/L1,False,0,0
+60,3,4,REC-0049,Awareness Workshops,A,L1,A/L1,1193.38,0.45,0.516,0.8299,0.5773,0.3229,completed,Success,0.3299,0.3783,A,L2,A/L2,True,0,1
+62,1,4,REC-0024,5S,A,L2,A/L2,2353.33,0.105,0.608,0.8575,0.9821,0.6189,completed,Partial Success,0.0365,0.2114,A,L2,A/L2,False,0,0
+62,1,4,REC-0045,Workforce Training,A,L2,A/L2,1980.63,0.259,0.431,0.7784,0.8878,0.5974,completed,Success,0.2001,0.333,A,L2,A/L2,False,0,0
+63,1,4,REC-0006,Manual OEE Tracking,A,L3,A/L3,1526.24,0.197,0.852,0.8016,0.7963,0.5896,completed,Failure,0.0131,0.0568,A,L3,A/L3,False,0,0
+63,2,4,REC-0029,Manual OEE Tracking,A,L3,A/L3,804.36,0.095,0.865,0.8408,0.7779,0.5548,completed,Partial Success,0.0356,0.3244,A,L4,A/L4,True,0,1
+65,1,4,REC-0002,Visual Management,A,L5,A/L5,1514.68,0.037,0.767,0.813,0.6056,0.4149,completed,Failure,0.0023,0.0484,A,L5,A/L5,False,0,0
+65,2,4,REC-0029,Manual OEE Tracking,A,L5,A/L5,906.16,0.095,0.865,0.8189,0.6034,0.4068,completed,Partial Success,0.0337,0.3072,A,L5,A/L5,False,0,0
+66,1,4,REC-0006,Manual OEE Tracking,A,L3,A/L3,1711.81,0.197,0.852,0.829,0.9867,0.6089,completed,Failure,0.0126,0.0545,A,L3,A/L3,False,0,0
+66,2,4,REC-0050,Paper Checklists,A,L3,A/L3,1872.96,0.016,0.714,0.7184,0.7951,0.5785,completed,Success,0.0128,0.5713,A,L4,A/L4,True,0,1
+66,2,4,REC-0051,Kaizen,A,L3,A/L3,4176.47,0.086,1.06,0.8386,0.8943,0.5399,completed,Partial Success,0.031,0.3817,A,L4,A/L4,False,0,0
+67,1,4,REC-0045,Workforce Training,A,L3,A/L3,1671.75,0.259,0.431,0.8401,0.6305,0.3519,completed,Partial Success,0.0898,0.1494,A,L3,A/L3,False,0,0
+68,1,4,REC-0045,Workforce Training,A,L2,A/L2,1892.3,0.259,0.431,0.8083,0.801,0.3843,completed,Failure,0.0176,0.0292,A,L2,A/L2,False,0,0
+70,1,4,REC-0002,Visual Management,A,L2,A/L2,1381.05,0.037,0.767,0.8239,0.796,0.5629,completed,Success,0.0311,0.6448,A,L2,A/L2,False,0,0
+70,1,4,REC-0028,Kaizen,A,L2,A/L2,1529.07,0.113,1.13,0.8714,0.8057,0.5353,completed,Partial Success,0.0427,0.4275,A,L3,A/L3,True,0,1
+71,1,4,REC-0071,Visual Management,A,L1,A/L1,1106.14,0.07,0.635,0.83,0.8057,0.5241,completed,Partial Success,0.0251,0.2272,A,L1,A/L1,False,0,0
+71,1,4,REC-0004,Paper Checklists,A,L1,A/L1,1266.01,0.004,0.412,0.7418,0.7129,0.5115,completed,Success,0.0032,0.3276,A,L2,A/L2,True,0,1
+71,1,4,REC-0002,Visual Management,A,L1,A/L1,1452.32,0.037,0.767,0.8091,0.731,0.4847,completed,Failure,0.0024,0.0488,A,L2,A/L2,False,0,0
+72,1,4,REC-0045,Workforce Training,A,L2,A/L2,1799.4,0.259,0.431,0.8959,0.8463,0.4946,completed,Success,0.1923,0.32,A,L4,A/L4,False,0,0
+73,1,4,REC-0012,Data Analytics,B,L3,B/L3,6973.78,1.091,0.395,0.874,0.6024,0.4547,completed,Success,0.8342,0.302,C,L3,C/L3,True,1,0
+73,2,4,REC-0029,Manual OEE Tracking,B,L3,B/L3,913.09,0.095,0.865,0.8656,0.5898,0.4575,completed,Partial Success,0.0327,0.2976,C,L3,C/L3,False,0,0
+74,1,4,REC-0024,5S,A,L2,A/L2,2385.15,0.105,0.608,0.8203,0.5994,0.3075,completed,Partial Success,0.0369,0.2138,A,L3,A/L3,False,0,0
+75,1,4,REC-0002,Visual Management,A,L1,A/L1,1432.27,0.037,0.767,0.81,0.8319,0.6183,completed,Success,0.0292,0.6063,A,L1,A/L1,False,0,0
+76,1,4,REC-0028,Kaizen,A,L2,A/L2,1505.89,0.113,1.13,0.8685,0.8442,0.484,completed,Success,0.0969,0.9686,A,L3,A/L3,True,0,1
+77,1,4,REC-0028,Kaizen,A,L2,A/L2,1747.55,0.113,1.13,0.8561,0.8181,0.4671,completed,Success,0.0891,0.8913,A,L3,A/L3,False,0,0
+78,1,4,REC-0002,Visual Management,B,L1,B/L1,1518.69,0.037,0.767,0.7749,0.9495,0.6041,completed,Partial Success,0.0142,0.2938,B,L3,B/L3,False,0,0
+79,1,4,REC-0006,Manual OEE Tracking,A,L3,A/L3,1481.74,0.197,0.852,0.809,0.7998,0.6252,completed,Failure,0.013,0.0563,A,L3,A/L3,False,0,0
+79,1,4,REC-0004,Paper Checklists,A,L3,A/L3,1137.87,0.004,0.412,0.7958,0.7691,0.6147,completed,Success,0.0033,0.3405,A,L3,A/L3,False,0,0
+80,1,4,REC-0024,5S,B,L2,B/L2,2297.8,0.105,0.608,0.8314,0.854,0.5656,completed,Success,0.0763,0.4419,B,L3,B/L3,True,0,1
+80,2,4,REC-0009,Spreadsheet Tracking,B,L2,B/L2,945.92,0.525,0.169,0.8069,0.827,0.562,completed,Success,0.3815,0.1228,B,L3,B/L3,False,0,0
+80,3,4,REC-0001,5S,B,L2,B/L2,2745.66,0.053,0.972,0.8692,0.7939,0.5135,completed,Failure,0.0031,0.0565,B,L3,B/L3,False,0,0
+81,2,4,REC-0047,5S,B,L1,B/L1,1083.66,0.071,0.877,0.8225,0.727,0.5131,completed,Partial Success,0.0236,0.2915,B,L1,B/L1,False,0,0
+81,2,4,REC-0070,5S,B,L1,B/L1,1645.76,0.023,0.514,0.7477,0.6496,0.5062,completed,Success,0.017,0.3796,B,L2,B/L2,True,0,1
+83,1,4,REC-0028,Kaizen,B,L3,B/L3,1746.07,0.113,1.13,0.8652,0.6496,0.4452,completed,Success,0.0865,0.8647,B,L3,B/L3,False,0,0
+83,1,4,REC-0006,Manual OEE Tracking,B,L3,B/L3,1790.19,0.197,0.852,0.8542,0.6245,0.4474,completed,Failure,0.0121,0.0522,B,L3,B/L3,False,0,0
+83,2,4,REC-0029,Manual OEE Tracking,B,L3,B/L3,943.47,0.095,0.865,0.8496,0.6165,0.4391,completed,Failure,0.0058,0.053,B,L3,B/L3,False,0,0
+84,1,4,REC-0002,Visual Management,A,L1,A/L1,1540.96,0.037,0.767,0.7771,0.8796,0.5877,completed,Success,0.0264,0.5474,A,L2,A/L2,False,0,0
+84,1,4,REC-0045,Workforce Training,A,L1,A/L1,1971.51,0.259,0.431,0.8032,0.857,0.5525,completed,Failure,0.0148,0.0246,A,L2,A/L2,False,0,0
+84,3,4,REC-0048,Visual Management,A,L2,A/L2,1224.59,0.092,0.702,0.8144,0.7441,0.4891,completed,Success,0.0657,0.501,A,L3,A/L3,True,0,1
+85,1,4,REC-0004,Paper Checklists,A,L1,A/L1,1158.06,0.004,0.412,0.7667,0.7806,0.5979,completed,Success,0.0032,0.3258,A,L2,A/L2,True,0,1
+85,1,4,REC-0024,5S,A,L1,A/L1,2019.5,0.105,0.608,0.7822,0.7763,0.5817,completed,Partial Success,0.0374,0.2163,A,L2,A/L2,False,0,0
+85,2,4,REC-0026,Awareness Workshops,A,L1,A/L1,2967.55,0.373,0.546,0.8085,0.7697,0.5723,completed,Success,0.295,0.4318,A,L2,A/L2,False,0,0
+85,2,4,REC-0072,Awareness Workshops,A,L1,A/L1,3405.96,0.391,0.597,0.8525,0.7817,0.5521,completed,Success,0.3092,0.4721,B,L3,B/L3,True,1,1
+85,3,4,REC-0001,5S,A,L1,A/L1,2413.11,0.053,0.972,0.7864,0.6882,0.518,completed,Failure,0.0034,0.0615,B,L3,B/L3,False,0,0
+86,1,4,REC-0002,Visual Management,A,L1,A/L1,1271.92,0.037,0.767,0.8559,0.8939,0.6851,completed,Partial Success,0.0131,0.2726,A,L2,A/L2,True,0,1
+86,1,4,REC-0004,Paper Checklists,A,L1,A/L1,1108.75,0.004,0.412,0.7904,0.7995,0.6581,completed,Success,0.0032,0.3254,A,L2,A/L2,False,0,0
+86,3,4,REC-0001,5S,A,L1,A/L1,2310.36,0.053,0.972,0.8929,0.8363,0.6281,completed,Success,0.0419,0.7676,A,L3,A/L3,True,0,1
+86,3,4,REC-0048,Visual Management,A,L1,A/L1,1010.79,0.092,0.702,0.8523,0.7899,0.6138,completed,Partial Success,0.0327,0.2495,A,L3,A/L3,False,0,0
+87,1,4,REC-0028,Kaizen,B,L2,B/L2,1535.98,0.113,1.13,0.8947,0.8741,0.6123,completed,Success,0.0841,0.8415,B,L3,B/L3,True,0,1
+87,2,4,REC-0009,Spreadsheet Tracking,B,L2,B/L2,868.15,0.525,0.169,0.8008,0.7362,0.5768,completed,Failure,0.0313,0.0101,B,L3,B/L3,False,0,0
+87,3,4,REC-0032,Spreadsheet Tracking,B,L2,B/L2,3274.52,0.416,0.185,0.7771,0.6705,0.5466,completed,Partial Success,0.1394,0.062,B,L3,B/L3,False,0,0
+89,3,4,REC-0003,Awareness Workshops,A,L1,A/L1,1068.62,0.403,0.503,0.8345,0.6248,0.4088,completed,Success,0.3339,0.4168,A,L2,A/L2,True,0,1
+90,1,4,REC-0073,Paper Checklists,A,L3,A/L3,2286.24,0.079,0.465,0.7055,0.8127,0.5372,completed,Success,0.0572,0.3368,A,L3,A/L3,False,0,0
+90,1,4,REC-0006,Manual OEE Tracking,A,L3,A/L3,1762.37,0.197,0.852,0.8069,0.9055,0.5177,completed,Failure,0.0114,0.0494,A,L3,A/L3,False,0,0
+90,2,4,REC-0029,Manual OEE Tracking,A,L3,A/L3,928.81,0.095,0.865,0.7836,0.7925,0.4662,completed,Failure,0.0055,0.0501,A,L3,A/L3,False,0,0
+91,1,4,REC-0045,Workforce Training,A,L1,A/L1,1719.62,0.259,0.431,0.8304,0.9512,0.6315,completed,Success,0.1861,0.3097,A,L3,A/L3,False,0,0
+91,2,4,REC-0047,5S,A,L1,A/L1,954.03,0.071,0.877,0.7838,0.803,0.5733,completed,Success,0.051,0.6303,A,L4,A/L4,True,0,1
+92,1,4,REC-0045,Workforce Training,B,L1,B/L1,1886.6,0.259,0.431,0.7905,0.8864,0.618,completed,Partial Success,0.0825,0.1373,B,L2,B/L2,False,0,0
+92,2,4,REC-0047,5S,B,L1,B/L1,1046.67,0.071,0.877,0.7725,0.804,0.5841,completed,Success,0.0502,0.6206,B,L3,B/L3,True,0,1
+92,2,4,REC-0009,Spreadsheet Tracking,B,L1,B/L1,922.79,0.525,0.169,0.6967,0.7,0.5709,completed,Success,0.3715,0.1196,B,L3,B/L3,False,0,0
+92,3,4,REC-0025,Visual Management,B,L2,B/L2,584.57,0.023,0.409,0.7784,0.7508,0.5533,completed,Failure,0.0013,0.0232,B,L3,B/L3,False,0,0
+92,3,4,REC-0032,Spreadsheet Tracking,B,L2,B/L2,3480.59,0.416,0.185,0.7055,0.6328,0.52,completed,Failure,0.0236,0.0105,B,L3,B/L3,False,0,0
+93,1,4,REC-0045,Workforce Training,A,L2,A/L2,1958.4,0.259,0.431,0.8486,0.837,0.4626,completed,Failure,0.0156,0.026,A,L2,A/L2,False,0,0
+93,2,4,REC-0027,Paper Checklists,A,L2,A/L2,1374.32,0.053,0.732,0.7418,0.6956,0.4549,completed,Partial Success,0.018,0.2483,A,L2,A/L2,False,0,0
+93,3,4,REC-0048,Visual Management,A,L2,A/L2,1216.45,0.092,0.702,0.8549,0.7799,0.4375,completed,Success,0.0693,0.5291,A,L3,A/L3,True,0,1
+93,3,4,REC-0003,Awareness Workshops,A,L2,A/L2,1068.62,0.403,0.503,0.7543,0.6679,0.4162,completed,Failure,0.0243,0.0303,A,L3,A/L3,False,0,0
+96,1,4,REC-0045,Workforce Training,A,L4,A/L4,1958.4,0.259,0.431,0.8089,0.9522,0.5828,completed,Success,0.1911,0.318,A,L5,A/L5,False,0,0
+96,1,4,REC-0004,Paper Checklists,A,L4,A/L4,1334.35,0.004,0.412,0.7845,0.9017,0.5793,completed,Success,0.003,0.3039,A,L5,A/L5,False,0,0
+96,3,4,REC-0003,Awareness Workshops,A,L5,A/L5,1068.62,0.403,0.503,0.799,0.7792,0.4968,completed,Failure,0.0238,0.0297,A,L5,A/L5,False,0,0
+97,1,4,REC-0045,Workforce Training,A,L2,A/L2,1764.64,0.259,0.431,0.8688,0.8757,0.5106,completed,Partial Success,0.0875,0.1457,A,L3,A/L3,False,0,0
+98,1,4,REC-0024,5S,A,L1,A/L1,2129.87,0.105,0.608,0.8424,0.6191,0.3547,completed,Failure,0.0068,0.0391,A,L2,A/L2,False,0,0
+99,1,4,REC-0071,Visual Management,A,L1,A/L1,1190.62,0.07,0.635,0.8692,0.65,0.426,completed,Success,0.0511,0.4636,A,L2,A/L2,False,0,0
+99,3,4,REC-0003,Awareness Workshops,A,L2,A/L2,1091.32,0.403,0.503,0.8444,0.5789,0.3826,completed,Failure,0.0235,0.0294,A,L3,A/L3,True,0,1
+1,1,5,REC-0008,Digital Defect Logs,B,L2,B/L2,4898.95,0.686,0.526,0.8105,0.7756,0.4911,completed,Success,0.5044,0.3868,B,L3,B/L3,False,0,0
+3,1,5,REC-0005,Kaizen,B,L3,B/L3,3025.64,0.078,0.628,0.8494,0.8467,0.6114,completed,Success,0.0649,0.5229,B,L3,B/L3,False,0,0
+3,3,5,REC-0009,Spreadsheet Tracking,B,L3,B/L3,978.54,0.525,0.169,0.8149,0.7172,0.5516,completed,Success,0.4371,0.1407,C,L3,C/L3,True,1,0
+5,1,5,REC-0068,Workforce Training,A,L1,A/L1,2919.21,0.538,0.295,0.9,0.6722,0.4883,completed,Success,0.4254,0.2332,B,L2,B/L2,True,1,0
+6,1,5,REC-0023,Supply Chain Digitization,C,L5,C/L5,6749.48,1.385,0.192,0.807,0.7601,0.5263,completed,Partial Success,0.5425,0.0752,D,L5,D/L5,True,1,0
+8,2,5,REC-0024,5S,B,L2,B/L2,2091.28,0.105,0.608,0.8664,0.8952,0.6765,completed,Partial Success,0.039,0.2255,B,L3,B/L3,True,0,1
+8,4,5,REC-0048,Visual Management,B,L2,B/L2,1093.26,0.092,0.702,0.8596,0.8716,0.6621,completed,Success,0.0758,0.5787,B,L3,B/L3,False,0,0
+9,2,5,REC-0024,5S,A,L1,A/L1,2178.63,0.105,0.608,0.7467,0.6961,0.454,completed,Partial Success,0.0364,0.2105,A,L2,A/L2,False,0,0
+9,3,5,REC-0070,5S,A,L1,A/L1,1544.93,0.023,0.514,0.7189,0.6455,0.4452,completed,Success,0.0177,0.3955,A,L2,A/L2,False,0,0
+9,3,5,REC-0072,Awareness Workshops,A,L1,A/L1,3674.33,0.391,0.597,0.8171,0.7088,0.4302,completed,Success,0.3009,0.4594,A,L3,A/L3,True,0,1
+9,4,5,REC-0048,Visual Management,A,L2,A/L2,1138.93,0.092,0.702,0.8521,0.703,0.4139,completed,Failure,0.0057,0.0432,A,L3,A/L3,False,0,0
+10,2,5,REC-0004,Paper Checklists,A,L2,A/L2,1220.19,0.004,0.412,0.8169,0.5711,0.3367,completed,Success,0.003,0.31,A,L3,A/L3,False,0,0
+12,1,5,REC-0068,Workforce Training,C,L2,C/L2,2381.88,0.538,0.295,0.8618,0.7697,0.5155,completed,Success,0.398,0.2182,C,L2,C/L2,False,0,0
+12,1,5,REC-0013,Process Automation,C,L2,C/L2,7070.38,1.674,0.384,0.8383,0.7317,0.4878,completed,Failure,0.0991,0.0227,C,L2,C/L2,False,0,0
+12,2,5,REC-0010,Digital Checklists,C,L2,C/L2,5331.34,0.829,0.564,0.7634,0.6639,0.4895,completed,Failure,0.0491,0.0334,C,L2,C/L2,False,0,0
+14,4,5,REC-0032,Spreadsheet Tracking,B,L3,B/L3,3471.13,0.416,0.185,0.7229,0.611,0.4563,completed,Partial Success,0.1265,0.0563,B,L3,B/L3,False,0,0
+16,2,5,REC-0004,Paper Checklists,A,L1,A/L1,1277.27,0.004,0.412,0.7821,0.8841,0.6127,completed,Success,0.0033,0.3447,A,L4,A/L4,True,0,1
+16,3,5,REC-0047,5S,A,L2,A/L2,1040.03,0.071,0.877,0.7617,0.8059,0.5729,completed,Failure,0.0048,0.0587,A,L4,A/L4,False,0,0
+17,2,5,REC-0028,Kaizen,A,L3,A/L3,1575.43,0.113,1.13,0.8612,0.8847,0.5602,completed,Success,0.0904,0.904,A,L4,A/L4,True,0,1
+17,3,5,REC-0052,Manual OEE Tracking,A,L3,A/L3,909.14,0.108,0.512,0.7947,0.82,0.558,completed,Success,0.0864,0.4096,A,L4,A/L4,False,0,0
+18,2,5,REC-0045,Workforce Training,A,L1,A/L1,1980.06,0.259,0.431,0.7895,0.8436,0.4925,completed,Success,0.176,0.2928,A,L3,A/L3,False,0,0
+18,3,5,REC-0050,Paper Checklists,A,L3,A/L3,1922.2,0.016,0.714,0.6984,0.7128,0.4949,completed,Failure,0.0009,0.0388,A,L3,A/L3,False,0,0
+19,1,5,REC-0005,Kaizen,B,L3,B/L3,3073.05,0.078,0.628,0.8343,0.8206,0.4361,completed,Failure,0.0044,0.0353,B,L3,B/L3,False,0,0
+19,3,5,REC-0029,Manual OEE Tracking,B,L3,B/L3,950.13,0.095,0.865,0.8401,0.7076,0.3848,completed,Failure,0.0053,0.0487,B,L3,B/L3,False,0,0
+20,2,5,REC-0004,Paper Checklists,A,L5,A/L5,1343.67,0.004,0.412,0.8017,0.6134,0.4027,completed,Success,0.0035,0.3562,A,L5,A/L5,False,0,0
+22,2,5,REC-0002,Visual Management,A,L2,A/L2,1507.55,0.037,0.767,0.8186,0.5796,0.3032,completed,Partial Success,0.0128,0.2645,A,L3,A/L3,True,0,1
+22,4,5,REC-0025,Visual Management,A,L2,A/L2,597.64,0.023,0.409,0.8034,0.5755,0.3099,completed,Success,0.0176,0.3134,A,L3,A/L3,False,0,0
+25,1,5,REC-0008,Digital Defect Logs,B,L2,B/L2,5209.45,0.686,0.526,0.8151,0.7582,0.536,completed,Failure,0.0431,0.033,B,L2,B/L2,False,0,0
+25,2,5,REC-0024,5S,B,L2,B/L2,2328.95,0.105,0.608,0.7674,0.6853,0.5276,completed,Success,0.0824,0.4772,B,L3,B/L3,True,0,1
+25,4,5,REC-0048,Visual Management,B,L2,B/L2,1217.51,0.092,0.702,0.8514,0.711,0.5048,completed,Success,0.0722,0.5509,B,L3,B/L3,False,0,0
+27,2,5,REC-0024,5S,A,L2,A/L2,2295.77,0.105,0.608,0.8262,0.7787,0.5445,completed,Partial Success,0.0349,0.202,A,L5,A/L5,True,0,1
+28,3,5,REC-0009,Spreadsheet Tracking,B,L3,B/L3,965.99,0.525,0.169,0.7323,0.8051,0.6071,completed,Success,0.4403,0.1417,B,L3,B/L3,False,0,0
+29,2,5,REC-0004,Paper Checklists,A,L1,A/L1,1139.81,0.004,0.412,0.8161,0.5519,0.4057,completed,Failure,0.0002,0.022,A,L2,A/L2,True,0,1
+29,3,5,REC-0070,5S,A,L1,A/L1,1409.52,0.023,0.514,0.8404,0.5243,0.3821,completed,Success,0.0154,0.3438,A,L2,A/L2,False,0,0
+29,4,5,REC-0049,Awareness Workshops,A,L1,A/L1,1028.37,0.45,0.516,0.8534,0.4907,0.3506,completed,Failure,0.0241,0.0276,A,L2,A/L2,False,0,0
+29,4,5,REC-0003,Awareness Workshops,A,L1,A/L1,912.82,0.403,0.503,0.8485,0.472,0.3391,completed,Success,0.2696,0.3365,B,L2,B/L2,True,1,0
+30,2,5,REC-0045,Workforce Training,B,L2,B/L2,2002.86,0.259,0.431,0.7737,0.844,0.5234,completed,Success,0.1869,0.3109,C,L3,C/L3,True,1,0
+30,3,5,REC-0009,Spreadsheet Tracking,B,L2,B/L2,979.65,0.525,0.169,0.7055,0.6697,0.4728,completed,Success,0.3788,0.1219,C,L3,C/L3,False,0,0
+33,2,5,REC-0028,Kaizen,A,L2,A/L2,1670.61,0.113,1.13,0.8516,0.7285,0.422,completed,Success,0.0817,0.8171,A,L5,A/L5,True,0,1
+33,2,5,REC-0002,Visual Management,A,L2,A/L2,1508.89,0.037,0.767,0.8248,0.6874,0.4235,completed,Partial Success,0.012,0.2496,A,L5,A/L5,False,0,0
+33,3,5,REC-0052,Manual OEE Tracking,A,L3,A/L3,964.07,0.108,0.512,0.7392,0.5943,0.3972,completed,Success,0.0781,0.3702,A,L5,A/L5,False,0,0
+33,4,5,REC-0025,Visual Management,A,L4,A/L4,598.17,0.023,0.409,0.7298,0.5775,0.4054,completed,Success,0.0166,0.2958,A,L5,A/L5,False,0,0
+34,2,5,REC-0024,5S,A,L2,A/L2,2363.48,0.105,0.608,0.8062,0.753,0.443,completed,Failure,0.0064,0.0372,A,L3,A/L3,False,0,0
+37,1,5,REC-0068,Workforce Training,A,L1,A/L1,2310.63,0.538,0.295,0.7829,0.8828,0.5307,completed,Success,0.4112,0.2255,B,L3,B/L3,True,1,1
+38,2,5,REC-0045,Workforce Training,A,L2,A/L2,1980.63,0.259,0.431,0.857,0.8128,0.4543,completed,Partial Success,0.0893,0.1486,A,L4,A/L4,False,0,0
+38,3,5,REC-0052,Manual OEE Tracking,A,L3,A/L3,989.12,0.108,0.512,0.8418,0.7705,0.4368,completed,Failure,0.0066,0.0314,A,L4,A/L4,False,0,0
+40,1,5,REC-0008,Digital Defect Logs,B,L1,B/L1,4665.7,0.686,0.526,0.8278,0.84,0.5217,completed,Success,0.5178,0.397,B,L2,B/L2,False,0,0
+40,2,5,REC-0024,5S,B,L1,B/L1,2085.86,0.105,0.608,0.821,0.8013,0.5174,completed,Failure,0.0063,0.0367,B,L2,B/L2,False,0,0
+40,4,5,REC-0032,Spreadsheet Tracking,B,L2,B/L2,3238.77,0.416,0.185,0.7616,0.6749,0.4745,completed,Success,0.314,0.1396,C,L2,C/L2,True,1,0
+41,1,5,REC-0034,Digital Inventory,A,L2,A/L2,3781.87,0.916,0.162,0.7612,0.8233,0.6052,completed,Success,0.7498,0.1326,A,L3,A/L3,False,0,0
+41,3,5,REC-0029,Manual OEE Tracking,A,L3,A/L3,852.06,0.095,0.865,0.8179,0.8545,0.6031,completed,Success,0.0778,0.708,A,L4,A/L4,True,0,1
+41,3,5,REC-0027,Paper Checklists,A,L3,A/L3,1278.74,0.053,0.732,0.7971,0.8115,0.6049,completed,Partial Success,0.0195,0.2696,B,L4,B/L4,True,1,0
+42,1,5,REC-0008,Digital Defect Logs,B,L3,B/L3,4061.36,0.686,0.526,0.9021,0.6254,0.5184,completed,Partial Success,0.2324,0.1782,B,L3,B/L3,False,0,0
+43,1,5,REC-0034,Digital Inventory,B,L2,B/L2,3980.58,0.916,0.162,0.767,0.9469,0.6297,completed,Success,0.7146,0.1264,C,L3,C/L3,True,1,0
+43,1,5,REC-0005,Kaizen,B,L2,B/L2,2900.67,0.078,0.628,0.7802,0.8812,0.5882,completed,Failure,0.0049,0.0392,C,L3,C/L3,False,0,0
+43,2,5,REC-0028,Kaizen,B,L2,B/L2,1659.76,0.113,1.13,0.8577,0.8875,0.5497,completed,Success,0.0882,0.8815,C,L4,C/L4,True,0,1
+44,1,5,REC-0005,Kaizen,A,L2,A/L2,2734.32,0.078,0.628,0.8418,0.8365,0.4578,completed,Failure,0.0047,0.0376,A,L2,A/L2,False,0,0
+44,2,5,REC-0002,Visual Management,A,L2,A/L2,1413.12,0.037,0.767,0.7808,0.7567,0.4508,completed,Failure,0.0022,0.0459,A,L2,A/L2,False,0,0
+44,2,5,REC-0028,Kaizen,A,L2,A/L2,1564.58,0.113,1.13,0.8257,0.7708,0.4253,completed,Failure,0.0068,0.0676,A,L2,A/L2,False,0,0
+44,4,5,REC-0025,Visual Management,A,L2,A/L2,560.2,0.023,0.409,0.7891,0.6584,0.4005,completed,Failure,0.0014,0.0245,A,L2,A/L2,False,0,0
+44,4,5,REC-0048,Visual Management,A,L2,A/L2,1123.0,0.092,0.702,0.7744,0.6287,0.3835,completed,Failure,0.0055,0.042,A,L3,A/L3,True,0,1
+45,1,5,REC-0008,Digital Defect Logs,B,L3,B/L3,4593.0,0.686,0.526,0.8796,0.9093,0.6606,completed,Success,0.528,0.4048,C,L4,C/L4,False,0,0
+46,2,5,REC-0028,Kaizen,B,L2,B/L2,1630.17,0.113,1.13,0.8601,0.9207,0.5833,completed,Partial Success,0.0359,0.359,B,L4,B/L4,False,0,0
+48,1,5,REC-0034,Digital Inventory,A,L2,A/L2,3565.42,0.916,0.162,0.8232,0.7546,0.4987,completed,Failure,0.0532,0.0094,A,L3,A/L3,False,0,0
+48,2,5,REC-0002,Visual Management,A,L2,A/L2,1342.74,0.037,0.767,0.8276,0.724,0.5114,completed,Partial Success,0.0121,0.2506,A,L4,A/L4,True,0,1
+48,3,5,REC-0051,Kaizen,A,L3,A/L3,3718.78,0.086,1.06,0.8716,0.6751,0.4524,completed,Success,0.0624,0.7696,A,L4,A/L4,False,0,0
+48,3,5,REC-0050,Paper Checklists,A,L3,A/L3,1667.7,0.016,0.714,0.8206,0.6231,0.4648,completed,Failure,0.0009,0.0415,A,L4,A/L4,False,0,0
+49,2,5,REC-0024,5S,B,L1,B/L1,2209.77,0.105,0.608,0.815,0.7744,0.4655,completed,Success,0.0773,0.4475,C,L3,C/L3,False,0,0
+49,2,5,REC-0071,Visual Management,B,L1,B/L1,1107.16,0.07,0.635,0.8545,0.7792,0.4598,completed,Partial Success,0.0232,0.2103,C,L4,C/L4,True,0,1
+50,4,5,REC-0003,Awareness Workshops,A,L1,A/L1,1035.66,0.403,0.503,0.8324,0.5667,0.33,completed,Partial Success,0.1336,0.1667,A,L1,A/L1,False,0,0
+52,2,5,REC-0002,Visual Management,A,L1,A/L1,1245.19,0.037,0.767,0.7953,0.8556,0.6138,completed,Success,0.0285,0.5915,B,L3,B/L3,False,0,0
+53,3,5,REC-0009,Spreadsheet Tracking,B,L3,B/L3,938.95,0.525,0.169,0.7159,0.7056,0.5207,completed,Partial Success,0.1747,0.0562,B,L4,B/L4,False,0,0
+54,1,5,REC-0008,Digital Defect Logs,B,L1,B/L1,4550.59,0.686,0.526,0.8541,0.6465,0.4425,completed,Success,0.5712,0.438,B,L2,B/L2,True,0,1
+55,4,5,REC-0048,Visual Management,B,L2,B/L2,1220.35,0.092,0.702,0.8367,0.5575,0.3656,completed,Failure,0.0052,0.04,B,L2,B/L2,False,0,0
+56,1,5,REC-0008,Digital Defect Logs,B,L2,B/L2,4432.45,0.686,0.526,0.8574,0.9788,0.7486,completed,Partial Success,0.2177,0.1669,C,L3,C/L3,True,1,0
+56,3,5,REC-0009,Spreadsheet Tracking,B,L2,B/L2,815.75,0.525,0.169,0.7418,0.6534,0.6,completed,Success,0.3702,0.1192,C,L3,C/L3,False,0,0
+57,1,5,REC-0034,Digital Inventory,A,L2,A/L2,3878.86,0.916,0.162,0.774,0.907,0.6245,completed,Partial Success,0.3356,0.0594,A,L2,A/L2,False,0,0
+57,4,5,REC-0003,Awareness Workshops,A,L2,A/L2,1019.8,0.403,0.503,0.8488,0.8846,0.6016,completed,Success,0.3281,0.4096,A,L3,A/L3,True,0,1
+58,2,5,REC-0045,Workforce Training,A,L3,A/L3,1904.83,0.259,0.431,0.7981,0.8499,0.6081,completed,Partial Success,0.0958,0.1595,A,L4,A/L4,False,0,0
+60,3,5,REC-0026,Awareness Workshops,A,L1,A/L1,3389.43,0.373,0.546,0.8322,0.6094,0.3495,completed,Failure,0.0217,0.0317,A,L2,A/L2,False,0,0
+61,2,5,REC-0045,Workforce Training,B,L1,B/L1,1687.13,0.259,0.431,0.8693,0.6334,0.3839,completed,Success,0.2019,0.3359,B,L2,B/L2,False,0,0
+61,2,5,REC-0024,5S,B,L1,B/L1,2004.6,0.105,0.608,0.8397,0.5807,0.3696,completed,Failure,0.0065,0.0379,B,L2,B/L2,False,0,0
+62,1,5,REC-0034,Digital Inventory,A,L2,A/L2,4110.68,0.916,0.162,0.7519,0.93,0.6332,completed,Success,0.6508,0.1151,B,L2,B/L2,True,1,0
+62,2,5,REC-0024,5S,A,L2,A/L2,2353.33,0.105,0.608,0.8545,0.9426,0.5982,completed,Success,0.0746,0.432,B,L3,B/L3,True,0,1
+62,2,5,REC-0004,Paper Checklists,A,L2,A/L2,1349.49,0.004,0.412,0.8057,0.8784,0.5879,completed,Partial Success,0.0013,0.1317,B,L3,B/L3,False,0,0
+62,2,5,REC-0028,Kaizen,A,L2,A/L2,1714.01,0.113,1.13,0.8432,0.885,0.5565,completed,Success,0.0803,0.8029,B,L4,B/L4,True,0,1
+62,3,5,REC-0027,Paper Checklists,A,L2,A/L2,1389.92,0.053,0.732,0.7772,0.7895,0.5605,completed,Partial Success,0.0169,0.234,B,L4,B/L4,False,0,0
+62,4,5,REC-0001,5S,A,L2,A/L2,2812.01,0.053,0.972,0.8397,0.7837,0.512,completed,Success,0.0377,0.6906,B,L5,B/L5,True,0,1
+63,3,5,REC-0051,Kaizen,A,L3,A/L3,3723.72,0.086,1.06,0.8775,0.7907,0.5393,completed,Success,0.0698,0.8605,A,L4,A/L4,False,0,0
+63,3,5,REC-0050,Paper Checklists,A,L3,A/L3,1669.92,0.016,0.714,0.8265,0.7348,0.5512,completed,Failure,0.001,0.0464,A,L4,A/L4,False,0,0
+63,4,5,REC-0025,Visual Management,A,L4,A/L4,533.01,0.023,0.409,0.7537,0.6354,0.5128,completed,Success,0.0187,0.332,A,L5,A/L5,True,0,1
+64,3,5,REC-0009,Spreadsheet Tracking,B,L2,B/L2,917.49,0.525,0.169,0.7935,0.7586,0.577,completed,Partial Success,0.1984,0.0639,B,L2,B/L2,False,0,0
+65,1,5,REC-0068,Workforce Training,A,L5,A/L5,2850.48,0.538,0.295,0.8416,0.6398,0.4154,completed,Success,0.4137,0.2269,A,L5,A/L5,False,0,0
+65,2,5,REC-0045,Workforce Training,A,L5,A/L5,1937.89,0.259,0.431,0.8296,0.5923,0.3934,completed,Failure,0.0159,0.0265,A,L5,A/L5,False,0,0
+65,2,5,REC-0024,5S,A,L5,A/L5,2302.54,0.105,0.608,0.8033,0.5604,0.3901,completed,Partial Success,0.0363,0.2104,A,L5,A/L5,False,0,0
+67,1,5,REC-0005,Kaizen,A,L3,A/L3,2528.33,0.078,0.628,0.8383,0.6117,0.3411,completed,Partial Success,0.0274,0.2203,A,L3,A/L3,False,0,0
+68,1,5,REC-0005,Kaizen,A,L2,A/L2,2861.88,0.078,0.628,0.8018,0.8185,0.3927,completed,Success,0.0669,0.5387,A,L2,A/L2,False,0,0
+68,2,5,REC-0004,Paper Checklists,A,L2,A/L2,1289.31,0.004,0.412,0.7445,0.7347,0.3914,completed,Partial Success,0.0015,0.159,A,L2,A/L2,False,0,0
+70,1,5,REC-0005,Kaizen,A,L2,A/L2,2672.26,0.078,0.628,0.8387,0.8299,0.5678,completed,Failure,0.0053,0.0428,A,L3,A/L3,False,0,0
+70,2,5,REC-0002,Visual Management,A,L2,A/L2,1381.05,0.037,0.767,0.8207,0.7617,0.5429,completed,Success,0.0315,0.6531,A,L3,A/L3,False,0,0
+70,3,5,REC-0027,Paper Checklists,A,L2,A/L2,1239.94,0.053,0.732,0.7607,0.6635,0.5226,completed,Success,0.0451,0.6233,A,L4,A/L4,True,0,1
+72,2,5,REC-0004,Paper Checklists,A,L2,A/L2,1226.02,0.004,0.412,0.7906,0.7446,0.4881,completed,Failure,0.0002,0.0243,A,L4,A/L4,False,0,0
+75,2,5,REC-0045,Workforce Training,A,L1,A/L1,1832.46,0.259,0.431,0.9005,0.8607,0.591,completed,Success,0.2072,0.3448,A,L2,A/L2,True,0,1
+76,3,5,REC-0047,5S,A,L2,A/L2,965.41,0.071,0.877,0.8107,0.7844,0.4866,completed,Success,0.0616,0.7607,A,L4,A/L4,True,0,1
+77,2,5,REC-0024,5S,A,L2,A/L2,2399.37,0.105,0.608,0.7515,0.7245,0.4751,completed,Success,0.0825,0.4779,A,L4,A/L4,True,0,1
+77,3,5,REC-0029,Manual OEE Tracking,A,L3,A/L3,944.27,0.095,0.865,0.814,0.7289,0.4446,completed,Success,0.0747,0.6799,A,L5,A/L5,True,0,1
+77,3,5,REC-0051,Kaizen,A,L3,A/L3,4371.39,0.086,1.06,0.8494,0.7295,0.4229,completed,Failure,0.0054,0.0667,A,L5,A/L5,False,0,0
+78,4,5,REC-0032,Spreadsheet Tracking,B,L3,B/L3,3584.68,0.416,0.185,0.7261,0.7948,0.5498,completed,Failure,0.0282,0.0125,B,L3,B/L3,False,0,0
+79,1,5,REC-0034,Digital Inventory,A,L3,A/L3,3466.07,0.916,0.162,0.877,0.8721,0.6266,completed,Failure,0.0613,0.0108,A,L3,A/L3,False,0,0
+80,2,5,REC-0028,Kaizen,B,L2,B/L2,1673.57,0.113,1.13,0.8518,0.8389,0.5343,completed,Failure,0.0062,0.0621,B,L3,B/L3,False,0,0
+81,1,5,REC-0008,Digital Defect Logs,B,L1,B/L1,5191.27,0.686,0.526,0.7905,0.7156,0.5063,completed,Success,0.5028,0.3856,B,L2,B/L2,False,0,0
+83,1,5,REC-0023,Supply Chain Digitization,B,L3,B/L3,7820.85,1.385,0.192,0.8598,0.668,0.4353,completed,Success,1.0728,0.1487,C,L4,C/L4,True,1,1
+84,2,5,REC-0045,Workforce Training,A,L1,A/L1,1971.51,0.259,0.431,0.8022,0.8449,0.5461,completed,Partial Success,0.0795,0.1323,A,L3,A/L3,False,0,0
+84,2,5,REC-0002,Visual Management,A,L1,A/L1,1540.96,0.037,0.767,0.768,0.7658,0.5259,completed,Failure,0.002,0.0418,A,L3,A/L3,False,0,0
+84,3,5,REC-0026,Awareness Workshops,A,L2,A/L2,3442.17,0.373,0.546,0.8271,0.7273,0.4859,completed,Partial Success,0.1145,0.1676,A,L3,A/L3,False,0,0
+85,2,5,REC-0004,Paper Checklists,A,L1,A/L1,1158.06,0.004,0.412,0.756,0.6695,0.5291,completed,Success,0.0031,0.3164,B,L3,B/L3,False,0,0
+86,2,5,REC-0004,Paper Checklists,A,L1,A/L1,1108.75,0.004,0.412,0.788,0.7719,0.6397,completed,Partial Success,0.0013,0.1361,A,L3,A/L3,False,0,0
+87,2,5,REC-0002,Visual Management,B,L2,B/L2,1387.28,0.037,0.767,0.8335,0.7171,0.5485,completed,Partial Success,0.0123,0.2553,B,L3,B/L3,False,0,0
+87,4,5,REC-0032,Spreadsheet Tracking,B,L3,B/L3,3274.52,0.416,0.185,0.7701,0.5983,0.4993,completed,Failure,0.0246,0.0109,B,L3,B/L3,False,0,0
+88,2,5,REC-0024,5S,A,L2,A/L2,2279.52,0.105,0.608,0.8497,0.599,0.4153,completed,Failure,0.0063,0.0363,A,L3,A/L3,False,0,0
+90,2,5,REC-0045,Workforce Training,A,L3,A/L3,1986.33,0.259,0.431,0.7878,0.8517,0.4915,completed,Success,0.177,0.2946,A,L4,A/L4,True,0,1
+90,3,5,REC-0051,Kaizen,A,L3,A/L3,4299.84,0.086,1.06,0.814,0.7836,0.4391,completed,Success,0.0588,0.7245,A,L4,A/L4,False,0,0
+90,3,5,REC-0029,Manual OEE Tracking,A,L3,A/L3,928.81,0.095,0.865,0.7784,0.7263,0.4344,completed,Partial Success,0.0292,0.266,A,L5,A/L5,True,0,1
+91,2,5,REC-0004,Paper Checklists,A,L1,A/L1,1171.65,0.004,0.412,0.8012,0.841,0.5918,completed,Success,0.0028,0.2874,A,L4,A/L4,False,0,0
+91,3,5,REC-0051,Kaizen,A,L3,A/L3,3722.48,0.086,1.06,0.852,0.816,0.5366,completed,Failure,0.0048,0.0592,A,L4,A/L4,False,0,0
+91,4,5,REC-0003,Awareness Workshops,A,L4,A/L4,938.32,0.403,0.503,0.8187,0.7519,0.5231,completed,Success,0.2811,0.3509,A,L4,A/L4,False,0,0
+92,1,5,REC-0005,Kaizen,B,L1,B/L1,2853.26,0.078,0.628,0.755,0.8995,0.6483,completed,Success,0.0524,0.4223,B,L3,B/L3,False,0,0
+93,3,5,REC-0026,Awareness Workshops,A,L2,A/L2,3419.28,0.373,0.546,0.7695,0.6976,0.4377,completed,Success,0.2725,0.3989,A,L3,A/L3,False,0,0
+94,2,5,REC-0045,Workforce Training,A,L2,A/L2,1862.09,0.259,0.431,0.8338,0.6092,0.3694,completed,Failure,0.0161,0.0269,A,L3,A/L3,False,0,0
+96,2,5,REC-0006,Manual OEE Tracking,A,L4,A/L4,1737.6,0.197,0.852,0.7887,0.8253,0.5309,completed,Success,0.1347,0.5824,A,L5,A/L5,False,0,0
+96,4,5,REC-0001,5S,A,L5,A/L5,2780.45,0.053,0.972,0.7867,0.709,0.4632,completed,Success,0.0362,0.6644,A,L5,A/L5,False,0,0
+97,1,5,REC-0005,Kaizen,A,L2,A/L2,2668.82,0.078,0.628,0.8547,0.82,0.4843,completed,Failure,0.0044,0.0354,A,L3,A/L3,False,0,0
+97,2,5,REC-0002,Visual Management,A,L2,A/L2,1379.27,0.037,0.767,0.7939,0.7452,0.4768,completed,Success,0.0261,0.5405,A,L3,A/L3,False,0,0
+97,2,5,REC-0024,5S,A,L2,A/L2,2096.69,0.105,0.608,0.8139,0.7176,0.4526,completed,Success,0.074,0.4285,A,L4,A/L4,True,0,1
+97,3,5,REC-0027,Paper Checklists,A,L3,A/L3,1238.34,0.053,0.732,0.8282,0.6932,0.4479,completed,Success,0.0374,0.5159,A,L4,A/L4,False,0,0
+97,3,5,REC-0029,Manual OEE Tracking,A,L3,A/L3,825.15,0.095,0.865,0.8578,0.6706,0.4091,completed,Partial Success,0.0301,0.2743,A,L5,A/L5,True,0,1
+1,1,6,REC-0031,Digital Defect Logs,B,L2,B/L2,5278.5,0.858,0.342,0.7952,0.8087,0.5292,completed,Partial Success,0.2753,0.1097,C,L3,C/L3,True,1,0
+1,2,6,REC-0034,Digital Inventory,B,L2,B/L2,3825.63,0.916,0.162,0.829,0.7773,0.484,completed,Failure,0.0522,0.0092,C,L3,C/L3,False,0,0
+1,3,6,REC-0024,5S,B,L2,B/L2,2190.14,0.105,0.608,0.7573,0.6452,0.4536,completed,Failure,0.006,0.0347,C,L3,C/L3,False,0,0
+2,3,6,REC-0045,Workforce Training,A,L3,A/L3,1867.79,0.259,0.431,0.83,0.5718,0.3965,completed,Failure,0.0158,0.0263,A,L3,A/L3,False,0,0
+2,3,6,REC-0073,Paper Checklists,A,L3,A/L3,2149.8,0.079,0.465,0.8212,0.5497,0.4021,completed,Failure,0.0048,0.0284,A,L4,A/L4,True,0,1
+2,4,6,REC-0027,Paper Checklists,A,L3,A/L3,1310.73,0.053,0.732,0.831,0.5509,0.4042,completed,Failure,0.0032,0.0446,A,L4,A/L4,False,0,0
+3,1,6,REC-0033,Digital Checklists,B,L3,B/L3,2519.22,0.846,0.522,0.7994,0.7666,0.5767,completed,Success,0.7132,0.4401,D,L4,D/L4,True,1,1
+3,2,6,REC-0005,Kaizen,B,L3,B/L3,3025.64,0.078,0.628,0.8439,0.7867,0.5748,completed,Partial Success,0.0296,0.2382,D,L4,D/L4,False,0,0
+4,1,6,REC-0031,Digital Defect Logs,B,L2,B/L2,4602.87,0.858,0.342,0.8866,0.6404,0.4856,completed,Success,0.6904,0.2752,C,L2,C/L2,True,1,0
+4,1,6,REC-0022,Workforce Training,B,L2,B/L2,4080.97,0.556,0.418,0.8724,0.6015,0.468,completed,Success,0.4474,0.3363,C,L3,C/L3,True,0,1
+5,3,6,REC-0045,Workforce Training,A,L1,A/L1,1984.62,0.259,0.431,0.8875,0.6206,0.4602,completed,Success,0.2073,0.345,B,L2,B/L2,False,0,0
+8,1,6,REC-0031,Digital Defect Logs,B,L2,B/L2,5040.24,0.858,0.342,0.8844,0.9169,0.6802,completed,Success,0.7165,0.2856,C,L4,C/L4,True,1,1
+9,3,6,REC-0004,Paper Checklists,A,L1,A/L1,1249.31,0.004,0.412,0.7228,0.6141,0.4229,completed,Failure,0.0002,0.0257,A,L3,A/L3,False,0,0
+11,5,6,REC-0025,Visual Management,A,L2,A/L2,590.22,0.023,0.409,0.8205,0.5875,0.3864,completed,Failure,0.0015,0.0261,A,L2,A/L2,False,0,0
+12,1,6,REC-0033,Digital Checklists,C,L2,C/L2,2039.12,0.846,0.522,0.7731,0.7528,0.54,completed,Success,0.6198,0.3824,D,L3,D/L3,True,1,1
+13,2,6,REC-0068,Workforce Training,A,L5,A/L5,2578.04,0.538,0.295,0.8993,0.8238,0.5974,completed,Partial Success,0.1656,0.0908,A,L5,A/L5,False,0,0
+13,3,6,REC-0004,Paper Checklists,A,L5,A/L5,1194.18,0.004,0.412,0.7873,0.7166,0.5873,completed,Success,0.0027,0.2819,A,L5,A/L5,False,0,0
+13,3,6,REC-0006,Manual OEE Tracking,A,L5,A/L5,1555.06,0.197,0.852,0.7977,0.7049,0.5702,completed,Success,0.1348,0.5829,A,L5,A/L5,False,0,0
+14,1,6,REC-0031,Digital Defect Logs,B,L3,B/L3,5387.85,0.858,0.342,0.8607,1.0,0.6101,completed,Success,0.5884,0.2345,C,L3,C/L3,True,1,0
+14,2,6,REC-0008,Digital Defect Logs,B,L3,B/L3,5000.43,0.686,0.526,0.8238,0.9162,0.5636,completed,Success,0.4705,0.3607,C,L3,C/L3,False,0,0
+14,3,6,REC-0010,Digital Checklists,B,L3,B/L3,6194.43,0.829,0.564,0.862,0.8696,0.5251,completed,Success,0.5685,0.3868,D,L4,D/L4,True,1,1
+15,1,6,REC-0022,Workforce Training,A,L2,A/L2,4397.85,0.556,0.418,0.8503,0.7772,0.5887,completed,Success,0.4324,0.3251,A,L3,A/L3,True,0,1
+15,4,6,REC-0047,5S,A,L2,A/L2,960.99,0.071,0.877,0.828,0.7217,0.5587,completed,Success,0.0552,0.6821,B,L3,B/L3,True,1,0
+16,3,6,REC-0045,Workforce Training,A,L2,A/L2,1874.63,0.259,0.431,0.7764,0.8464,0.5822,completed,Success,0.2194,0.3651,A,L4,A/L4,False,0,0
+17,1,6,REC-0022,Workforce Training,A,L3,A/L3,4622.13,0.556,0.418,0.8664,0.9255,0.597,completed,Failure,0.0361,0.0271,A,L4,A/L4,False,0,0
+17,4,6,REC-0052,Manual OEE Tracking,A,L3,A/L3,909.14,0.108,0.512,0.7937,0.8076,0.5511,completed,Success,0.0875,0.415,A,L5,A/L5,True,0,1
+18,1,6,REC-0022,Workforce Training,A,L1,A/L1,5027.27,0.556,0.418,0.8413,0.9499,0.5328,completed,Success,0.3582,0.2693,B,L3,B/L3,True,1,0
+18,2,6,REC-0068,Workforce Training,A,L1,A/L1,2912.51,0.538,0.295,0.7984,0.9046,0.517,completed,Partial Success,0.156,0.0855,B,L4,B/L4,True,0,1
+18,4,6,REC-0029,Manual OEE Tracking,A,L3,A/L3,925.88,0.095,0.865,0.7807,0.7257,0.4385,completed,Success,0.0612,0.5573,B,L4,B/L4,False,0,0
+18,4,6,REC-0050,Paper Checklists,A,L3,A/L3,1922.2,0.016,0.714,0.6899,0.6153,0.443,completed,Partial Success,0.0046,0.207,B,L4,B/L4,False,0,0
+19,1,6,REC-0007,DMAIC,B,L3,B/L3,3571.29,0.168,1.432,0.8088,0.858,0.4542,completed,Success,0.1167,0.9951,B,L4,B/L4,True,0,1
+19,3,6,REC-0012,Data Analytics,B,L3,B/L3,7256.69,1.091,0.395,0.8719,0.7515,0.3871,completed,Failure,0.0606,0.022,B,L4,B/L4,False,0,0
+21,2,6,REC-0023,Supply Chain Digitization,B,L3,B/L3,7173.61,1.385,0.192,0.8251,0.777,0.53,completed,Partial Success,0.5197,0.072,C,L4,C/L4,True,1,0
+23,1,6,REC-0035,Data Analytics,C,L4,C/L4,4555.83,1.233,0.271,0.9125,0.6913,0.5328,completed,Partial Success,0.451,0.0991,C,L4,C/L4,False,0,0
+25,1,6,REC-0031,Digital Defect Logs,B,L2,B/L2,5613.06,0.858,0.342,0.7974,0.7659,0.5613,completed,Partial Success,0.286,0.114,C,L3,C/L3,True,1,0
+25,2,6,REC-0034,Digital Inventory,B,L2,B/L2,4068.1,0.916,0.162,0.8337,0.7592,0.5282,completed,Success,0.6784,0.12,C,L3,C/L3,False,0,0
+26,1,6,REC-0022,Workforce Training,A,L1,A/L1,4432.58,0.556,0.418,0.8233,0.8155,0.5097,completed,Success,0.4279,0.3217,B,L2,B/L2,True,1,1
+26,5,6,REC-0025,Visual Management,A,L1,A/L1,540.95,0.023,0.409,0.7412,0.66,0.4629,completed,Success,0.0177,0.3147,B,L2,B/L2,False,0,0
+27,3,6,REC-0004,Paper Checklists,A,L2,A/L2,1316.49,0.004,0.412,0.7886,0.7019,0.5177,completed,Success,0.0029,0.3015,A,L5,A/L5,False,0,0
+27,4,6,REC-0029,Manual OEE Tracking,A,L4,A/L4,903.5,0.095,0.865,0.8405,0.688,0.4797,completed,Success,0.0695,0.633,A,L5,A/L5,False,0,0
+28,4,6,REC-0029,Manual OEE Tracking,B,L3,B/L3,923.48,0.095,0.865,0.8163,0.8806,0.5969,completed,Success,0.0807,0.7346,B,L4,B/L4,True,0,1
+29,3,6,REC-0024,5S,A,L1,A/L1,1987.67,0.105,0.608,0.8503,0.5448,0.3871,completed,Failure,0.0056,0.0323,B,L2,B/L2,False,0,0
+29,3,6,REC-0045,Workforce Training,A,L1,A/L1,1672.89,0.259,0.431,0.8449,0.5111,0.3602,completed,Success,0.1721,0.2864,B,L3,B/L3,True,0,1
+29,5,6,REC-0025,Visual Management,B,L2,B/L2,518.35,0.023,0.409,0.8272,0.4571,0.3433,completed,Success,0.0153,0.2718,B,L3,B/L3,False,0,0
+32,1,6,REC-0022,Workforce Training,C,L4,C/L4,4818.91,0.556,0.418,0.851,1.0,0.7057,completed,Success,0.459,0.3451,C,L4,C/L4,False,0,0
+32,1,6,REC-0007,DMAIC,C,L4,C/L4,3335.9,0.168,1.432,0.8693,0.9984,0.6702,completed,Success,0.1387,1.1822,C,L5,C/L5,True,0,1
+32,1,6,REC-0016,Predictive Quality Analytics,C,L4,C/L4,13246.9,1.449,0.719,0.876,0.9704,0.6226,completed,Partial Success,0.5383,0.2671,D,L5,D/L5,True,1,0
+34,2,6,REC-0005,Kaizen,A,L2,A/L2,3008.41,0.078,0.628,0.8425,0.8028,0.4463,completed,Failure,0.0048,0.0389,A,L3,A/L3,False,0,0
+34,4,6,REC-0052,Manual OEE Tracking,A,L3,A/L3,993.39,0.108,0.512,0.8366,0.7593,0.427,completed,Failure,0.0067,0.0317,A,L3,A/L3,False,0,0
+35,3,6,REC-0024,5S,A,L2,A/L2,2221.28,0.105,0.608,0.8513,0.6352,0.4381,completed,Success,0.0906,0.5244,A,L2,A/L2,False,0,0
+36,1,6,REC-0022,Workforce Training,A,L1,A/L1,4186.6,0.556,0.418,0.8837,0.8464,0.5402,completed,Success,0.3821,0.2872,A,L3,A/L3,False,0,0
+36,3,6,REC-0002,Visual Management,A,L2,A/L2,1288.84,0.037,0.767,0.7999,0.7352,0.5067,completed,Partial Success,0.0114,0.2372,A,L4,A/L4,True,0,1
+36,4,6,REC-0051,Kaizen,A,L3,A/L3,3569.51,0.086,1.06,0.8608,0.718,0.4591,completed,Partial Success,0.0266,0.3278,B,L4,B/L4,True,1,0
+37,3,6,REC-0002,Visual Management,A,L1,A/L1,1227.82,0.037,0.767,0.7642,0.7563,0.4823,completed,Partial Success,0.0126,0.2618,B,L3,B/L3,False,0,0
+40,4,6,REC-0009,Spreadsheet Tracking,B,L2,B/L2,858.67,0.525,0.169,0.7879,0.6764,0.4604,completed,Success,0.3911,0.1259,C,L2,C/L2,False,0,0
+41,1,6,REC-0022,Workforce Training,A,L2,A/L2,4626.47,0.556,0.418,0.8714,0.9871,0.6643,completed,Success,0.461,0.3465,B,L4,B/L4,False,0,0
+42,1,6,REC-0007,DMAIC,B,L3,B/L3,2685.84,0.168,1.432,0.9468,0.6621,0.5306,completed,Success,0.1282,1.0924,B,L4,B/L4,True,0,1
+42,2,6,REC-0005,Kaizen,B,L3,B/L3,2311.13,0.078,0.628,0.8713,0.547,0.4739,completed,Success,0.0595,0.4791,B,L5,B/L5,True,0,1
+42,4,6,REC-0029,Manual OEE Tracking,B,L3,B/L3,714.56,0.095,0.865,0.8825,0.5537,0.4806,completed,Success,0.0725,0.6599,B,L5,B/L5,False,0,0
+43,1,6,REC-0022,Workforce Training,B,L2,B/L2,4869.55,0.556,0.418,0.8415,0.9603,0.6125,completed,Failure,0.0352,0.0264,C,L4,C/L4,False,0,0
+43,3,6,REC-0002,Visual Management,B,L2,B/L2,1499.09,0.037,0.767,0.782,0.8134,0.5565,completed,Success,0.0292,0.6061,C,L5,C/L5,True,0,1
+43,4,6,REC-0009,Spreadsheet Tracking,B,L3,B/L3,938.12,0.525,0.169,0.7272,0.7498,0.552,completed,Partial Success,0.1867,0.0601,C,L5,C/L5,False,0,0
+44,4,6,REC-0026,Awareness Workshops,A,L2,A/L2,3156.6,0.373,0.546,0.796,0.6815,0.4138,completed,Failure,0.0216,0.0316,A,L3,A/L3,False,0,0
+45,2,6,REC-0023,Supply Chain Digitization,B,L3,B/L3,6698.67,1.385,0.192,0.8708,0.8423,0.6104,completed,Success,1.0808,0.1498,D,L4,D/L4,True,1,0
+45,3,6,REC-0028,Kaizen,B,L3,B/L3,1495.54,0.113,1.13,0.8607,0.7722,0.5781,completed,Success,0.0882,0.8818,D,L5,D/L5,True,0,1
+45,3,6,REC-0012,Data Analytics,B,L3,B/L3,6171.88,1.091,0.395,0.9391,0.7526,0.5429,completed,Partial Success,0.3831,0.1387,D,L5,D/L5,False,0,0
+46,2,6,REC-0034,Digital Inventory,B,L2,B/L2,3909.61,0.916,0.162,0.7602,0.8623,0.5999,completed,Success,0.642,0.1135,C,L5,C/L5,True,1,1
+47,1,6,REC-0022,Workforce Training,A,L2,A/L2,4723.41,0.556,0.418,0.875,1.0,0.6325,completed,Success,0.3797,0.2854,B,L4,B/L4,True,1,0
+47,3,6,REC-0002,Visual Management,A,L2,A/L2,1454.1,0.037,0.767,0.81,0.8088,0.5388,completed,Failure,0.002,0.0419,B,L4,B/L4,False,0,0
+50,3,6,REC-0071,Visual Management,A,L1,A/L1,1129.89,0.07,0.635,0.8244,0.5672,0.3411,completed,Failure,0.0042,0.0379,A,L1,A/L1,False,0,0
+52,4,6,REC-0009,Spreadsheet Tracking,B,L3,B/L3,779.23,0.525,0.169,0.7326,0.6964,0.5502,completed,Failure,0.0321,0.0103,B,L3,B/L3,False,0,0
+53,2,6,REC-0005,Kaizen,B,L2,B/L2,2903.25,0.078,0.628,0.7677,0.8215,0.5482,completed,Failure,0.0047,0.0377,B,L4,B/L4,False,0,0
+53,2,6,REC-0034,Digital Inventory,B,L2,B/L2,3984.12,0.916,0.162,0.7454,0.7726,0.5265,completed,Success,0.6868,0.1215,C,L4,C/L4,True,1,0
+53,3,6,REC-0012,Data Analytics,B,L3,B/L3,6855.74,1.091,0.395,0.9041,0.8275,0.493,completed,Failure,0.0654,0.0237,C,L4,C/L4,False,0,0
+54,3,6,REC-0024,5S,B,L1,B/L1,2034.4,0.105,0.608,0.8553,0.6314,0.4474,completed,Partial Success,0.0391,0.2263,B,L2,B/L2,False,0,0
+54,3,6,REC-0071,Visual Management,B,L1,B/L1,1019.29,0.07,0.635,0.8527,0.6137,0.4426,completed,Partial Success,0.0261,0.2364,B,L2,B/L2,False,0,0
+56,2,6,REC-0008,Digital Defect Logs,B,L2,B/L2,4432.45,0.686,0.526,0.8457,0.8247,0.6488,completed,Partial Success,0.2177,0.1669,C,L4,C/L4,True,0,1
+56,2,6,REC-0005,Kaizen,B,L2,B/L2,2522.29,0.078,0.628,0.7932,0.756,0.6336,completed,Partial Success,0.0248,0.1993,C,L4,C/L4,False,0,0
+56,3,6,REC-0045,Workforce Training,B,L2,B/L2,1667.76,0.259,0.431,0.8239,0.6926,0.5745,completed,Failure,0.0146,0.0243,C,L4,C/L4,False,0,0
+57,2,6,REC-0005,Kaizen,A,L2,A/L2,2826.54,0.078,0.628,0.7797,0.8241,0.5936,completed,Success,0.0643,0.5179,A,L3,A/L3,False,0,0
+59,1,6,REC-0022,Workforce Training,A,L1,A/L1,5095.27,0.556,0.418,0.8357,0.6166,0.3608,completed,Failure,0.0354,0.0266,A,L2,A/L2,False,0,0
+59,5,6,REC-0048,Visual Management,A,L2,A/L2,1246.54,0.092,0.702,0.8245,0.5863,0.3444,completed,Success,0.0732,0.5586,A,L2,A/L2,False,0,0
+61,1,6,REC-0022,Workforce Training,B,L1,B/L1,4283.54,0.556,0.418,0.8822,0.6447,0.3959,completed,Partial Success,0.1974,0.1484,C,L2,C/L2,True,1,0
+62,2,6,REC-0005,Kaizen,A,L2,A/L2,2995.48,0.078,0.628,0.7584,0.783,0.5448,completed,Partial Success,0.0247,0.199,B,L5,B/L5,False,0,0
+62,3,6,REC-0004,Paper Checklists,A,L2,A/L2,1349.49,0.004,0.412,0.7964,0.7598,0.5234,completed,Failure,0.0002,0.0232,B,L5,B/L5,False,0,0
+62,4,6,REC-0047,5S,A,L2,A/L2,1098.84,0.071,0.877,0.7762,0.711,0.4997,completed,Success,0.05,0.6176,B,L5,B/L5,False,0,0
+63,2,6,REC-0005,Kaizen,A,L3,A/L3,2601.59,0.078,0.628,0.8421,0.8023,0.5649,completed,Success,0.0617,0.497,A,L5,A/L5,False,0,0
+63,3,6,REC-0045,Workforce Training,A,L3,A/L3,1720.19,0.259,0.431,0.8689,0.743,0.5196,completed,Success,0.205,0.3411,A,L5,A/L5,False,0,0
+65,3,6,REC-0002,Visual Management,A,L5,A/L5,1514.68,0.037,0.767,0.8064,0.5565,0.3871,completed,Success,0.0288,0.5975,A,L5,A/L5,False,0,0
+66,1,6,REC-0022,Workforce Training,A,L3,A/L3,4898.49,0.556,0.418,0.8286,0.9151,0.5712,completed,Success,0.4465,0.3356,A,L5,A/L5,True,0,1
+69,1,6,REC-0022,Workforce Training,A,L1,A/L1,4923.09,0.556,0.418,0.8358,0.5993,0.3284,completed,Failure,0.0353,0.0266,A,L2,A/L2,False,0,0
+70,2,6,REC-0005,Kaizen,A,L2,A/L2,2672.26,0.078,0.628,0.8312,0.7484,0.5207,completed,Success,0.0673,0.5415,A,L5,A/L5,True,0,1
+71,3,6,REC-0071,Visual Management,A,L1,A/L1,1106.14,0.07,0.635,0.8247,0.7477,0.4931,completed,Failure,0.0045,0.0406,A,L2,A/L2,False,0,0
+72,3,6,REC-0006,Manual OEE Tracking,A,L4,A/L4,1596.52,0.197,0.852,0.7688,0.6543,0.4427,completed,Success,0.1441,0.6232,A,L5,A/L5,True,0,1
+72,4,6,REC-0029,Manual OEE Tracking,A,L4,A/L4,841.41,0.095,0.865,0.8393,0.6951,0.4339,completed,Failure,0.0056,0.0506,A,L5,A/L5,False,0,0
+72,5,6,REC-0025,Visual Management,A,L4,A/L4,557.55,0.023,0.409,0.7823,0.6488,0.4382,completed,Partial Success,0.0076,0.1346,A,L5,A/L5,False,0,0
+73,1,6,REC-0022,Workforce Training,B,L3,B/L3,4957.81,0.556,0.418,0.8977,0.6497,0.495,completed,Partial Success,0.1916,0.144,C,L3,C/L3,False,0,0
+73,1,6,REC-0007,DMAIC,B,L3,B/L3,3432.06,0.168,1.432,0.8904,0.6303,0.4636,completed,Partial Success,0.0579,0.4934,C,L4,C/L4,True,0,1
+75,3,6,REC-0002,Visual Management,A,L1,A/L1,1432.27,0.037,0.767,0.8064,0.7896,0.5925,completed,Partial Success,0.0135,0.2795,A,L2,A/L2,False,0,0
+77,3,6,REC-0006,Manual OEE Tracking,A,L3,A/L3,1791.7,0.197,0.852,0.7656,0.6477,0.4243,completed,Failure,0.0126,0.0543,A,L5,A/L5,False,0,0
+77,4,6,REC-0027,Paper Checklists,A,L3,A/L3,1417.11,0.053,0.732,0.7404,0.6201,0.4336,completed,Partial Success,0.019,0.2623,A,L5,A/L5,False,0,0
+78,1,6,REC-0022,Workforce Training,B,L1,B/L1,4933.22,0.556,0.418,0.8226,0.9503,0.5797,completed,Success,0.4672,0.3512,B,L3,B/L3,False,0,0
+79,2,6,REC-0034,Digital Inventory,A,L3,A/L3,3466.07,0.916,0.162,0.8696,0.7893,0.5753,completed,Success,0.7582,0.1341,A,L3,A/L3,False,0,0
+79,2,6,REC-0068,Workforce Training,A,L3,A/L3,2456.49,0.538,0.295,0.8373,0.7444,0.5635,completed,Partial Success,0.2004,0.1099,B,L3,B/L3,True,1,0
+80,3,6,REC-0028,Kaizen,B,L2,B/L2,1673.57,0.113,1.13,0.8449,0.7565,0.4893,completed,Partial Success,0.0324,0.3244,B,L3,B/L3,False,0,0
+80,5,6,REC-0032,Spreadsheet Tracking,B,L3,B/L3,3567.86,0.416,0.185,0.7592,0.5832,0.4376,completed,Partial Success,0.1194,0.0531,B,L3,B/L3,False,0,0
+81,1,6,REC-0007,DMAIC,B,L1,B/L1,3433.06,0.168,1.432,0.7938,0.7825,0.5433,completed,Partial Success,0.0562,0.4788,B,L3,B/L3,True,0,1
+81,2,6,REC-0068,Workforce Training,B,L1,B/L1,2873.11,0.538,0.295,0.8302,0.692,0.4793,completed,Success,0.3998,0.2192,C,L3,C/L3,True,1,0
+81,3,6,REC-0024,5S,B,L1,B/L1,2320.82,0.105,0.608,0.7674,0.6138,0.4668,completed,Failure,0.0062,0.0361,C,L3,C/L3,False,0,0
+82,1,6,REC-0022,Workforce Training,A,L2,A/L2,4493.35,0.556,0.418,0.808,0.8237,0.5555,completed,Partial Success,0.2108,0.1585,A,L3,A/L3,False,0,0
+82,2,6,REC-0005,Kaizen,A,L3,A/L3,2676.57,0.078,0.628,0.8287,0.7878,0.5145,completed,Partial Success,0.0296,0.2381,A,L3,A/L3,False,0,0
+82,3,6,REC-0006,Manual OEE Tracking,A,L3,A/L3,1570.23,0.197,0.852,0.7825,0.7199,0.5041,completed,Partial Success,0.0747,0.323,A,L3,A/L3,False,0,0
+82,3,6,REC-0004,Paper Checklists,A,L3,A/L3,1205.82,0.004,0.412,0.7693,0.6895,0.4954,completed,Failure,0.0003,0.0278,A,L3,A/L3,False,0,0
+82,4,6,REC-0029,Manual OEE Tracking,A,L3,A/L3,827.55,0.095,0.865,0.8237,0.7239,0.4837,completed,Partial Success,0.036,0.328,A,L4,A/L4,True,0,1
+84,1,6,REC-0022,Workforce Training,A,L1,A/L1,5005.56,0.556,0.418,0.8518,0.92,0.575,completed,Failure,0.0303,0.0228,A,L3,A/L3,False,0,0
+84,3,6,REC-0045,Workforce Training,A,L2,A/L2,1971.51,0.259,0.431,0.7953,0.7566,0.499,completed,Success,0.1766,0.2939,A,L3,A/L3,False,0,0
+85,3,6,REC-0004,Paper Checklists,A,L1,A/L1,1158.06,0.004,0.412,0.7533,0.6414,0.5114,completed,Partial Success,0.0013,0.1375,B,L3,B/L3,False,0,0
+85,4,6,REC-0029,Manual OEE Tracking,B,L3,B/L3,794.77,0.095,0.865,0.8374,0.695,0.4994,completed,Partial Success,0.0317,0.2887,B,L4,B/L4,True,0,1
+86,3,6,REC-0002,Visual Management,A,L1,A/L1,1271.92,0.037,0.767,0.845,0.7628,0.601,completed,Success,0.0257,0.5328,A,L4,A/L4,True,0,1
+86,4,6,REC-0050,Paper Checklists,A,L3,A/L3,1579.74,0.016,0.714,0.797,0.7224,0.6087,completed,Success,0.0111,0.496,A,L4,A/L4,False,0,0
+86,4,6,REC-0051,Kaizen,A,L3,A/L3,3522.63,0.086,1.06,0.8835,0.7586,0.569,completed,Success,0.0597,0.7363,A,L5,A/L5,True,0,1
+86,4,6,REC-0029,Manual OEE Tracking,A,L3,A/L3,760.93,0.095,0.865,0.8895,0.7345,0.5611,completed,Success,0.066,0.6009,A,L5,A/L5,False,0,0
+86,4,6,REC-0052,Manual OEE Tracking,A,L3,A/L3,812.66,0.108,0.512,0.8688,0.7008,0.5412,completed,Failure,0.006,0.0285,A,L5,A/L5,False,0,0
+87,1,6,REC-0022,Workforce Training,B,L2,B/L2,4506.37,0.556,0.418,0.8251,0.7606,0.5821,completed,Success,0.417,0.3135,B,L4,B/L4,True,0,1
+87,3,6,REC-0024,5S,B,L2,B/L2,2108.88,0.105,0.608,0.8022,0.6699,0.53,completed,Success,0.0787,0.456,C,L4,C/L4,True,1,0
+87,3,6,REC-0002,Visual Management,B,L2,B/L2,1387.28,0.037,0.767,0.8266,0.6418,0.5012,completed,Partial Success,0.0125,0.2589,C,L5,C/L5,True,0,1
+89,1,6,REC-0022,Workforce Training,A,L1,A/L1,4972.28,0.556,0.418,0.8388,0.6373,0.4195,completed,Success,0.4637,0.3486,A,L2,A/L2,False,0,0
+89,5,6,REC-0025,Visual Management,A,L2,A/L2,606.82,0.023,0.409,0.8147,0.6174,0.4193,completed,Success,0.0192,0.3411,A,L2,A/L2,False,0,0
+90,2,6,REC-0034,Digital Inventory,A,L3,A/L3,4122.51,0.916,0.162,0.7276,0.7641,0.4701,completed,Partial Success,0.2775,0.0491,A,L5,A/L5,False,0,0
+90,4,6,REC-0027,Paper Checklists,A,L3,A/L3,1393.92,0.053,0.732,0.7539,0.6397,0.4174,completed,Partial Success,0.0161,0.2217,A,L5,A/L5,False,0,0
+90,5,6,REC-0003,Awareness Workshops,A,L5,A/L5,1083.86,0.403,0.503,0.7729,0.6206,0.3827,completed,Success,0.2713,0.3386,B,L5,B/L5,True,1,0
+91,3,6,REC-0045,Workforce Training,A,L3,A/L3,1719.62,0.259,0.431,0.8158,0.7613,0.5258,completed,Partial Success,0.0806,0.1341,B,L4,B/L4,True,1,0
+91,5,6,REC-0001,5S,A,L4,A/L4,2441.43,0.053,0.972,0.8087,0.7116,0.5032,completed,Partial Success,0.0165,0.3023,B,L5,B/L5,True,0,1
+93,2,6,REC-0034,Digital Inventory,A,L2,A/L2,4064.55,0.916,0.162,0.8153,0.8034,0.4275,completed,Failure,0.0518,0.0092,A,L3,A/L3,False,0,0
+93,3,6,REC-0045,Workforce Training,A,L2,A/L2,1958.4,0.259,0.431,0.8368,0.7072,0.4011,completed,Success,0.1833,0.305,B,L4,B/L4,True,1,1
+93,4,6,REC-0051,Kaizen,A,L3,A/L3,4239.39,0.086,1.06,0.8404,0.6996,0.3894,completed,Success,0.0608,0.75,B,L4,B/L4,False,0,0
+94,4,6,REC-0029,Manual OEE Tracking,A,L3,A/L3,870.72,0.095,0.865,0.8412,0.5839,0.3565,completed,Failure,0.006,0.0546,A,L3,A/L3,False,0,0
+96,2,6,REC-0068,Workforce Training,A,L4,A/L4,2880.65,0.538,0.295,0.8067,0.8688,0.5357,completed,Partial Success,0.1646,0.0903,B,L5,B/L5,True,1,0
+96,3,6,REC-0024,5S,A,L5,A/L5,2326.92,0.105,0.608,0.7967,0.8015,0.5133,completed,Success,0.0714,0.4134,B,L5,B/L5,False,0,0
+96,4,6,REC-0026,Awareness Workshops,A,L5,A/L5,3419.28,0.373,0.546,0.797,0.6916,0.4615,completed,Failure,0.0203,0.0297,B,L5,B/L5,False,0,0
+97,1,6,REC-0022,Workforce Training,A,L2,A/L2,4480.33,0.556,0.418,0.8481,0.7911,0.4817,completed,Success,0.3904,0.2935,A,L5,A/L5,False,0,0
+97,3,6,REC-0006,Manual OEE Tracking,A,L3,A/L3,1565.68,0.197,0.852,0.7885,0.6498,0.4253,completed,Failure,0.0111,0.0479,A,L5,A/L5,False,0,0
+98,5,6,REC-0025,Visual Management,A,L2,A/L2,555.43,0.023,0.409,0.8339,0.6398,0.3729,completed,Failure,0.0015,0.0265,A,L2,A/L2,False,0,0
+99,3,6,REC-0045,Workforce Training,A,L2,A/L2,2000.01,0.259,0.431,0.8579,0.5679,0.3684,completed,Failure,0.0155,0.0258,A,L3,A/L3,False,0,0
+1,2,7,REC-0022,Workforce Training,B,L2,B/L2,4680.0,0.556,0.418,0.8034,0.734,0.4866,completed,Success,0.4018,0.302,C,L3,C/L3,False,0,0
+1,3,7,REC-0008,Digital Defect Logs,B,L2,B/L2,4898.95,0.686,0.526,0.8039,0.7048,0.453,completed,Failure,0.0397,0.0304,C,L3,C/L3,False,0,0
+2,5,7,REC-0027,Paper Checklists,A,L3,A/L3,1310.73,0.053,0.732,0.8307,0.548,0.4025,completed,Failure,0.0032,0.0445,A,L4,A/L4,False,0,0
+4,5,7,REC-0047,5S,B,L2,B/L2,891.74,0.071,0.877,0.8979,0.6216,0.4723,completed,Partial Success,0.026,0.3215,C,L3,C/L3,False,0,0
+8,1,7,REC-0011,Digital Inventory,B,L2,B/L2,2901.66,1.256,0.215,0.9158,0.9643,0.6933,completed,Success,1.0622,0.1818,D,L4,D/L4,True,1,0
+13,1,7,REC-0011,Digital Inventory,A,L5,A/L5,2889.45,1.256,0.215,0.8608,0.8603,0.6365,completed,Success,0.8287,0.1419,B,L5,B/L5,True,1,0
+13,3,7,REC-0068,Workforce Training,A,L5,A/L5,2578.04,0.538,0.295,0.8983,0.8119,0.5901,completed,Success,0.355,0.1946,C,L5,C/L5,True,1,0
+13,4,7,REC-0045,Workforce Training,A,L5,A/L5,1752.67,0.259,0.431,0.8891,0.7523,0.5572,completed,Success,0.1709,0.2844,C,L5,C/L5,False,0,0
+13,4,7,REC-0028,Kaizen,A,L5,A/L5,1516.74,0.113,1.13,0.8386,0.7008,0.5342,completed,Success,0.0746,0.7456,C,L5,C/L5,False,0,0
+13,5,7,REC-0026,Awareness Workshops,A,L5,A/L5,3060.08,0.373,0.546,0.8122,0.6523,0.5355,completed,Failure,0.0197,0.0288,C,L5,C/L5,False,0,0
+13,5,7,REC-0027,Paper Checklists,A,L5,A/L5,1229.95,0.053,0.732,0.8262,0.618,0.511,completed,Partial Success,0.0157,0.2173,C,L5,C/L5,False,0,0
+14,3,7,REC-0008,Digital Defect Logs,B,L3,B/L3,5000.43,0.686,0.526,0.8132,0.7777,0.4914,completed,Partial Success,0.2148,0.1647,D,L4,D/L4,False,0,0
+14,3,7,REC-0005,Kaizen,B,L3,B/L3,2845.51,0.078,0.628,0.7606,0.7058,0.4806,completed,Success,0.0543,0.437,D,L4,D/L4,False,0,0
+14,4,7,REC-0006,Manual OEE Tracking,B,L3,B/L3,1669.34,0.197,0.852,0.8135,0.7363,0.4834,completed,Failure,0.011,0.0474,D,L5,D/L5,True,0,1
+14,4,7,REC-0028,Kaizen,B,L3,B/L3,1628.2,0.113,1.13,0.8399,0.7289,0.4551,completed,Failure,0.0063,0.0629,D,L5,D/L5,False,0,0
+17,1,7,REC-0011,Digital Inventory,A,L3,A/L3,3001.25,1.256,0.215,0.8698,0.9567,0.6027,completed,Success,1.0094,0.1728,B,L5,B/L5,True,1,0
+18,3,7,REC-0068,Workforce Training,A,L3,A/L3,2912.51,0.538,0.295,0.7893,0.7883,0.4614,completed,Partial Success,0.1583,0.0868,B,L4,B/L4,False,0,0
+18,4,7,REC-0004,Paper Checklists,A,L3,A/L3,1349.11,0.004,0.412,0.7888,0.7758,0.469,completed,Partial Success,0.0012,0.1212,B,L4,B/L4,False,0,0
+18,4,7,REC-0073,Paper Checklists,A,L3,A/L3,2279.02,0.079,0.465,0.6948,0.661,0.4627,completed,Failure,0.0041,0.0243,B,L5,B/L5,True,0,1
+18,5,7,REC-0051,Kaizen,A,L3,A/L3,4286.26,0.086,1.06,0.8091,0.6903,0.3993,completed,Success,0.0562,0.6931,B,L5,B/L5,False,0,0
+18,5,7,REC-0050,Paper Checklists,A,L3,A/L3,1922.2,0.016,0.714,0.6849,0.5582,0.4121,completed,Failure,0.0008,0.0374,B,L5,B/L5,False,0,0
+19,2,7,REC-0031,Digital Defect Logs,B,L3,B/L3,5818.69,0.858,0.342,0.7991,0.7342,0.4123,completed,Partial Success,0.2721,0.1084,B,L4,B/L4,False,0,0
+23,2,7,REC-0007,DMAIC,C,L4,C/L4,3416.04,0.168,1.432,0.9039,0.6739,0.5369,completed,Success,0.1381,1.1773,C,L5,C/L5,True,0,1
+24,2,7,REC-0035,Data Analytics,B,L4,B/L4,4227.21,1.233,0.271,0.8903,0.8411,0.5611,completed,Success,1.1238,0.247,C,L5,C/L5,True,1,1
+24,3,7,REC-0068,Workforce Training,B,L4,B/L4,2652.64,0.538,0.295,0.8301,0.7868,0.5738,completed,Success,0.4903,0.2689,D,L5,D/L5,True,1,0
+27,4,7,REC-0024,5S,A,L4,A/L4,2295.77,0.105,0.608,0.792,0.6778,0.497,completed,Success,0.075,0.4344,A,L5,A/L5,False,0,0
+27,5,7,REC-0029,Manual OEE Tracking,A,L5,A/L5,903.5,0.095,0.865,0.8396,0.6784,0.4742,completed,Partial Success,0.0305,0.2781,A,L5,A/L5,False,0,0
+27,6,7,REC-0025,Visual Management,A,L5,A/L5,598.7,0.023,0.409,0.7811,0.6154,0.4674,completed,Failure,0.0013,0.0234,A,L5,A/L5,False,0,0
+29,3,7,REC-0068,Workforce Training,A,L1,A/L1,2460.68,0.538,0.295,0.858,0.5669,0.3887,completed,Success,0.3536,0.1939,B,L3,B/L3,False,0,0
+29,4,7,REC-0002,Visual Management,A,L1,A/L1,1307.55,0.037,0.767,0.8487,0.5051,0.3634,completed,Failure,0.0019,0.0403,B,L3,B/L3,False,0,0
+31,1,7,REC-0011,Digital Inventory,B,L2,B/L2,2973.06,1.256,0.215,0.8984,0.6569,0.4715,completed,Success,1.0553,0.1806,C,L3,C/L3,True,1,0
+32,2,7,REC-0022,Workforce Training,C,L4,C/L4,4818.91,0.556,0.418,0.8445,0.9237,0.6559,completed,Success,0.4648,0.3494,D,L5,D/L5,False,0,0
+33,3,7,REC-0034,Digital Inventory,A,L3,A/L3,4006.6,0.916,0.162,0.834,0.6857,0.4038,completed,Failure,0.0533,0.0094,A,L5,A/L5,False,0,0
+33,6,7,REC-0003,Awareness Workshops,A,L5,A/L5,1053.38,0.403,0.503,0.7284,0.5828,0.4009,completed,Failure,0.0234,0.0292,A,L5,A/L5,False,0,0
+34,1,7,REC-0011,Digital Inventory,A,L2,A/L2,3279.35,1.256,0.215,0.8283,0.8492,0.4564,completed,Partial Success,0.4333,0.0742,B,L3,B/L3,True,1,0
+34,2,7,REC-0022,Workforce Training,A,L2,A/L2,5050.42,0.556,0.418,0.8591,0.7665,0.4337,completed,Failure,0.0341,0.0256,B,L3,B/L3,False,0,0
+36,3,7,REC-0034,Digital Inventory,A,L2,A/L2,3422.3,0.916,0.162,0.8269,0.7332,0.4784,completed,Success,0.6386,0.1129,B,L4,B/L4,False,0,0
+36,4,7,REC-0004,Paper Checklists,A,L3,A/L3,1123.51,0.004,0.412,0.7834,0.6437,0.462,completed,Success,0.0028,0.2872,B,L4,B/L4,False,0,0
+37,5,7,REC-0009,Spreadsheet Tracking,B,L3,B/L3,768.36,0.525,0.169,0.7086,0.6829,0.4732,completed,Success,0.4037,0.13,B,L3,B/L3,False,0,0
+38,1,7,REC-0011,Digital Inventory,A,L2,A/L2,3265.26,1.256,0.215,0.8627,0.8672,0.4654,completed,Success,0.9666,0.1655,B,L4,B/L4,True,1,0
+38,5,7,REC-0029,Manual OEE Tracking,A,L4,A/L4,926.15,0.095,0.865,0.8336,0.7686,0.4427,completed,Success,0.0731,0.6657,B,L5,B/L5,True,0,1
+40,2,7,REC-0007,DMAIC,B,L1,B/L1,3085.49,0.168,1.432,0.7968,0.7422,0.4753,completed,Success,0.1268,1.0812,C,L3,C/L3,True,0,1
+42,2,7,REC-0033,Digital Checklists,B,L3,B/L3,1924.3,0.846,0.522,0.9024,0.5787,0.4833,completed,Failure,0.0523,0.0323,B,L5,B/L5,False,0,0
+44,3,7,REC-0005,Kaizen,A,L2,A/L2,2734.32,0.078,0.628,0.8336,0.7396,0.4124,completed,Failure,0.0046,0.0368,A,L3,A/L3,False,0,0
+45,2,7,REC-0007,DMAIC,B,L3,B/L3,3037.41,0.168,1.432,0.8457,0.777,0.5829,completed,Partial Success,0.0584,0.4978,D,L5,D/L5,False,0,0
+46,2,7,REC-0022,Workforce Training,B,L2,B/L2,4782.74,0.556,0.418,0.8668,0.9815,0.6308,completed,Partial Success,0.1754,0.1318,C,L5,C/L5,False,0,0
+46,3,7,REC-0008,Digital Defect Logs,B,L2,B/L2,5006.49,0.686,0.526,0.8203,0.7984,0.5289,completed,Success,0.4808,0.3687,D,L5,D/L5,True,1,0
+47,4,7,REC-0004,Paper Checklists,A,L4,A/L4,1267.56,0.004,0.412,0.79,0.7604,0.5234,completed,Success,0.0027,0.276,B,L4,B/L4,False,0,0
+47,4,7,REC-0024,5S,A,L4,A/L4,2210.45,0.105,0.608,0.8097,0.7529,0.5063,completed,Partial Success,0.0317,0.1833,B,L4,B/L4,False,0,0
+47,4,7,REC-0045,Workforce Training,A,L4,A/L4,1860.38,0.259,0.431,0.8082,0.7273,0.4849,completed,Partial Success,0.0781,0.1299,B,L5,B/L5,True,0,1
+48,3,7,REC-0034,Digital Inventory,A,L3,A/L3,3565.42,0.916,0.162,0.8188,0.6716,0.4539,completed,Success,0.6692,0.1184,B,L4,B/L4,True,1,0
+48,4,7,REC-0004,Paper Checklists,A,L3,A/L3,1170.49,0.004,0.412,0.7762,0.5917,0.453,completed,Partial Success,0.0013,0.1355,B,L5,B/L5,True,0,1
+50,3,7,REC-0068,Workforce Training,A,L1,A/L1,2791.8,0.538,0.295,0.8325,0.5897,0.3352,completed,Partial Success,0.1828,0.1003,A,L1,A/L1,False,0,0
+51,6,7,REC-0025,Visual Management,A,L2,A/L2,511.64,0.023,0.409,0.8634,0.6698,0.5197,completed,Success,0.0188,0.3346,A,L2,A/L2,False,0,0
+52,5,7,REC-0029,Manual OEE Tracking,B,L3,B/L3,744.94,0.095,0.865,0.8166,0.7604,0.5399,completed,Success,0.0736,0.6702,B,L4,B/L4,True,0,1
+53,4,7,REC-0045,Workforce Training,B,L4,B/L4,1919.65,0.259,0.431,0.7718,0.7257,0.4913,completed,Success,0.1968,0.3276,C,L5,C/L5,True,0,1
+55,2,7,REC-0022,Workforce Training,B,L2,B/L2,4988.2,0.556,0.418,0.8527,0.6243,0.4033,completed,Partial Success,0.1797,0.1351,B,L2,B/L2,False,0,0
+55,6,7,REC-0025,Visual Management,B,L2,B/L2,608.76,0.023,0.409,0.8218,0.5542,0.375,completed,Failure,0.0013,0.0235,B,L2,B/L2,False,0,0
+56,4,7,REC-0012,Data Analytics,B,L3,B/L3,5956.14,1.091,0.395,0.9039,0.7225,0.5606,completed,Success,0.7694,0.2785,D,L4,D/L4,True,1,0
+57,1,7,REC-0011,Digital Inventory,A,L2,A/L2,3081.11,1.256,0.215,0.8773,0.9651,0.613,completed,Partial Success,0.472,0.0808,B,L3,B/L3,True,1,0
+58,1,7,REC-0011,Digital Inventory,A,L3,A/L3,3140.3,1.256,0.215,0.8744,0.9488,0.6309,completed,Partial Success,0.4677,0.0801,B,L4,B/L4,True,1,0
+60,2,7,REC-0022,Workforce Training,A,L1,A/L1,4928.88,0.556,0.418,0.8606,0.6291,0.3448,completed,Success,0.4058,0.3051,B,L2,B/L2,True,1,0
+60,4,7,REC-0045,Workforce Training,A,L2,A/L2,1941.31,0.259,0.431,0.8424,0.5772,0.3145,completed,Failure,0.0151,0.0252,B,L2,B/L2,False,0,0
+60,6,7,REC-0003,Awareness Workshops,A,L2,A/L2,1059.29,0.403,0.503,0.8268,0.5723,0.32,completed,Partial Success,0.1324,0.1652,B,L2,B/L2,False,0,0
+61,2,7,REC-0007,DMAIC,B,L1,B/L1,2965.3,0.168,1.432,0.8367,0.5997,0.3625,completed,Partial Success,0.0604,0.5145,C,L3,C/L3,True,0,1
+62,3,7,REC-0005,Kaizen,A,L2,A/L2,2995.48,0.078,0.628,0.7558,0.7506,0.5265,completed,Success,0.0549,0.4423,B,L5,B/L5,False,0,0
+63,4,7,REC-0024,5S,A,L4,A/L4,2043.88,0.105,0.608,0.7378,0.6406,0.5209,completed,Failure,0.0067,0.039,A,L5,A/L5,False,0,0
+63,5,7,REC-0027,Paper Checklists,A,L5,A/L5,1207.15,0.053,0.732,0.7343,0.6135,0.5176,completed,Failure,0.0034,0.047,A,L5,A/L5,False,0,0
+63,5,7,REC-0029,Manual OEE Tracking,A,L5,A/L5,804.36,0.095,0.865,0.801,0.6492,0.4891,completed,Success,0.0762,0.6937,A,L5,A/L5,False,0,0
+64,6,7,REC-0025,Visual Management,B,L2,B/L2,581.22,0.023,0.409,0.7711,0.7578,0.5935,completed,Success,0.0194,0.3457,B,L2,B/L2,False,0,0
+65,4,7,REC-0006,Manual OEE Tracking,A,L5,A/L5,1719.4,0.197,0.852,0.8161,0.5562,0.3837,completed,Success,0.1554,0.6722,A,L5,A/L5,False,0,0
+65,4,7,REC-0004,Paper Checklists,A,L5,A/L5,1320.37,0.004,0.412,0.7867,0.5244,0.3774,completed,Failure,0.0003,0.026,A,L5,A/L5,False,0,0
+66,2,7,REC-0022,Workforce Training,A,L3,A/L3,4898.49,0.556,0.418,0.8239,0.853,0.5394,completed,Partial Success,0.2034,0.153,A,L5,A/L5,False,0,0
+67,5,7,REC-0052,Manual OEE Tracking,A,L3,A/L3,834.86,0.108,0.512,0.8353,0.6152,0.3444,completed,Success,0.0844,0.4002,A,L4,A/L4,True,0,1
+71,4,7,REC-0002,Visual Management,A,L2,A/L2,1452.32,0.037,0.767,0.8091,0.7311,0.4848,completed,Failure,0.0024,0.0497,A,L2,A/L2,False,0,0
+72,2,7,REC-0022,Workforce Training,A,L2,A/L2,4568.59,0.556,0.418,0.8767,0.7814,0.4747,completed,Success,0.4122,0.3099,B,L5,B/L5,True,1,0
+72,3,7,REC-0068,Workforce Training,A,L4,A/L4,2646.78,0.538,0.295,0.8949,0.783,0.4591,completed,Partial Success,0.1795,0.0984,B,L5,B/L5,False,0,0
+72,3,7,REC-0005,Kaizen,A,L4,A/L4,2721.39,0.078,0.628,0.8258,0.7188,0.4466,completed,Success,0.0578,0.4656,B,L5,B/L5,False,0,0
+75,6,7,REC-0025,Visual Management,A,L2,A/L2,567.8,0.023,0.409,0.8264,0.8246,0.6099,completed,Success,0.0185,0.3294,A,L2,A/L2,False,0,0
+77,1,7,REC-0011,Digital Inventory,A,L2,A/L2,3329.14,1.256,0.215,0.8213,0.8176,0.4849,completed,Success,0.9743,0.1668,B,L5,B/L5,True,1,0
+77,2,7,REC-0022,Workforce Training,A,L2,A/L2,5127.11,0.556,0.418,0.8153,0.7581,0.4657,completed,Success,0.4313,0.3242,C,L5,C/L5,True,1,0
+77,6,7,REC-0025,Visual Management,A,L5,A/L5,625.72,0.023,0.409,0.7033,0.5769,0.4193,completed,Partial Success,0.008,0.1428,C,L5,C/L5,False,0,0
+78,2,7,REC-0007,DMAIC,B,L1,B/L1,3415.03,0.168,1.432,0.8128,0.9081,0.5414,completed,Failure,0.0114,0.0975,C,L3,C/L3,True,1,0
+80,3,7,REC-0005,Kaizen,B,L2,B/L2,2924.8,0.078,0.628,0.8537,0.7354,0.4793,completed,Partial Success,0.0227,0.183,B,L3,B/L3,False,0,0
+80,4,7,REC-0012,Data Analytics,B,L3,B/L3,6906.62,1.091,0.395,0.8974,0.7213,0.4547,completed,Failure,0.0565,0.0205,B,L3,B/L3,False,0,0
+80,4,7,REC-0006,Manual OEE Tracking,B,L3,B/L3,1715.86,0.197,0.852,0.7933,0.6376,0.4533,completed,Partial Success,0.0574,0.2482,B,L4,B/L4,True,0,1
+81,2,7,REC-0007,DMAIC,B,L1,B/L1,3433.06,0.168,1.432,0.7799,0.6352,0.4561,completed,Failure,0.0101,0.0863,C,L3,C/L3,False,0,0
+81,4,7,REC-0002,Visual Management,B,L2,B/L2,1526.71,0.037,0.767,0.8206,0.6422,0.4628,completed,Success,0.0279,0.5777,C,L4,C/L4,True,0,1
+82,1,7,REC-0011,Digital Inventory,A,L2,A/L2,2917.63,1.256,0.215,0.8253,0.8171,0.5262,completed,Failure,0.0857,0.0147,A,L4,A/L4,False,0,0
+82,5,7,REC-0029,Manual OEE Tracking,A,L3,A/L3,827.55,0.095,0.865,0.8229,0.7147,0.4786,completed,Success,0.0811,0.7382,A,L5,A/L5,True,0,1
+84,4,7,REC-0073,Paper Checklists,A,L3,A/L3,2269.18,0.079,0.465,0.6991,0.5692,0.4536,completed,Success,0.0539,0.3171,B,L4,B/L4,True,1,1
+84,5,7,REC-0027,Paper Checklists,A,L3,A/L3,1383.52,0.053,0.732,0.7671,0.6162,0.4511,completed,Success,0.0361,0.4992,B,L4,B/L4,False,0,0
+84,5,7,REC-0029,Manual OEE Tracking,A,L3,A/L3,921.88,0.095,0.865,0.7857,0.6298,0.4333,completed,Success,0.0648,0.5899,B,L5,B/L5,True,0,1
+85,4,7,REC-0006,Manual OEE Tracking,B,L3,B/L3,1508.04,0.197,0.852,0.7914,0.6439,0.4902,completed,Failure,0.0112,0.0484,B,L4,B/L4,False,0,0
+85,5,7,REC-0029,Manual OEE Tracking,B,L3,B/L3,794.77,0.095,0.865,0.8346,0.6639,0.4809,completed,Failure,0.0054,0.0492,B,L4,B/L4,False,0,0
+86,5,7,REC-0027,Paper Checklists,A,L3,A/L3,1141.96,0.053,0.732,0.8535,0.6823,0.5561,completed,Partial Success,0.0161,0.2219,A,L5,A/L5,False,0,0
+86,5,7,REC-0051,Kaizen,A,L3,A/L3,3522.63,0.086,1.06,0.8766,0.6759,0.5162,completed,Success,0.0579,0.714,A,L5,A/L5,False,0,0
+87,1,7,REC-0011,Digital Inventory,B,L2,B/L2,2926.09,1.256,0.215,0.8531,0.8025,0.5872,completed,Failure,0.0764,0.0131,C,L5,C/L5,False,0,0
+87,2,7,REC-0031,Digital Defect Logs,B,L2,B/L2,5082.67,0.858,0.342,0.8061,0.7201,0.5592,completed,Partial Success,0.2935,0.117,C,L5,C/L5,False,0,0
+87,3,7,REC-0005,Kaizen,B,L2,B/L2,2684.33,0.078,0.628,0.8414,0.6736,0.5072,completed,Success,0.0593,0.4774,C,L5,C/L5,False,0,0
+88,5,7,REC-0029,Manual OEE Tracking,A,L3,A/L3,897.1,0.095,0.865,0.86,0.6017,0.4099,completed,Partial Success,0.032,0.2915,A,L3,A/L3,False,0,0
+89,6,7,REC-0025,Visual Management,A,L2,A/L2,606.82,0.023,0.409,0.814,0.6125,0.4166,completed,Partial Success,0.0086,0.1527,A,L2,A/L2,False,0,0
+90,1,7,REC-0011,Digital Inventory,A,L3,A/L3,3274.65,1.256,0.215,0.8427,0.9857,0.5328,completed,Success,0.8454,0.1447,C,L5,C/L5,True,1,0
+90,4,7,REC-0028,Kaizen,A,L3,A/L3,1718.95,0.113,1.13,0.819,0.7172,0.4042,completed,Partial Success,0.0342,0.3423,C,L5,C/L5,False,0,0
+91,3,7,REC-0034,Digital Inventory,A,L3,A/L3,3568.97,0.916,0.162,0.7628,0.7746,0.5534,completed,Partial Success,0.2741,0.0485,B,L5,B/L5,False,0,0
+91,4,7,REC-0004,Paper Checklists,A,L4,A/L4,1171.65,0.004,0.412,0.7906,0.7058,0.5148,completed,Success,0.0027,0.274,B,L5,B/L5,False,0,0
+92,2,7,REC-0007,DMAIC,B,L1,B/L1,3315.87,0.168,1.432,0.8272,0.8824,0.5849,completed,Success,0.1147,0.9773,B,L4,B/L4,True,0,1
+92,3,7,REC-0005,Kaizen,B,L2,B/L2,2853.26,0.078,0.628,0.7695,0.7694,0.5558,completed,Success,0.0532,0.4286,C,L5,C/L5,True,1,1
+92,3,7,REC-0034,Digital Inventory,B,L2,B/L2,3915.52,0.916,0.162,0.7453,0.6992,0.5192,completed,Partial Success,0.2813,0.0498,C,L5,C/L5,False,0,0
+92,4,7,REC-0028,Kaizen,B,L3,B/L3,1632.64,0.113,1.13,0.8423,0.7091,0.481,completed,Failure,0.0062,0.0617,C,L5,C/L5,False,0,0
+92,5,7,REC-0009,Spreadsheet Tracking,B,L3,B/L3,922.79,0.525,0.169,0.7101,0.5689,0.4703,completed,Failure,0.0287,0.0092,C,L5,C/L5,False,0,0
+93,4,7,REC-0004,Paper Checklists,A,L3,A/L3,1334.35,0.004,0.412,0.7453,0.6088,0.3947,completed,Partial Success,0.0013,0.133,B,L4,B/L4,False,0,0
+96,3,7,REC-0005,Kaizen,A,L5,A/L5,2961.86,0.078,0.628,0.728,0.6901,0.477,completed,Partial Success,0.0239,0.1921,B,L5,B/L5,False,0,0
+97,3,7,REC-0034,Digital Inventory,A,L3,A/L3,3662.41,0.916,0.162,0.8434,0.7287,0.4332,completed,Partial Success,0.2894,0.0512,B,L5,B/L5,True,1,0
+97,4,7,REC-0045,Workforce Training,A,L3,A/L3,1764.64,0.259,0.431,0.846,0.6041,0.3737,completed,Partial Success,0.0818,0.1362,B,L5,B/L5,False,0,0
+97,5,7,REC-0029,Manual OEE Tracking,A,L5,A/L5,825.15,0.095,0.865,0.8227,0.5651,0.3622,completed,Success,0.0667,0.6074,B,L5,B/L5,False,0,0
+99,2,7,REC-0022,Workforce Training,A,L1,A/L1,5077.91,0.556,0.418,0.8754,0.6136,0.3995,completed,Failure,0.0337,0.0254,A,L3,A/L3,False,0,0
+1,2,8,REC-0011,Digital Inventory,B,L2,B/L2,3038.83,1.256,0.215,0.8271,0.7307,0.4646,completed,Partial Success,0.4139,0.0708,C,L3,C/L3,False,0,0
+1,5,8,REC-0006,Manual OEE Tracking,B,L3,B/L3,1635.46,0.197,0.852,0.7772,0.6262,0.4333,completed,Success,0.1443,0.6239,D,L4,D/L4,True,1,1
+2,6,8,REC-0027,Paper Checklists,A,L4,A/L4,1310.73,0.053,0.732,0.8055,0.5326,0.4008,completed,Failure,0.0033,0.0451,A,L4,A/L4,False,0,0
+6,5,8,REC-0045,Workforce Training,D,L5,D/L5,1741.27,0.259,0.431,0.8647,0.8007,0.5398,completed,Partial Success,0.103,0.1714,D,L5,D/L5,False,0,0
+11,7,8,REC-0025,Visual Management,A,L2,A/L2,590.22,0.023,0.409,0.8213,0.5936,0.3896,completed,Failure,0.0015,0.0263,A,L3,A/L3,True,0,1
+12,3,8,REC-0033,Digital Checklists,C,L2,C/L2,2039.12,0.846,0.522,0.7607,0.6243,0.4626,completed,Success,0.6364,0.3927,D,L3,D/L3,False,0,0
+12,5,8,REC-0045,Workforce Training,C,L2,C/L2,1619.32,0.259,0.431,0.8702,0.695,0.471,completed,Success,0.1948,0.3242,D,L3,D/L3,False,0,0
+13,2,8,REC-0011,Digital Inventory,A,L5,A/L5,2889.45,1.256,0.215,0.8579,0.8259,0.615,completed,Success,0.8287,0.1419,D,L5,D/L5,True,1,0
+13,5,8,REC-0004,Paper Checklists,A,L5,A/L5,1194.18,0.004,0.412,0.7815,0.6511,0.5441,completed,Success,0.0026,0.2718,D,L5,D/L5,False,0,0
+15,2,8,REC-0011,Digital Inventory,A,L2,A/L2,2855.62,1.256,0.215,0.8465,0.73,0.5485,completed,Partial Success,0.4415,0.0756,B,L3,B/L3,False,0,0
+15,6,8,REC-0029,Manual OEE Tracking,B,L3,B/L3,809.96,0.095,0.865,0.8483,0.7399,0.559,completed,Success,0.0742,0.6757,B,L4,B/L4,True,0,1
+17,1,8,REC-0057,Digital Inventory,A,L3,A/L3,5872.07,1.178,0.259,0.8568,0.9769,0.6177,completed,Success,0.9591,0.2109,C,L5,C/L5,True,1,0
+17,6,8,REC-0029,Manual OEE Tracking,A,L5,A/L5,851.27,0.095,0.865,0.7882,0.8067,0.5576,completed,Success,0.0773,0.7042,C,L5,C/L5,False,0,0
+19,1,8,REC-0030,DMAIC,B,L3,B/L3,7818.84,0.106,1.241,0.8077,0.8303,0.4312,completed,Success,0.0739,0.8649,B,L5,B/L5,True,0,1
+20,7,8,REC-0025,Visual Management,A,L5,A/L5,611.06,0.023,0.409,0.8054,0.6365,0.416,completed,Partial Success,0.0091,0.162,A,L5,A/L5,False,0,0
+24,3,8,REC-0007,DMAIC,B,L4,B/L4,3169.63,0.168,1.432,0.8347,0.7661,0.5497,completed,Success,0.1549,1.3207,D,L5,D/L5,False,0,0
+25,5,8,REC-0006,Manual OEE Tracking,B,L3,B/L3,1739.12,0.197,0.852,0.7869,0.6616,0.5022,completed,Success,0.1499,0.6485,C,L4,C/L4,True,0,1
+25,5,8,REC-0012,Data Analytics,B,L3,B/L3,7000.24,1.091,0.395,0.8783,0.6954,0.4633,completed,Success,0.8304,0.3007,D,L4,D/L4,True,1,0
+27,2,8,REC-0011,Digital Inventory,A,L2,A/L2,3185.4,1.256,0.215,0.8533,0.8214,0.543,completed,Success,0.8894,0.1522,B,L5,B/L5,True,1,0
+27,3,8,REC-0022,Workforce Training,A,L2,A/L2,4905.73,0.556,0.418,0.8747,0.736,0.503,completed,Partial Success,0.1772,0.1332,B,L5,B/L5,False,0,0
+27,6,8,REC-0027,Paper Checklists,A,L5,A/L5,1355.92,0.053,0.732,0.8058,0.6488,0.4865,completed,Success,0.0375,0.5183,B,L5,B/L5,False,0,0
+27,7,8,REC-0003,Awareness Workshops,A,L5,A/L5,1054.31,0.403,0.503,0.8248,0.6372,0.4552,completed,Success,0.2854,0.3562,B,L5,B/L5,False,0,0
+34,6,8,REC-0052,Manual OEE Tracking,A,L3,A/L3,993.39,0.108,0.512,0.8369,0.763,0.4288,completed,Failure,0.0066,0.0311,B,L3,B/L3,False,0,0
+36,5,8,REC-0006,Manual OEE Tracking,A,L3,A/L3,1463.04,0.197,0.852,0.7906,0.5955,0.4262,completed,Partial Success,0.0607,0.2623,B,L5,B/L5,True,0,1
+40,3,8,REC-0022,Workforce Training,B,L1,B/L1,4457.18,0.556,0.418,0.8439,0.7415,0.4767,completed,Partial Success,0.1914,0.1439,D,L4,D/L4,True,1,1
+44,2,8,REC-0011,Digital Inventory,A,L2,A/L2,2980.58,1.256,0.215,0.8326,0.7495,0.4177,completed,Success,0.9105,0.1559,B,L3,B/L3,True,1,0
+44,5,8,REC-0045,Workforce Training,A,L3,A/L3,1807.95,0.259,0.431,0.8593,0.6481,0.3617,completed,Failure,0.015,0.025,B,L3,B/L3,False,0,0
+45,3,8,REC-0007,DMAIC,B,L3,B/L3,3037.41,0.168,1.432,0.8421,0.7349,0.5561,completed,Success,0.1285,1.0951,D,L5,D/L5,False,0,0
+45,3,8,REC-0022,Workforce Training,B,L3,B/L3,4387.72,0.556,0.418,0.8603,0.6912,0.5403,completed,Success,0.4252,0.3197,D,L5,D/L5,False,0,0
+46,4,8,REC-0023,Supply Chain Digitization,B,L4,B/L4,7301.73,1.385,0.192,0.8646,0.7775,0.4861,completed,Failure,0.0788,0.0109,D,L5,D/L5,False,0,0
+46,4,8,REC-0059,Process Automation,B,L4,B/L4,8993.77,1.519,0.315,0.8688,0.7218,0.4508,completed,Partial Success,0.4863,0.1008,D,L5,D/L5,False,0,0
+46,5,8,REC-0045,Workforce Training,B,L4,B/L4,1883.75,0.259,0.431,0.798,0.6612,0.4647,completed,Partial Success,0.0829,0.138,D,L5,D/L5,False,0,0
+47,2,8,REC-0011,Digital Inventory,A,L2,A/L2,3067.02,1.256,0.215,0.8944,0.9484,0.5744,completed,Failure,0.0673,0.0115,B,L5,B/L5,False,0,0
+47,3,8,REC-0022,Workforce Training,A,L2,A/L2,4723.41,0.556,0.418,0.8596,0.8187,0.5259,completed,Success,0.3725,0.28,B,L5,B/L5,False,0,0
+47,5,8,REC-0004,Paper Checklists,A,L4,A/L4,1267.56,0.004,0.412,0.7828,0.6698,0.4735,completed,Failure,0.0002,0.0221,B,L5,B/L5,False,0,0
+47,7,8,REC-0001,5S,B,L5,B/L5,2641.28,0.053,0.972,0.798,0.6381,0.4416,completed,Partial Success,0.016,0.293,B,L5,B/L5,False,0,0
+48,5,8,REC-0002,Visual Management,A,L4,A/L4,1342.74,0.037,0.767,0.7875,0.5932,0.4458,completed,Success,0.0268,0.556,B,L5,B/L5,False,0,0
+52,3,8,REC-0007,DMAIC,B,L3,B/L3,2800.02,0.168,1.432,0.8596,0.8444,0.5557,completed,Success,0.132,1.1248,B,L5,B/L5,True,0,1
+52,3,8,REC-0033,Digital Checklists,B,L3,B/L3,2006.11,0.846,0.522,0.8656,0.8157,0.5303,completed,Success,0.6645,0.41,C,L5,C/L5,True,1,0
+54,5,8,REC-0002,Visual Management,B,L2,B/L2,1338.29,0.037,0.767,0.8577,0.622,0.4413,completed,Failure,0.0025,0.052,B,L2,B/L2,False,0,0
+56,2,8,REC-0011,Digital Inventory,B,L2,B/L2,2749.46,1.256,0.215,0.8855,0.9029,0.6908,completed,Success,0.899,0.1539,D,L4,D/L4,False,0,0
+56,3,8,REC-0022,Workforce Training,B,L2,B/L2,4234.35,0.556,0.418,0.8767,0.8,0.6357,completed,Success,0.398,0.2992,D,L5,D/L5,True,0,1
+56,5,8,REC-0045,Workforce Training,C,L3,C/L3,1667.76,0.259,0.431,0.8221,0.6692,0.5589,completed,Partial Success,0.0834,0.1388,D,L5,D/L5,False,0,0
+58,5,8,REC-0004,Paper Checklists,A,L4,A/L4,1297.85,0.004,0.412,0.8028,0.8737,0.6316,completed,Partial Success,0.0015,0.1553,B,L4,B/L4,False,0,0
+62,4,8,REC-0034,Digital Inventory,A,L2,A/L2,4110.68,0.916,0.162,0.7286,0.6456,0.471,completed,Success,0.6548,0.1158,C,L5,C/L5,True,1,0
+66,5,8,REC-0045,Workforce Training,A,L4,A/L4,1929.34,0.259,0.431,0.7791,0.837,0.5432,completed,Failure,0.0171,0.0284,A,L5,A/L5,False,0,0
+70,2,8,REC-0011,Digital Inventory,A,L2,A/L2,2912.93,1.256,0.215,0.8101,0.711,0.4882,completed,Partial Success,0.4995,0.0855,A,L5,A/L5,False,0,0
+71,7,8,REC-0025,Visual Management,A,L2,A/L2,575.74,0.023,0.409,0.7498,0.7005,0.5003,completed,Failure,0.0015,0.0263,A,L2,A/L2,False,0,0
+74,5,8,REC-0004,Paper Checklists,A,L3,A/L3,1367.74,0.004,0.412,0.8111,0.6188,0.3229,completed,Success,0.0032,0.3315,A,L4,A/L4,True,0,1
+78,5,8,REC-0006,Manual OEE Tracking,B,L3,B/L3,1723.95,0.197,0.852,0.8116,0.8742,0.5427,completed,Success,0.1697,0.7339,C,L4,C/L4,True,0,1
+79,1,8,REC-0057,Digital Inventory,A,L3,A/L3,5386.78,1.178,0.259,0.83,0.7754,0.5873,completed,Partial Success,0.4413,0.097,B,L3,B/L3,False,0,0
+79,5,8,REC-0028,Kaizen,A,L3,A/L3,1445.23,0.113,1.13,0.8831,0.7871,0.5701,completed,Success,0.0941,0.9407,B,L4,B/L4,True,0,1
+80,5,8,REC-0010,Digital Checklists,B,L3,B/L3,6367.05,0.829,0.564,0.8339,0.6104,0.4094,completed,Partial Success,0.2389,0.1626,C,L4,C/L4,True,1,0
+83,3,8,REC-0033,Digital Checklists,B,L3,B/L3,2540.75,0.846,0.522,0.8661,0.6173,0.424,completed,Success,0.679,0.419,C,L4,C/L4,False,0,0
+85,5,8,REC-0028,Kaizen,B,L3,B/L3,1470.88,0.113,1.13,0.8685,0.6592,0.457,completed,Failure,0.0063,0.0634,B,L4,B/L4,False,0,0
+86,6,8,REC-0026,Awareness Workshops,A,L5,A/L5,2841.18,0.373,0.546,0.8035,0.6002,0.5143,completed,Failure,0.02,0.0293,A,L5,A/L5,False,0,0
+90,1,8,REC-0057,Digital Inventory,A,L3,A/L3,6406.99,1.178,0.259,0.8213,0.8936,0.4947,completed,Failure,0.0634,0.0139,C,L5,C/L5,False,0,0
+90,3,8,REC-0022,Workforce Training,A,L3,A/L3,5043.18,0.556,0.418,0.8289,0.8188,0.4668,completed,Failure,0.0299,0.0225,C,L5,C/L5,False,0,0
+90,4,8,REC-0034,Digital Inventory,A,L3,A/L3,4122.51,0.916,0.162,0.719,0.6617,0.4182,completed,Failure,0.0493,0.0087,C,L5,C/L5,False,0,0
+90,5,8,REC-0004,Paper Checklists,A,L5,A/L5,1353.38,0.004,0.412,0.7475,0.6082,0.3936,completed,Partial Success,0.0012,0.1248,C,L5,C/L5,False,0,0
+90,6,8,REC-0009,Spreadsheet Tracking,B,L5,B/L5,971.57,0.525,0.169,0.659,0.5315,0.3946,completed,Partial Success,0.159,0.0512,C,L5,C/L5,False,0,0
+92,4,8,REC-0005,Kaizen,B,L3,B/L3,2853.26,0.078,0.628,0.7576,0.6216,0.4685,completed,Failure,0.0043,0.0348,C,L5,C/L5,False,0,0
+92,5,8,REC-0010,Digital Checklists,B,L3,B/L3,6211.32,0.829,0.564,0.8772,0.6991,0.4661,completed,Failure,0.0459,0.0312,C,L5,C/L5,False,0,0
+92,5,8,REC-0006,Manual OEE Tracking,B,L3,B/L3,1673.89,0.197,0.852,0.8103,0.6461,0.4698,completed,Failure,0.0109,0.0472,C,L5,C/L5,False,0,0
+93,5,8,REC-0006,Manual OEE Tracking,A,L3,A/L3,1737.6,0.197,0.852,0.7536,0.5879,0.3761,completed,Failure,0.0115,0.0496,B,L4,B/L4,False,0,0
+96,4,8,REC-0068,Workforce Training,A,L5,A/L5,2880.65,0.538,0.295,0.7908,0.6661,0.4308,completed,Success,0.3658,0.2006,B,L5,B/L5,False,0,0
+96,5,8,REC-0045,Workforce Training,A,L5,A/L5,1958.4,0.259,0.431,0.7852,0.6501,0.4267,completed,Failure,0.0141,0.0234,B,L5,B/L5,False,0,0
+96,5,8,REC-0002,Visual Management,A,L5,A/L5,1530.72,0.037,0.767,0.7262,0.5831,0.4231,completed,Failure,0.002,0.0417,B,L5,B/L5,False,0,0
+96,5,8,REC-0006,Manual OEE Tracking,A,L5,A/L5,1737.6,0.197,0.852,0.7723,0.6201,0.423,completed,Partial Success,0.0603,0.2607,B,L5,B/L5,False,0,0
+97,4,8,REC-0034,Digital Inventory,A,L3,A/L3,3662.41,0.916,0.162,0.8367,0.6502,0.3931,completed,Failure,0.0515,0.0091,B,L5,B/L5,False,0,0
+97,5,8,REC-0045,Workforce Training,A,L5,A/L5,1764.64,0.259,0.431,0.8451,0.5935,0.3682,completed,Partial Success,0.0818,0.1362,B,L5,B/L5,False,0,0
+9,6,9,REC-0073,Paper Checklists,A,L3,A/L3,2110.45,0.079,0.465,0.8077,0.681,0.4278,completed,Success,0.0629,0.3703,A,L3,A/L3,False,0,0
+14,2,9,REC-0030,DMAIC,B,L3,B/L3,7239.9,0.106,1.241,0.817,0.8563,0.5199,completed,Success,0.0759,0.8884,D,L5,D/L5,False,0,0
+14,3,9,REC-0011,Digital Inventory,B,L3,B/L3,3101.78,1.256,0.215,0.8763,0.848,0.5127,completed,Success,0.8992,0.1539,D,L5,D/L5,False,0,0
+18,7,9,REC-0009,Spreadsheet Tracking,B,L5,B/L5,968.5,0.525,0.169,0.6628,0.5482,0.4075,completed,Failure,0.0276,0.0089,B,L5,B/L5,False,0,0
+19,2,9,REC-0030,DMAIC,B,L3,B/L3,7818.84,0.106,1.241,0.804,0.7875,0.4115,completed,Partial Success,0.0337,0.3947,B,L5,B/L5,False,0,0
+19,4,9,REC-0031,Digital Defect Logs,B,L3,B/L3,5818.69,0.858,0.342,0.7933,0.6682,0.3814,completed,Partial Success,0.2729,0.1088,C,L5,C/L5,True,1,0
+19,5,9,REC-0008,Digital Defect Logs,B,L3,B/L3,5400.29,0.686,0.526,0.8168,0.6515,0.3538,completed,Partial Success,0.2182,0.1673,C,L5,C/L5,False,0,0
+23,2,9,REC-0030,DMAIC,C,L4,C/L4,7478.93,0.106,1.241,0.8809,0.6431,0.5114,completed,Partial Success,0.0393,0.4603,C,L5,C/L5,False,0,0
+30,3,9,REC-0011,Digital Inventory,B,L2,B/L2,3301.9,1.256,0.215,0.8398,0.8154,0.4775,completed,Success,0.9362,0.1603,D,L3,D/L3,True,1,0
+30,4,9,REC-0022,Workforce Training,B,L3,B/L3,5085.14,0.556,0.418,0.8104,0.758,0.4689,completed,Success,0.4144,0.3116,D,L4,D/L4,True,0,1
+30,4,9,REC-0007,DMAIC,B,L3,B/L3,3520.21,0.168,1.432,0.8539,0.7624,0.436,completed,Failure,0.01,0.0854,D,L4,D/L4,False,0,0
+30,4,9,REC-0033,Digital Checklists,B,L3,B/L3,2522.09,0.846,0.522,0.8463,0.7259,0.4234,completed,Success,0.6306,0.3891,D,L4,D/L4,False,0,0
+30,6,9,REC-0045,Workforce Training,C,L3,C/L3,2002.86,0.259,0.431,0.7593,0.6656,0.4318,completed,Partial Success,0.0869,0.1446,D,L4,D/L4,False,0,0
+32,4,9,REC-0022,Workforce Training,C,L4,C/L4,4818.91,0.556,0.418,0.8452,0.9318,0.6606,completed,Success,0.4664,0.3506,D,L5,D/L5,False,0,0
+32,5,9,REC-0023,Supply Chain Digitization,C,L4,C/L4,7356.96,1.385,0.192,0.8946,0.9563,0.6341,completed,Partial Success,0.5228,0.0725,D,L5,D/L5,False,0,0
+33,8,9,REC-0025,Visual Management,A,L5,A/L5,598.17,0.023,0.409,0.7309,0.5893,0.4118,completed,Failure,0.0013,0.024,A,L5,A/L5,False,0,0
+34,7,9,REC-0029,Manual OEE Tracking,B,L3,B/L3,930.14,0.095,0.865,0.8547,0.7635,0.4277,completed,Failure,0.0059,0.0533,B,L3,B/L3,False,0,0
+36,5,9,REC-0068,Workforce Training,A,L3,A/L3,2425.47,0.538,0.295,0.8873,0.6721,0.4301,completed,Partial Success,0.1681,0.0922,B,L5,B/L5,False,0,0
+44,7,9,REC-0052,Manual OEE Tracking,A,L3,A/L3,902.88,0.108,0.512,0.8221,0.632,0.3626,completed,Success,0.0777,0.3683,B,L3,B/L3,False,0,0
+45,4,9,REC-0007,DMAIC,C,L4,C/L4,3037.41,0.168,1.432,0.8367,0.671,0.5151,completed,Partial Success,0.0586,0.4997,D,L5,D/L5,False,0,0
+45,6,9,REC-0045,Workforce Training,D,L5,D/L5,1728.17,0.259,0.431,0.874,0.6909,0.5266,completed,Failure,0.0161,0.0267,D,L5,D/L5,False,0,0
+46,3,9,REC-0011,Digital Inventory,B,L2,B/L2,3105.54,1.256,0.215,0.8603,0.8805,0.5659,completed,Failure,0.0725,0.0124,D,L5,D/L5,False,0,0
+46,4,9,REC-0022,Workforce Training,B,L4,B/L4,4782.74,0.556,0.418,0.8482,0.7354,0.4983,completed,Failure,0.0321,0.0241,D,L5,D/L5,False,0,0
+46,5,9,REC-0023,Supply Chain Digitization,B,L4,B/L4,7301.73,1.385,0.192,0.8576,0.6731,0.431,completed,Success,0.9998,0.1386,D,L5,D/L5,False,0,0
+47,5,9,REC-0068,Workforce Training,A,L4,A/L4,2736.47,0.538,0.295,0.8118,0.7185,0.4757,completed,Partial Success,0.1646,0.0903,B,L5,B/L5,False,0,0
+49,4,9,REC-0033,Digital Checklists,C,L3,C/L3,2341.97,0.846,0.522,0.877,0.7319,0.4091,completed,Failure,0.0515,0.0318,C,L4,C/L4,False,0,0
+49,4,9,REC-0007,DMAIC,C,L3,C/L3,3268.79,0.168,1.432,0.8123,0.6685,0.3918,completed,Failure,0.0102,0.0872,C,L4,C/L4,False,0,0
+57,7,9,REC-0029,Manual OEE Tracking,B,L3,B/L3,873.92,0.095,0.865,0.8201,0.8846,0.6138,completed,Partial Success,0.0359,0.3264,B,L3,B/L3,False,0,0
+62,5,9,REC-0023,Supply Chain Digitization,B,L5,B/L5,7677.26,1.385,0.192,0.8275,0.6819,0.4425,completed,Partial Success,0.4521,0.0627,C,L5,C/L5,False,0,0
+62,6,9,REC-0045,Workforce Training,B,L5,B/L5,1980.63,0.259,0.431,0.7572,0.6234,0.4494,completed,Partial Success,0.0845,0.1407,C,L5,C/L5,False,0,0
+73,4,9,REC-0033,Digital Checklists,C,L3,C/L3,2458.94,0.846,0.522,0.8836,0.6008,0.4493,completed,Success,0.6718,0.4145,C,L4,C/L4,False,0,0
+74,8,9,REC-0025,Visual Management,A,L4,A/L4,622.01,0.023,0.409,0.7893,0.62,0.3313,completed,Success,0.0184,0.3274,A,L4,A/L4,False,0,0
+77,6,9,REC-0002,Visual Management,A,L5,A/L5,1578.38,0.037,0.767,0.7665,0.6507,0.4257,completed,Failure,0.0024,0.0489,C,L5,C/L5,False,0,0
+79,7,9,REC-0009,Spreadsheet Tracking,B,L3,B/L3,816.86,0.525,0.169,0.822,0.7519,0.5864,completed,Failure,0.0354,0.0114,B,L4,B/L4,False,0,0
+80,5,9,REC-0005,Kaizen,B,L3,B/L3,2924.8,0.078,0.628,0.8412,0.5885,0.3982,completed,Failure,0.0041,0.0327,C,L4,C/L4,False,0,0
+82,2,9,REC-0057,Digital Inventory,A,L3,A/L3,5708.47,1.178,0.259,0.7783,0.7264,0.4943,completed,Success,1.0068,0.2214,B,L5,B/L5,True,1,0
+84,4,9,REC-0022,Workforce Training,A,L3,A/L3,5005.56,0.556,0.418,0.8372,0.7279,0.4753,completed,Success,0.3792,0.285,B,L5,B/L5,False,0,0
+84,5,9,REC-0005,Kaizen,A,L3,A/L3,2981.69,0.078,0.628,0.7486,0.6165,0.4373,completed,Success,0.0532,0.4283,B,L5,B/L5,False,0,0
+84,6,9,REC-0006,Manual OEE Tracking,A,L3,A/L3,1749.23,0.197,0.852,0.8025,0.6566,0.4468,completed,Failure,0.0107,0.0465,B,L5,B/L5,False,0,0
+84,7,9,REC-0009,Spreadsheet Tracking,B,L5,B/L5,964.32,0.525,0.169,0.6751,0.5483,0.4473,completed,Partial Success,0.1611,0.0519,B,L5,B/L5,False,0,0
+85,6,9,REC-0053,DMAIC,B,L4,B/L4,9364.19,0.079,1.117,0.7759,0.594,0.4417,completed,Failure,0.0044,0.0618,B,L4,B/L4,False,0,0
+86,6,9,REC-0045,Workforce Training,A,L5,A/L5,1627.3,0.259,0.431,0.8989,0.6276,0.4849,completed,Success,0.1737,0.2891,B,L5,B/L5,True,1,0
+90,6,9,REC-0010,Digital Checklists,B,L5,B/L5,6539.67,0.829,0.564,0.8234,0.6542,0.3731,completed,Partial Success,0.2511,0.1708,C,L5,C/L5,False,0,0
+91,6,9,REC-0006,Manual OEE Tracking,B,L5,B/L5,1525.73,0.197,0.852,0.8001,0.6957,0.5009,completed,Failure,0.0105,0.0453,B,L5,B/L5,False,0,0
+91,6,9,REC-0045,Workforce Training,B,L5,B/L5,1719.62,0.259,0.431,0.8093,0.6778,0.4785,completed,Success,0.1723,0.2866,B,L5,B/L5,False,0,0
+93,5,9,REC-0068,Workforce Training,A,L3,A/L3,2880.65,0.538,0.295,0.8169,0.6543,0.3776,completed,Failure,0.0317,0.0174,B,L5,B/L5,True,0,1
+95,8,9,REC-0003,Awareness Workshops,A,L2,A/L2,973.77,0.403,0.503,0.868,0.6721,0.4364,completed,Partial Success,0.1448,0.1807,A,L2,A/L2,False,0,0
+96,4,9,REC-0022,Workforce Training,A,L5,A/L5,4972.28,0.556,0.418,0.8388,0.7702,0.4811,completed,Success,0.3837,0.2885,B,L5,B/L5,False,0,0
+96,6,9,REC-0045,Workforce Training,B,L5,B/L5,1958.4,0.259,0.431,0.7848,0.6443,0.4237,completed,Success,0.1787,0.2974,C,L5,C/L5,True,1,0
+97,6,9,REC-0002,Visual Management,A,L5,A/L5,1379.27,0.037,0.767,0.7496,0.5336,0.3743,completed,Failure,0.0021,0.0431,B,L5,B/L5,False,0,0
+100,2,9,REC-0030,DMAIC,C,L4,C/L4,7437.27,0.106,1.241,0.8481,0.8723,0.6455,completed,Success,0.1002,1.1737,C,L5,C/L5,True,0,1
+2,3,10,REC-0057,Digital Inventory,A,L3,A/L3,6024.64,1.178,0.259,0.8471,0.5988,0.3874,completed,Success,0.913,0.2007,B,L4,B/L4,True,1,0
+2,9,10,REC-0025,Visual Management,A,L4,A/L4,578.74,0.023,0.409,0.7929,0.5429,0.4034,completed,Partial Success,0.008,0.1426,B,L4,B/L4,False,0,0
+12,3,10,REC-0030,DMAIC,C,L2,C/L2,6231.14,0.106,1.241,0.7856,0.6707,0.4669,completed,Success,0.0818,0.958,D,L4,D/L4,True,0,1
+13,6,10,REC-0005,Kaizen,A,L5,A/L5,2650.72,0.078,0.628,0.8426,0.6231,0.4859,completed,Partial Success,0.0239,0.1921,D,L5,D/L5,False,0,0
+13,6,10,REC-0068,Workforce Training,A,L5,A/L5,2578.04,0.538,0.295,0.88,0.5912,0.4527,completed,Success,0.3656,0.2005,D,L5,D/L5,False,0,0
+13,7,10,REC-0010,Digital Checklists,C,L5,C/L5,5770.39,0.829,0.564,0.8048,0.5689,0.4593,completed,Success,0.5634,0.3833,D,L5,D/L5,False,0,0
+19,4,10,REC-0011,Digital Inventory,B,L3,B/L3,3349.81,1.256,0.215,0.819,0.6632,0.3648,completed,Failure,0.072,0.0123,C,L5,C/L5,False,0,0
+22,8,10,REC-0052,Manual OEE Tracking,A,L3,A/L3,963.22,0.108,0.512,0.8151,0.608,0.3086,completed,Failure,0.0069,0.0326,A,L3,A/L3,False,0,0
+25,5,10,REC-0033,Digital Checklists,B,L3,B/L3,2468.27,0.846,0.522,0.7797,0.6133,0.4584,completed,Success,0.6613,0.408,D,L5,D/L5,True,0,1
+26,7,10,REC-0002,Visual Management,B,L2,B/L2,1364.57,0.037,0.767,0.8031,0.7177,0.4623,completed,Partial Success,0.0132,0.2738,B,L2,B/L2,False,0,0
+32,5,10,REC-0022,Workforce Training,C,L4,C/L4,4818.91,0.556,0.418,0.8419,0.8885,0.6354,completed,Success,0.4722,0.355,D,L5,D/L5,False,0,0
+32,7,10,REC-0045,Workforce Training,D,L5,D/L5,1898.0,0.259,0.431,0.7958,0.8583,0.6312,completed,Success,0.22,0.366,D,L5,D/L5,False,0,0
+39,9,10,REC-0025,Visual Management,A,L2,A/L2,550.49,0.023,0.409,0.8418,0.6586,0.464,completed,Success,0.0205,0.364,A,L3,A/L3,True,0,1
+40,5,10,REC-0007,DMAIC,C,L2,C/L2,3085.49,0.168,1.432,0.7906,0.6712,0.4366,completed,Partial Success,0.058,0.4948,D,L4,D/L4,False,0,0
+42,7,10,REC-0006,Manual OEE Tracking,B,L5,B/L5,1355.84,0.197,0.852,0.8636,0.5606,0.4961,completed,Failure,0.0124,0.0537,B,L5,B/L5,False,0,0
+44,8,10,REC-0009,Spreadsheet Tracking,B,L3,B/L3,884.32,0.525,0.169,0.7656,0.5854,0.3667,completed,Partial Success,0.1724,0.0555,B,L3,B/L3,False,0,0
+45,7,10,REC-0045,Workforce Training,D,L5,D/L5,1728.17,0.259,0.431,0.8731,0.6801,0.5197,completed,Failure,0.0163,0.0271,D,L5,D/L5,False,0,0
+46,5,10,REC-0007,DMAIC,B,L4,B/L4,3310.86,0.168,1.432,0.8378,0.6625,0.4397,completed,Partial Success,0.0554,0.472,D,L5,D/L5,False,0,0
+47,6,10,REC-0023,Supply Chain Digitization,B,L4,B/L4,7211.16,1.385,0.192,0.8903,0.6885,0.4192,completed,Failure,0.0742,0.0103,B,L5,B/L5,False,0,0
+47,7,10,REC-0012,Data Analytics,B,L5,B/L5,6644.07,1.091,0.395,0.8563,0.6887,0.4406,completed,Failure,0.0585,0.0212,B,L5,B/L5,False,0,0
+47,7,10,REC-0024,5S,B,L5,B/L5,2210.45,0.105,0.608,0.8009,0.64,0.4448,completed,Success,0.0703,0.4073,C,L5,C/L5,True,1,0
+47,9,10,REC-0001,5S,B,L5,B/L5,2641.28,0.053,0.972,0.7982,0.6416,0.4435,completed,Success,0.0355,0.6512,C,L5,C/L5,False,0,0
+48,7,10,REC-0002,Visual Management,B,L5,B/L5,1342.74,0.037,0.767,0.788,0.5992,0.4495,completed,Success,0.027,0.5595,B,L5,B/L5,False,0,0
+56,5,10,REC-0056,Digital Checklists,C,L3,C/L3,2629.77,0.804,0.412,0.8081,0.6447,0.5489,completed,Partial Success,0.2666,0.1366,D,L5,D/L5,False,0,0
+56,5,10,REC-0022,Workforce Training,C,L3,C/L3,4234.35,0.556,0.418,0.8675,0.678,0.5568,completed,Success,0.4097,0.308,D,L5,D/L5,False,0,0
+62,4,10,REC-0011,Digital Inventory,A,L2,A/L2,3265.26,1.256,0.215,0.8319,0.6967,0.4601,completed,Success,0.9243,0.1582,D,L5,D/L5,True,1,0
+63,7,10,REC-0002,Visual Management,A,L5,A/L5,1344.52,0.037,0.767,0.8131,0.6616,0.4967,completed,Failure,0.0024,0.0502,A,L5,A/L5,False,0,0
+68,9,10,REC-0025,Visual Management,A,L2,A/L2,586.34,0.023,0.409,0.7281,0.7472,0.4068,completed,Failure,0.0016,0.0282,A,L2,A/L2,False,0,0
+69,7,10,REC-0002,Visual Management,A,L2,A/L2,1515.57,0.037,0.767,0.8303,0.609,0.3336,completed,Success,0.0303,0.6274,A,L2,A/L2,False,0,0
+70,8,10,REC-0029,Manual OEE Tracking,A,L5,A/L5,826.22,0.095,0.865,0.8041,0.7452,0.5354,completed,Success,0.0826,0.7522,A,L5,A/L5,False,0,0
+72,8,10,REC-0009,Spreadsheet Tracking,B,L5,B/L5,880.14,0.525,0.169,0.7661,0.6566,0.4458,completed,Success,0.3888,0.1252,B,L5,B/L5,False,0,0
+80,4,10,REC-0011,Digital Inventory,B,L3,B/L3,3188.21,1.256,0.215,0.8508,0.723,0.4732,completed,Success,0.8285,0.1418,D,L4,D/L4,True,1,0
+80,7,10,REC-0045,Workforce Training,B,L4,B/L4,1933.9,0.259,0.431,0.8776,0.6188,0.4077,completed,Failure,0.0137,0.0227,D,L4,D/L4,False,0,0
+82,7,10,REC-0028,Kaizen,A,L5,A/L5,1531.54,0.113,1.13,0.8297,0.7236,0.4712,completed,Partial Success,0.044,0.4401,B,L5,B/L5,False,0,0
+84,4,10,REC-0011,Digital Inventory,A,L3,A/L3,3250.22,1.256,0.215,0.833,0.6598,0.4286,completed,Success,0.8565,0.1466,C,L5,C/L5,True,1,0
+84,5,10,REC-0022,Workforce Training,A,L3,A/L3,5005.56,0.556,0.418,0.8319,0.6591,0.4391,completed,Partial Success,0.1706,0.1283,C,L5,C/L5,False,0,0
+84,6,10,REC-0034,Digital Inventory,A,L3,A/L3,4091.76,0.916,0.162,0.7273,0.5841,0.4223,completed,Success,0.6247,0.1105,D,L5,D/L5,True,1,0
+84,7,10,REC-0024,5S,B,L5,B/L5,2342.49,0.105,0.608,0.7847,0.629,0.4375,completed,Success,0.0716,0.4146,D,L5,D/L5,False,0,0
+85,7,10,REC-0012,Data Analytics,B,L4,B/L4,6070.11,1.091,0.395,0.8612,0.6025,0.422,completed,Success,0.7653,0.2771,C,L4,C/L4,True,1,0
+86,9,10,REC-0001,5S,B,L5,B/L5,2310.36,0.053,0.972,0.8451,0.5761,0.4699,completed,Partial Success,0.016,0.2934,B,L5,B/L5,False,0,0
+90,5,10,REC-0022,Workforce Training,A,L5,A/L5,5043.18,0.556,0.418,0.8184,0.6831,0.4033,completed,Partial Success,0.1684,0.1266,C,L5,C/L5,False,0,0
+91,6,10,REC-0013,Process Automation,B,L5,B/L5,7508.32,1.674,0.384,0.8128,0.653,0.4388,completed,Failure,0.0904,0.0207,B,L5,B/L5,False,0,0
+91,7,10,REC-0010,Digital Checklists,B,L5,B/L5,5661.57,0.829,0.564,0.8371,0.6781,0.4631,completed,Success,0.5596,0.3807,C,L5,C/L5,True,1,0
+92,4,10,REC-0011,Digital Inventory,B,L3,B/L3,3110.23,1.256,0.215,0.848,0.7409,0.503,completed,Failure,0.0696,0.0119,C,L5,C/L5,False,0,0
+97,4,10,REC-0011,Digital Inventory,A,L3,A/L3,2909.18,1.256,0.215,0.8615,0.6363,0.3853,completed,Success,0.8952,0.1532,C,L5,C/L5,True,1,0
+97,7,10,REC-0002,Visual Management,B,L5,B/L5,1379.27,0.037,0.767,0.7496,0.5336,0.3743,completed,Success,0.0264,0.5467,C,L5,C/L5,False,0,0
+99,8,10,REC-0029,Manual OEE Tracking,A,L3,A/L3,935.21,0.095,0.865,0.8491,0.5982,0.3916,completed,Failure,0.0059,0.0533,A,L3,A/L3,False,0,0
+1,5,11,REC-0011,Digital Inventory,B,L3,B/L3,3038.83,1.256,0.215,0.8224,0.6793,0.4371,completed,Partial Success,0.4208,0.072,D,L4,D/L4,False,0,0
+1,8,11,REC-0045,Workforce Training,D,L4,D/L4,1843.29,0.259,0.431,0.8308,0.6802,0.4363,completed,Partial Success,0.0868,0.1444,D,L4,D/L4,False,0,0
+13,5,11,REC-0011,Digital Inventory,A,L5,A/L5,2889.45,1.256,0.215,0.8432,0.6516,0.5049,completed,Success,0.8287,0.1419,D,L5,D/L5,False,0,0
+16,8,11,REC-0002,Visual Management,A,L4,A/L4,1465.24,0.037,0.767,0.7464,0.8398,0.6056,completed,Failure,0.0026,0.0531,A,L4,A/L4,False,0,0
+18,5,11,REC-0011,Digital Inventory,A,L3,A/L3,3264.32,1.256,0.215,0.8226,0.7272,0.4162,completed,Success,0.8271,0.1416,C,L5,C/L5,True,1,0
+19,7,11,REC-0068,Workforce Training,B,L4,B/L4,2988.79,0.538,0.295,0.8598,0.6771,0.3593,completed,Success,0.3813,0.2091,C,L5,C/L5,False,0,0
+23,7,11,REC-0068,Workforce Training,C,L5,C/L5,2858.86,0.538,0.295,0.8724,0.6691,0.552,completed,Failure,0.036,0.0197,C,L5,C/L5,False,0,0
+29,8,11,REC-0006,Manual OEE Tracking,B,L3,B/L3,1484.27,0.197,0.852,0.8534,0.465,0.3372,completed,Failure,0.0107,0.0464,B,L3,B/L3,False,0,0
+34,9,11,REC-0029,Manual OEE Tracking,B,L3,B/L3,930.14,0.095,0.865,0.8551,0.7685,0.4301,completed,Failure,0.0059,0.0535,B,L3,B/L3,False,0,0
+36,5,11,REC-0011,Digital Inventory,A,L3,A/L3,2718.45,1.256,0.215,0.848,0.678,0.4454,completed,Partial Success,0.3939,0.0674,C,L5,C/L5,True,1,0
+37,9,11,REC-0029,Manual OEE Tracking,B,L3,B/L3,734.55,0.095,0.865,0.7965,0.8046,0.4882,completed,Success,0.0753,0.6861,B,L4,B/L4,True,0,1
+40,8,11,REC-0045,Workforce Training,D,L4,D/L4,1755.52,0.259,0.431,0.8564,0.7273,0.4558,completed,Partial Success,0.0907,0.1509,D,L4,D/L4,False,0,0
+41,8,11,REC-0045,Workforce Training,B,L4,B/L4,1822.2,0.259,0.431,0.82,0.8892,0.6201,completed,Success,0.2237,0.3722,B,L5,B/L5,True,0,1
+44,5,11,REC-0011,Digital Inventory,A,L3,A/L3,2980.58,1.256,0.215,0.8244,0.6538,0.3723,completed,Failure,0.0727,0.0125,B,L3,B/L3,False,0,0
+46,4,11,REC-0030,DMAIC,B,L4,B/L4,7248.67,0.106,1.241,0.8168,0.7817,0.507,completed,Partial Success,0.0347,0.4059,D,L5,D/L5,False,0,0
+46,6,11,REC-0007,DMAIC,C,L5,C/L5,3310.86,0.168,1.432,0.8119,0.6628,0.4489,completed,Success,0.1221,1.0409,D,L5,D/L5,False,0,0
+49,6,11,REC-0022,Workforce Training,C,L4,C/L4,4721.96,0.556,0.418,0.8352,0.6829,0.4121,completed,Success,0.4344,0.3266,C,L4,C/L4,False,0,0
+50,8,11,REC-0071,Visual Management,A,L1,A/L1,1129.89,0.07,0.635,0.8272,0.5883,0.3514,completed,Partial Success,0.0245,0.2226,A,L2,A/L2,True,0,1
+53,7,11,REC-0068,Workforce Training,C,L5,C/L5,2823.65,0.538,0.295,0.7779,0.7502,0.4998,completed,Failure,0.0337,0.0185,C,L5,C/L5,False,0,0
+56,6,11,REC-0007,DMAIC,C,L4,C/L4,2931.24,0.168,1.432,0.8639,0.6926,0.5476,completed,Partial Success,0.0553,0.4713,D,L5,D/L5,False,0,0
+57,9,11,REC-0009,Spreadsheet Tracking,B,L3,B/L3,914.14,0.525,0.169,0.7611,0.8347,0.6222,completed,Success,0.4428,0.1425,B,L4,B/L4,True,0,1
+61,8,11,REC-0045,Workforce Training,C,L3,C/L3,1687.13,0.259,0.431,0.8704,0.6416,0.3882,completed,Success,0.2124,0.3534,C,L3,C/L3,False,0,0
+66,8,11,REC-0028,Kaizen,A,L5,A/L5,1669.63,0.113,1.13,0.8232,0.8959,0.5473,completed,Success,0.0943,0.9432,B,L5,B/L5,True,1,0
+67,10,11,REC-0003,Awareness Workshops,A,L4,A/L4,912.2,0.403,0.503,0.8276,0.6443,0.3667,completed,Success,0.3239,0.4042,A,L4,A/L4,False,0,0
+68,10,11,REC-0025,Visual Management,A,L2,A/L2,586.34,0.023,0.409,0.7275,0.7413,0.4043,completed,Failure,0.0016,0.0281,A,L2,A/L2,False,0,0
+70,9,11,REC-0029,Manual OEE Tracking,A,L5,A/L5,826.22,0.095,0.865,0.8033,0.7361,0.53,completed,Partial Success,0.0376,0.3427,A,L5,A/L5,False,0,0
+71,10,11,REC-0025,Visual Management,A,L2,A/L2,575.74,0.023,0.409,0.7518,0.7212,0.5119,completed,Success,0.0189,0.3355,A,L2,A/L2,False,0,0
+72,9,11,REC-0009,Spreadsheet Tracking,B,L5,B/L5,880.14,0.525,0.169,0.7655,0.649,0.4417,completed,Failure,0.0315,0.0101,B,L5,B/L5,False,0,0
+75,10,11,REC-0003,Awareness Workshops,A,L2,A/L2,999.9,0.403,0.503,0.8738,0.8926,0.6241,completed,Success,0.3337,0.4165,A,L3,A/L3,True,0,1
+80,5,11,REC-0011,Digital Inventory,B,L3,B/L3,3188.21,1.256,0.215,0.8456,0.6617,0.4395,completed,Success,0.8405,0.1439,D,L4,D/L4,False,0,0
+84,4,11,REC-0057,Digital Inventory,A,L3,A/L3,6359.2,1.178,0.259,0.821,0.6934,0.4498,completed,Partial Success,0.3669,0.0807,D,L5,D/L5,False,0,0
+85,6,11,REC-0007,DMAIC,B,L4,B/L4,2987.33,0.168,1.432,0.8021,0.5847,0.4281,completed,Success,0.1161,0.99,C,L5,C/L5,True,0,1
+86,5,11,REC-0011,Digital Inventory,A,L3,A/L3,2682.75,1.256,0.215,0.8896,0.6546,0.5036,completed,Success,0.8424,0.1442,C,L5,C/L5,True,1,0
+86,7,11,REC-0068,Workforce Training,A,L5,A/L5,2393.62,0.538,0.295,0.9024,0.6183,0.4754,completed,Failure,0.0289,0.0158,C,L5,C/L5,False,0,0
+86,8,11,REC-0004,Paper Checklists,A,L5,A/L5,1108.75,0.004,0.412,0.768,0.5462,0.4864,completed,Failure,0.0002,0.0221,C,L5,C/L5,False,0,0
+86,10,11,REC-0001,5S,B,L5,B/L5,2310.36,0.053,0.972,0.8463,0.5906,0.4794,completed,Success,0.0355,0.6519,C,L5,C/L5,False,0,0
+88,9,11,REC-0029,Manual OEE Tracking,A,L3,A/L3,897.1,0.095,0.865,0.8634,0.6279,0.4249,completed,Partial Success,0.0329,0.2999,A,L3,A/L3,False,0,0
+90,6,11,REC-0007,DMAIC,B,L5,B/L5,3491.16,0.168,1.432,0.7836,0.6283,0.3672,completed,Success,0.1148,0.9784,C,L5,C/L5,False,0,0
+91,8,11,REC-0002,Visual Management,B,L5,B/L5,1344.08,0.037,0.767,0.7506,0.6181,0.4764,completed,Partial Success,0.0114,0.2364,C,L5,C/L5,False,0,0
+96,7,11,REC-0068,Workforce Training,B,L5,B/L5,2880.65,0.538,0.295,0.7893,0.6475,0.421,completed,Success,0.3822,0.2096,C,L5,C/L5,False,0,0
+5,9,12,REC-0045,Workforce Training,B,L2,B/L2,1984.62,0.259,0.431,0.8914,0.6508,0.4792,completed,Success,0.2181,0.363,B,L3,B/L3,True,0,1
+9,9,12,REC-0004,Paper Checklists,A,L3,A/L3,1249.31,0.004,0.412,0.7545,0.6611,0.4338,completed,Success,0.0032,0.3344,A,L4,A/L4,True,0,1
+13,6,12,REC-0011,Digital Inventory,A,L5,A/L5,2889.45,1.256,0.215,0.8385,0.5965,0.4696,completed,Success,0.8287,0.1419,D,L5,D/L5,False,0,0
+14,9,12,REC-0045,Workforce Training,D,L5,D/L5,1881.47,0.259,0.431,0.7724,0.7057,0.4762,completed,Success,0.1842,0.3066,D,L5,D/L5,False,0,0
+16,10,12,REC-0029,Manual OEE Tracking,A,L4,A/L4,876.58,0.095,0.865,0.7777,0.88,0.6049,completed,Failure,0.0067,0.0607,A,L4,A/L4,False,0,0
+24,9,12,REC-0045,Workforce Training,D,L5,D/L5,1803.39,0.259,0.431,0.849,0.8293,0.5957,completed,Success,0.2452,0.4081,D,L5,D/L5,False,0,0
+26,10,12,REC-0009,Spreadsheet Tracking,B,L2,B/L2,853.93,0.525,0.169,0.7682,0.7083,0.4733,completed,Success,0.4189,0.1348,B,L2,B/L2,False,0,0
+29,6,12,REC-0011,Digital Inventory,B,L3,B/L3,2757.91,1.256,0.215,0.8683,0.4677,0.3263,completed,Success,0.8674,0.1485,C,L3,C/L3,True,1,0
+36,7,12,REC-0035,Data Analytics,B,L4,B/L4,3865.19,1.233,0.271,0.9141,0.6633,0.3861,completed,Failure,0.0697,0.0153,C,L5,C/L5,False,0,0
+38,9,12,REC-0006,Manual OEE Tracking,B,L5,B/L5,1757.32,0.197,0.852,0.7653,0.7462,0.4639,completed,Failure,0.0126,0.0547,B,L5,B/L5,False,0,0
+43,9,12,REC-0045,Workforce Training,C,L5,C/L5,1917.94,0.259,0.431,0.7907,0.8659,0.5747,completed,Partial Success,0.0951,0.1583,C,L5,C/L5,False,0,0
+48,9,12,REC-0024,5S,B,L5,B/L5,2041.17,0.105,0.608,0.7347,0.5657,0.4525,completed,Partial Success,0.0354,0.2052,B,L5,B/L5,False,0,0
+51,11,12,REC-0025,Visual Management,A,L2,A/L2,511.64,0.023,0.409,0.8634,0.6698,0.5197,completed,Failure,0.0015,0.0268,A,L2,A/L2,False,0,0
+52,9,12,REC-0045,Workforce Training,C,L5,C/L5,1593.1,0.259,0.431,0.8191,0.7992,0.5592,completed,Success,0.2097,0.3489,C,L5,C/L5,False,0,0
+59,10,12,REC-0027,Paper Checklists,A,L2,A/L2,1408.31,0.053,0.732,0.8291,0.6235,0.3783,completed,Failure,0.0035,0.0485,A,L2,A/L2,False,0,0
+59,11,12,REC-0025,Visual Management,A,L2,A/L2,621.83,0.023,0.409,0.8135,0.612,0.3684,completed,Failure,0.0015,0.0271,A,L2,A/L2,False,0,0
+60,10,12,REC-0047,5S,B,L2,B/L2,1077.02,0.071,0.877,0.8321,0.5993,0.3347,completed,Success,0.053,0.6551,B,L3,B/L3,True,0,1
+63,10,12,REC-0029,Manual OEE Tracking,A,L5,A/L5,804.36,0.095,0.865,0.8033,0.6739,0.5042,completed,Success,0.0765,0.6969,A,L5,A/L5,False,0,0
+63,11,12,REC-0025,Visual Management,A,L5,A/L5,533.01,0.023,0.409,0.753,0.6278,0.508,completed,Success,0.0185,0.3295,A,L5,A/L5,False,0,0
+65,9,12,REC-0002,Visual Management,A,L5,A/L5,1514.68,0.037,0.767,0.8085,0.5719,0.3959,completed,Success,0.0305,0.6314,A,L5,A/L5,False,0,0
+69,10,12,REC-0047,5S,A,L2,A/L2,1075.76,0.071,0.877,0.8637,0.641,0.3396,completed,Failure,0.0046,0.0567,A,L2,A/L2,False,0,0
+69,11,12,REC-0025,Visual Management,A,L2,A/L2,600.82,0.023,0.409,0.8156,0.6097,0.3426,completed,Success,0.0186,0.3305,A,L3,A/L3,True,0,1
+84,8,12,REC-0005,Kaizen,B,L5,B/L5,2981.69,0.078,0.628,0.7214,0.593,0.4373,completed,Failure,0.0044,0.0353,D,L5,D/L5,False,0,0
+84,9,12,REC-0045,Workforce Training,B,L5,B/L5,1971.51,0.259,0.431,0.7865,0.6456,0.4389,completed,Failure,0.0146,0.0242,D,L5,D/L5,False,0,0
+85,8,12,REC-0023,Supply Chain Digitization,B,L4,B/L4,6588.22,1.385,0.192,0.7982,0.5588,0.4053,completed,Partial Success,0.4373,0.0606,C,L5,C/L5,False,0,0
+86,7,12,REC-0022,Workforce Training,A,L5,A/L5,4131.62,0.556,0.418,0.882,0.592,0.4747,completed,Success,0.3729,0.2803,C,L5,C/L5,False,0,0
+86,8,12,REC-0005,Kaizen,A,L5,A/L5,2461.1,0.078,0.628,0.8339,0.5707,0.4641,completed,Partial Success,0.0235,0.1895,C,L5,C/L5,False,0,0
+86,9,12,REC-0024,5S,B,L5,B/L5,1933.5,0.105,0.608,0.8011,0.5668,0.4826,completed,Failure,0.0056,0.0326,C,L5,C/L5,False,0,0
+87,9,12,REC-0045,Workforce Training,C,L5,C/L5,1774.9,0.259,0.431,0.8493,0.6686,0.5027,completed,Success,0.2006,0.3338,C,L5,C/L5,False,0,0
+90,7,12,REC-0033,Digital Checklists,C,L5,C/L5,2501.28,0.846,0.522,0.8303,0.6741,0.3788,completed,Success,0.5865,0.3619,D,L5,D/L5,True,1,0
+91,7,12,REC-0022,Workforce Training,B,L5,B/L5,4366.02,0.556,0.418,0.8533,0.6708,0.468,completed,Partial Success,0.1739,0.1307,C,L5,C/L5,False,0,0
+93,9,12,REC-0045,Workforce Training,B,L5,B/L5,1958.4,0.259,0.431,0.8337,0.6731,0.3847,completed,Failure,0.0152,0.0253,B,L5,B/L5,False,0,0
+97,8,12,REC-0005,Kaizen,B,L5,B/L5,2668.82,0.078,0.628,0.8076,0.5705,0.3648,completed,Success,0.0558,0.4494,C,L5,C/L5,False,0,0

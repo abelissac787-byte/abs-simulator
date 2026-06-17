@@ -1,0 +1,9 @@
+{
+  "description": "Example baseline experiment configuration for academic reproducibility.",
+  "num_msmes": 1000,
+  "horizon_months": 24,
+  "scenario": "baseline",
+  "seed": 42,
+  "target_maturity": 75.0
+}
+

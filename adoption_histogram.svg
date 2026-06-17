@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="520" viewBox="0 0 920 520">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="74" y="42" font-family="Arial" font-size="24" font-weight="700">Category Adoption Rates</text>
+<line x1="74" y1="446" x2="846" y2="446" stroke="#5f6368"/>
+<line x1="74" y1="74" x2="74" y2="446" stroke="#5f6368"/>
+<rect x="74.0" y="74.0" width="32.9" height="372.0" fill="#2563eb"/>
+<text x="74.0" y="464" font-family="Arial" font-size="10" transform="rotate(35 74.0,464)">Visual Management</text>
+<rect x="112.9" y="90.2" width="32.9" height="355.8" fill="#2563eb"/>
+<text x="112.9" y="464" font-family="Arial" font-size="10" transform="rotate(35 112.9,464)">Spreadsheet Tracking</text>
+<rect x="151.8" y="142.7" width="32.9" height="303.3" fill="#2563eb"/>
+<text x="151.8" y="464" font-family="Arial" font-size="10" transform="rotate(35 151.8,464)">Manual OEE Tracking</text>
+<rect x="190.7" y="171.5" width="32.9" height="274.5" fill="#2563eb"/>
+<text x="190.7" y="464" font-family="Arial" font-size="10" transform="rotate(35 190.7,464)">Awareness Workshops</text>
+<rect x="229.6" y="204.8" width="32.9" height="241.2" fill="#2563eb"/>
+<text x="229.6" y="464" font-family="Arial" font-size="10" transform="rotate(35 229.6,464)">5S</text>
+<rect x="268.5" y="233.4" width="32.9" height="212.6" fill="#2563eb"/>
+<text x="268.5" y="464" font-family="Arial" font-size="10" transform="rotate(35 268.5,464)">Paper Checklists</text>
+<rect x="307.4" y="239.5" width="32.9" height="206.5" fill="#2563eb"/>
+<text x="307.4" y="464" font-family="Arial" font-size="10" transform="rotate(35 307.4,464)">Workforce Training</text>
+<rect x="346.3" y="289.0" width="32.9" height="157.0" fill="#2563eb"/>
+<text x="346.3" y="464" font-family="Arial" font-size="10" transform="rotate(35 346.3,464)">Digital Inventory</text>
+<rect x="385.2" y="291.1" width="32.9" height="154.9" fill="#2563eb"/>
+<text x="385.2" y="464" font-family="Arial" font-size="10" transform="rotate(35 385.2,464)">Kaizen</text>
+<rect x="424.1" y="294.4" width="32.9" height="151.6" fill="#2563eb"/>
+<text x="424.1" y="464" font-family="Arial" font-size="10" transform="rotate(35 424.1,464)">Digital Checklists</text>
+<rect x="463.0" y="314.9" width="32.9" height="131.1" fill="#2563eb"/>
+<text x="463.0" y="464" font-family="Arial" font-size="10" transform="rotate(35 463.0,464)">Digital Defect Logs</text>
+<rect x="501.9" y="328.5" width="32.9" height="117.5" fill="#2563eb"/>
+<text x="501.9" y="464" font-family="Arial" font-size="10" transform="rotate(35 501.9,464)">DMAIC</text>
+<rect x="540.8" y="379.0" width="32.9" height="67.0" fill="#2563eb"/>
+<text x="540.8" y="464" font-family="Arial" font-size="10" transform="rotate(35 540.8,464)">Data Analytics</text>
+<rect x="579.7" y="400.8" width="32.9" height="45.2" fill="#2563eb"/>
+<text x="579.7" y="464" font-family="Arial" font-size="10" transform="rotate(35 579.7,464)">Supply Chain Digitiz</text>
+<rect x="618.6" y="420.2" width="32.9" height="25.8" fill="#2563eb"/>
+<text x="618.6" y="464" font-family="Arial" font-size="10" transform="rotate(35 618.6,464)">Process Automation</text>
+<rect x="657.5" y="441.2" width="32.9" height="4.8" fill="#2563eb"/>
+<text x="657.5" y="464" font-family="Arial" font-size="10" transform="rotate(35 657.5,464)">Predictive Quality A</text>
+<rect x="696.4" y="446.0" width="32.9" height="0.0" fill="#2563eb"/>
+<text x="696.4" y="464" font-family="Arial" font-size="10" transform="rotate(35 696.4,464)">Digital Twin</text>
+<rect x="735.3" y="446.0" width="32.9" height="0.0" fill="#2563eb"/>
+<text x="735.3" y="464" font-family="Arial" font-size="10" transform="rotate(35 735.3,464)">AI Decision Support</text>
+<rect x="774.2" y="446.0" width="32.9" height="0.0" fill="#2563eb"/>
+<text x="774.2" y="464" font-family="Arial" font-size="10" transform="rotate(35 774.2,464)">IoT Monitoring</text>
+<rect x="813.1" y="446.0" width="32.9" height="0.0" fill="#2563eb"/>
+<text x="813.1" y="464" font-family="Arial" font-size="10" transform="rotate(35 813.1,464)">Data-Driven QMS</text>
+</svg>

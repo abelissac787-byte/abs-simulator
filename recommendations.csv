@@ -1,0 +1,81 @@
+recommendation_id,title,category,target_digital,target_lss,implementation_cost,expected_digital_gain,expected_lss_gain,implementation_time,risk_level,complexity,technology_readiness_required,digital_skill_required,network_sensitive,scalability_value,efficiency_value,quality_value,relevant_industries
+REC-0001,5S workplace organization,5S,A;B,L1;L2,2889.68,0.053,0.972,1,0.064,0.295,0.05,0.05,False,0.809,0.829,0.302,Manufacturing
+REC-0002,Visual management boards,Visual Management,A;B,L1;L2,1590.85,0.037,0.767,3,0.13,0.248,0.02,0.02,False,0.555,0.382,0.644,Agriculture
+REC-0003,Digital transformation awareness workshops,Awareness Workshops,A,L1;L2,1110.6,0.403,0.503,1,0.096,0.295,0.05,0.05,False,0.914,0.823,0.356,
+REC-0004,Paper-based process checklists,Paper Checklists,A,L2;L3,1386.77,0.004,0.412,3,0.112,0.207,0.0,0.0,False,0.974,0.461,0.496,
+REC-0005,Kaizen improvement routines,Kaizen,A;B,L2;L3,3078.22,0.078,0.628,4,0.145,0.367,0.1,0.1,False,0.55,0.866,0.76,
+REC-0006,Manual OEE tracking,Manual OEE Tracking,A;B,L3,1805.86,0.197,0.852,3,0.142,0.249,0.1,0.08,False,0.746,0.312,0.36,
+REC-0007,DMAIC problem-solving program,DMAIC,B;C,L3;L4,3577.3,0.168,1.432,5,0.391,0.488,0.2,0.15,False,0.655,0.312,0.292,Manufacturing
+REC-0008,Digital defect logs,Digital Defect Logs,B,L2;L3,5409.38,0.686,0.526,4,0.273,0.44,0.18,0.18,True,0.643,0.647,0.443,Food Processing
+REC-0009,Spreadsheet performance tracking,Spreadsheet Tracking,B,L2;L3,995.54,0.525,0.169,2,0.217,0.243,0.12,0.12,False,0.247,0.425,0.435,Retail
+REC-0010,Digital process checklists,Digital Checklists,B;C,L3,6701.03,0.829,0.564,3,0.283,0.414,0.25,0.22,True,0.851,0.334,0.218,Food Processing;Construction
+REC-0011,Digital inventory system,Digital Inventory,A;B,L2;L3,3355.45,1.256,0.215,6,0.315,0.366,0.25,0.2,True,0.757,0.557,0.505,Retail;Agriculture
+REC-0012,Operational dashboards,Data Analytics,B;C,L3;L4,7268.9,1.091,0.395,3,0.27,0.42,0.38,0.35,True,0.97,0.927,0.76,Retail;Logistics;Services;Healthcare
+REC-0013,Automated data collection,Process Automation,B;C,L4,8886.85,1.674,0.384,4,0.46,0.545,0.42,0.36,True,0.277,0.922,0.565,Retail;Logistics;Services;Healthcare
+REC-0014,ERP utilization improvement,ERP Integration,C,L3;L4,20499.26,1.371,0.826,12,0.498,0.946,0.55,0.48,True,0.807,0.776,0.546,Manufacturing;Logistics;Services;Construction
+REC-0015,ERP-integrated QMS,Data-Driven QMS,C,L4,27191.96,1.159,1.27,10,0.516,0.565,0.52,0.42,True,0.595,0.464,0.316,Healthcare
+REC-0016,Predictive quality analytics,Predictive Quality Analytics,C;D,L4;L5,14205.49,1.449,0.719,5,0.75,0.778,0.62,0.56,True,0.477,0.673,0.218,
+REC-0017,IoT monitoring,IoT Monitoring,C;D,L3;L4,29046.86,1.506,0.641,4,0.569,0.706,0.58,0.45,True,0.95,0.657,0.579,Manufacturing;Food Processing;Logistics;Agriculture
+REC-0018,Predictive maintenance,Predictive Maintenance,D,L4;L5,15307.88,1.115,0.61,5,0.573,0.588,0.62,0.5,True,0.861,0.917,0.312,Manufacturing
+REC-0019,Digital twin pilot,Digital Twin,D,L4;L5,47917.95,1.325,0.435,7,0.77,0.918,0.78,0.64,True,0.815,0.286,0.933,Manufacturing
+REC-0020,Continuous optimization system,Continuous Optimization,D,L5,22899.2,0.78,1.011,7,0.509,0.857,0.65,0.55,True,0.847,0.454,0.962,
+REC-0021,AI-assisted decision support,AI Decision Support,D,L5,31127.73,1.515,0.491,14,0.512,0.665,0.75,0.65,True,0.548,0.994,0.913,Services
+REC-0022,Workforce digital skills training,Workforce Training,A;B;C;D,L1;L2;L3;L4;L5,5167.62,0.556,0.418,5,0.159,0.235,0.05,0.0,False,0.818,0.729,0.499,Services;Construction;Healthcare;Agriculture
+REC-0023,Supplier/customer digitization,Supply Chain Digitization,B;C;D,L3;L4,7889.33,1.385,0.192,4,0.401,0.5,0.45,0.35,True,0.865,0.323,0.343,Retail;Logistics;Construction;Agriculture
+REC-0024,5S workplace organization,5S,A;B,L1;L2,2418.33,0.105,0.608,3,0.097,0.255,0.05,0.05,False,0.977,0.601,0.315,Manufacturing
+REC-0025,Visual management boards,Visual Management,A;B,L1;L2,630.66,0.023,0.409,1,0.057,0.191,0.02,0.02,False,0.755,0.665,0.36,Agriculture
+REC-0026,Digital transformation awareness workshops,Awareness Workshops,A,L1;L2,3553.61,0.373,0.546,2,0.067,0.142,0.05,0.05,False,0.942,0.518,0.441,
+REC-0027,Paper-based process checklists,Paper Checklists,A,L2;L3,1428.31,0.053,0.732,2,0.141,0.084,0.0,0.0,False,0.644,0.707,0.285,
+REC-0028,Kaizen improvement routines,Kaizen,A;B,L2;L3,1761.36,0.113,1.13,3,0.219,0.433,0.1,0.1,False,0.843,0.574,0.828,
+REC-0029,Manual OEE tracking,Manual OEE Tracking,A;B,L3,951.73,0.095,0.865,2,0.117,0.307,0.1,0.08,False,0.685,0.894,0.682,
+REC-0030,DMAIC problem-solving program,DMAIC,B;C,L3;L4,7832.0,0.106,1.241,7,0.356,0.61,0.2,0.15,False,0.563,0.398,0.389,Manufacturing
+REC-0031,Digital defect logs,Digital Defect Logs,B,L2;L3,5828.48,0.858,0.342,5,0.239,0.294,0.18,0.18,True,0.86,0.448,0.315,Food Processing
+REC-0032,Spreadsheet performance tracking,Spreadsheet Tracking,B,L2;L3,3755.01,0.416,0.185,1,0.105,0.211,0.12,0.12,False,0.217,0.244,0.34,Retail
+REC-0033,Digital process checklists,Digital Checklists,B;C,L3,2563.0,0.846,0.522,5,0.214,0.441,0.25,0.22,True,0.9,0.881,0.235,Food Processing;Construction
+REC-0034,Digital inventory system,Digital Inventory,A;B,L2;L3,4224.23,0.916,0.162,4,0.334,0.445,0.25,0.2,True,0.239,0.499,0.619,Retail;Agriculture
+REC-0035,Operational dashboards,Data Analytics,B;C,L3;L4,4770.9,1.233,0.271,5,0.274,0.667,0.38,0.35,True,0.922,0.984,0.842,Retail;Logistics;Services;Healthcare
+REC-0036,Automated data collection,Process Automation,B;C,L4,17361.38,1.396,0.384,9,0.334,0.638,0.42,0.36,True,0.611,0.886,0.57,Retail;Logistics;Services;Healthcare
+REC-0037,ERP utilization improvement,ERP Integration,C,L3;L4,28173.76,1.722,0.623,6,0.63,0.778,0.55,0.48,True,0.386,0.494,0.493,Manufacturing;Logistics;Services;Construction
+REC-0038,ERP-integrated QMS,Data-Driven QMS,C,L4,18497.37,1.016,1.299,6,0.469,0.882,0.52,0.42,True,0.933,0.585,0.463,Healthcare
+REC-0039,Predictive quality analytics,Predictive Quality Analytics,C;D,L4;L5,27598.48,1.671,1.057,6,0.593,0.795,0.62,0.56,True,0.431,0.788,0.362,
+REC-0040,IoT monitoring,IoT Monitoring,C;D,L3;L4,22980.36,1.904,0.316,9,0.626,0.556,0.58,0.45,True,0.781,0.268,0.949,Manufacturing;Food Processing;Logistics;Agriculture
+REC-0041,Predictive maintenance,Predictive Maintenance,D,L4;L5,12003.9,1.617,0.75,8,0.724,0.874,0.62,0.5,True,0.957,0.403,0.672,Manufacturing
+REC-0042,Digital twin pilot,Digital Twin,D,L4;L5,23132.66,1.909,0.26,11,0.729,0.872,0.78,0.64,True,0.573,0.618,0.811,Manufacturing
+REC-0043,Continuous optimization system,Continuous Optimization,D,L5,47367.52,1.144,1.04,6,0.401,0.593,0.65,0.55,True,0.27,0.726,0.535,
+REC-0044,AI-assisted decision support,AI Decision Support,D,L5,56264.71,1.671,0.534,14,0.835,0.902,0.75,0.65,True,0.416,0.491,0.452,Services
+REC-0045,Workforce digital skills training,Workforce Training,A;B;C;D,L1;L2;L3;L4;L5,2035.34,0.259,0.431,3,0.133,0.347,0.05,0.0,False,0.642,0.949,0.824,Services;Construction;Healthcare;Agriculture
+REC-0046,Supplier/customer digitization,Supply Chain Digitization,B;C;D,L3;L4,15587.39,1.07,0.445,7,0.601,0.84,0.45,0.35,True,0.295,0.88,0.71,Retail;Logistics;Construction;Agriculture
+REC-0047,5S workplace organization,5S,A;B,L1;L2,1129.19,0.071,0.877,2,0.118,0.265,0.05,0.05,False,0.436,0.567,0.554,Manufacturing
+REC-0048,Visual management boards,Visual Management,A;B,L1;L2,1264.24,0.092,0.702,1,0.055,0.279,0.02,0.02,False,0.903,0.427,0.87,Agriculture
+REC-0049,Digital transformation awareness workshops,Awareness Workshops,A,L1;L2,1251.18,0.45,0.516,1,0.062,0.281,0.05,0.05,False,0.223,0.393,0.314,
+REC-0050,Paper-based process checklists,Paper Checklists,A,L2;L3,1975.86,0.016,0.714,2,0.109,0.086,0.0,0.0,False,0.204,0.241,0.685,
+REC-0051,Kaizen improvement routines,Kaizen,A;B,L2;L3,4405.93,0.086,1.06,2,0.26,0.432,0.1,0.1,False,0.818,0.758,0.87,
+REC-0052,Manual OEE tracking,Manual OEE Tracking,A;B,L3,1016.44,0.108,0.512,2,0.161,0.359,0.1,0.08,False,0.704,0.881,0.324,
+REC-0053,DMAIC problem-solving program,DMAIC,B;C,L3;L4,11213.52,0.079,1.117,3,0.445,0.533,0.2,0.15,False,0.244,0.693,0.234,Manufacturing
+REC-0054,Digital defect logs,Digital Defect Logs,B,L2;L3,6574.39,0.805,0.369,4,0.138,0.305,0.18,0.18,True,0.984,0.567,0.827,Food Processing
+REC-0055,Spreadsheet performance tracking,Spreadsheet Tracking,B,L2;L3,2872.87,0.579,0.153,1,0.128,0.336,0.12,0.12,False,0.76,0.719,0.952,Retail
+REC-0056,Digital process checklists,Digital Checklists,B;C,L3,3209.39,0.804,0.412,5,0.245,0.333,0.25,0.22,True,0.307,0.422,0.444,Food Processing;Construction
+REC-0057,Digital inventory system,Digital Inventory,A;B,L2;L3,6565.08,1.178,0.259,7,0.29,0.385,0.25,0.2,True,0.671,0.454,0.229,Retail;Agriculture
+REC-0058,Operational dashboards,Data Analytics,B;C,L3;L4,8730.0,0.982,0.34,5,0.435,0.572,0.38,0.35,True,0.762,0.718,0.722,Retail;Logistics;Services;Healthcare
+REC-0059,Automated data collection,Process Automation,B;C,L4,9717.53,1.519,0.315,4,0.53,0.576,0.42,0.36,True,0.61,0.789,0.909,Retail;Logistics;Services;Healthcare
+REC-0060,ERP utilization improvement,ERP Integration,C,L3;L4,50684.4,1.579,0.788,9,0.772,0.739,0.55,0.48,True,0.87,0.595,0.293,Manufacturing;Logistics;Services;Construction
+REC-0061,ERP-integrated QMS,Data-Driven QMS,C,L4,11089.72,1.339,0.794,5,0.484,0.611,0.52,0.42,True,0.451,0.794,0.212,Healthcare
+REC-0062,Predictive quality analytics,Predictive Quality Analytics,C;D,L4;L5,36642.38,1.678,0.861,7,0.441,0.784,0.62,0.56,True,0.296,0.492,0.967,
+REC-0063,IoT monitoring,IoT Monitoring,C;D,L3;L4,29895.68,1.811,0.405,9,0.667,0.667,0.58,0.45,True,0.713,0.209,0.367,Manufacturing;Food Processing;Logistics;Agriculture
+REC-0064,Predictive maintenance,Predictive Maintenance,D,L4;L5,21889.75,0.981,0.433,10,0.748,0.946,0.62,0.5,True,0.645,0.871,0.992,Manufacturing
+REC-0065,Digital twin pilot,Digital Twin,D,L4;L5,25646.18,1.715,0.337,9,0.812,0.83,0.78,0.64,True,0.575,0.321,0.345,Manufacturing
+REC-0066,Continuous optimization system,Continuous Optimization,D,L5,52005.46,0.786,0.801,5,0.476,0.731,0.65,0.55,True,0.669,0.595,0.267,
+REC-0067,AI-assisted decision support,AI Decision Support,D,L5,28670.71,1.844,0.701,11,0.735,0.902,0.75,0.65,True,0.246,0.493,0.632,Services
+REC-0068,Workforce digital skills training,Workforce Training,A;B;C;D,L1;L2;L3;L4;L5,2993.82,0.538,0.295,4,0.206,0.38,0.05,0.0,False,0.604,0.928,0.67,Services;Construction;Healthcare;Agriculture
+REC-0069,Supplier/customer digitization,Supply Chain Digitization,B;C;D,L3;L4,23005.49,1.04,0.275,9,0.344,0.613,0.45,0.35,True,0.934,0.705,0.342,Retail;Logistics;Construction;Agriculture
+REC-0070,5S workplace organization,5S,A;B,L1;L2,1714.91,0.023,0.514,2,0.189,0.19,0.05,0.05,False,0.446,0.679,0.206,Manufacturing
+REC-0071,Visual management boards,Visual Management,A;B,L1;L2,1211.65,0.07,0.635,3,0.127,0.186,0.02,0.02,False,0.809,0.923,0.777,Agriculture
+REC-0072,Digital transformation awareness workshops,Awareness Workshops,A,L1;L2,4078.6,0.391,0.597,2,0.065,0.252,0.05,0.05,False,0.552,0.642,0.723,
+REC-0073,Paper-based process checklists,Paper Checklists,A,L2;L3,2342.65,0.079,0.465,3,0.12,0.139,0.0,0.0,False,0.299,0.233,0.822,
+REC-0074,Kaizen improvement routines,Kaizen,A;B,L2;L3,3158.8,0.198,0.829,4,0.296,0.303,0.1,0.1,False,0.835,0.268,0.644,
+REC-0075,Manual OEE tracking,Manual OEE Tracking,A;B,L3,3225.97,0.209,0.861,2,0.14,0.192,0.1,0.08,False,0.287,0.74,0.771,
+REC-0076,DMAIC problem-solving program,DMAIC,B;C,L3;L4,11624.07,0.18,1.492,3,0.396,0.365,0.2,0.15,False,0.388,0.698,0.887,Manufacturing
+REC-0077,Digital defect logs,Digital Defect Logs,B,L2;L3,1824.3,0.707,0.571,4,0.2,0.519,0.18,0.18,True,0.737,0.39,0.882,Food Processing
+REC-0078,Spreadsheet performance tracking,Spreadsheet Tracking,B,L2;L3,1978.9,0.691,0.189,1,0.174,0.287,0.12,0.12,False,0.42,0.909,0.35,Retail
+REC-0079,Digital process checklists,Digital Checklists,B;C,L3,2776.72,0.721,0.537,3,0.35,0.383,0.25,0.22,True,0.526,0.309,0.66,Food Processing;Construction
+REC-0080,Digital inventory system,Digital Inventory,A;B,L2;L3,11977.01,1.241,0.249,6,0.286,0.595,0.25,0.2,True,0.598,0.307,0.492,Retail;Agriculture

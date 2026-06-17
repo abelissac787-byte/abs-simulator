@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>DARMM ABS Simulator Dashboard</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 32px; color: #202124; background: #f7f8fa; }
+    h1, h2 { margin-bottom: 12px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin: 20px 0; }
+    .card { background: white; border: 1px solid #dde1e6; border-radius: 8px; padding: 16px; }
+    .label { color: #5f6368; font-size: 13px; }
+    .value { font-size: 28px; font-weight: 700; margin-top: 8px; }
+    section { background: white; border: 1px solid #dde1e6; border-radius: 8px; margin: 18px 0; padding: 14px; }
+    img { max-width: 100%; height: auto; display: block; }
+    table { border-collapse: collapse; width: 100%; background: white; }
+    th, td { border: 1px solid #dde1e6; padding: 8px; text-align: left; }
+  </style>
+</head>
+<body>
+  <h1>DARMM-Calibrated ABS Simulator V2</h1>
+  <p>Standalone synthetic research dashboard for Digital Maturity x Lean Six Sigma Maturity forecasting. No production DARMM systems are accessed.</p>
+  <div class="grid">
+    <div class="card"><div class="label">Composite Maturity</div><div class="value">71.6552</div></div><div class="card"><div class="label">Digital Improvement</div><div class="value">0.97</div></div><div class="card"><div class="label">LSS Improvement</div><div class="value">1.97</div></div><div class="card"><div class="label">Target Probability</div><div class="value">0.43</div></div><div class="card"><div class="label">Adoption Rate</div><div class="value">0.2256</div></div><div class="card"><div class="label">Budget Utilization</div><div class="value">0.9085</div></div>
+  </div>
+  <h2>Visualizations</h2>
+  <section><img src="maturity_growth_curve.svg" alt="maturity_growth_curve"></section>
+<section><img src="maturity_distribution.svg" alt="maturity_distribution"></section>
+<section><img src="maturity_transition_heatmap.svg" alt="maturity_transition_heatmap"></section>
+<section><img src="adoption_histogram.svg" alt="adoption_histogram"></section>
+<section><img src="agent_comparison.svg" alt="agent_comparison"></section>
+<section><img src="darmm_matrix_evolution.svg" alt="darmm_matrix_evolution"></section>
+<section><img src="scenario_comparison.svg" alt="scenario_comparison"></section>
+  <h2>Scenario Comparison</h2>
+  <table border="1" class="dataframe table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>scenario</th>
+      <th>average_composite_maturity</th>
+      <th>average_digital_level_improvement</th>
+      <th>average_lss_level_improvement</th>
+      <th>probability_reaching_target</th>
+      <th>adoption_rate</th>
+      <th>budget_utilization_ratio</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>industry_4_0_incentive_program</td>
+      <td>80.1625</td>
+      <td>1.37</td>
+      <td>2.43</td>
+      <td>0.58</td>
+      <td>0.2658</td>
+      <td>0.8917</td>
+    </tr>
+    <tr>
+      <td>rapid_technology_adoption</td>
+      <td>78.8813</td>
+      <td>1.33</td>
+      <td>2.26</td>
+      <td>0.55</td>
+      <td>0.2348</td>
+      <td>0.8931</td>
+    </tr>
+    <tr>
+      <td>national_digitalization_push</td>
+      <td>78.2009</td>
+      <td>1.28</td>
+      <td>2.34</td>
+      <td>0.56</td>
+      <td>0.2506</td>
+      <td>0.8955</td>
+    </tr>
+    <tr>
+      <td>technology_vendor_boom</td>
+      <td>78.0071</td>
+      <td>1.29</td>
+      <td>2.32</td>
+      <td>0.55</td>
+      <td>0.2408</td>
+      <td>0.9009</td>
+    </tr>
+    <tr>
+      <td>market_expansion_opportunities</td>
+      <td>76.8950</td>
+      <td>1.20</td>
+      <td>2.26</td>
+      <td>0.54</td>
+      <td>0.2306</td>
+      <td>0.8878</td>
+    </tr>
+    <tr>
+      <td>increased_government_funding</td>
+      <td>76.7916</td>
+      <td>1.24</td>
+      <td>2.28</td>
+      <td>0.54</td>
+      <td>0.2790</td>
+      <td>0.8973</td>
+    </tr>
+    <tr>
+      <td>baseline</td>
+      <td>71.6552</td>
+      <td>0.97</td>
+      <td>1.97</td>
+      <td>0.43</td>
+      <td>0.2256</td>
+      <td>0.9085</td>
+    </tr>
+    <tr>
+      <td>supply_chain_disruptions</td>
+      <td>67.1581</td>
+      <td>0.86</td>
+      <td>1.79</td>
+      <td>0.33</td>
+      <td>0.1915</td>
+      <td>0.9037</td>
+    </tr>
+    <tr>
+      <td>economic_downturn</td>
+      <td>64.2922</td>
+      <td>0.69</td>
+      <td>1.69</td>
+      <td>0.32</td>
+      <td>0.1840</td>
+      <td>0.9110</td>
+    </tr>
+    <tr>
+      <td>workforce_shortages</td>
+      <td>63.0954</td>
+      <td>0.66</td>
+      <td>1.59</td>
+      <td>0.24</td>
+      <td>0.2135</td>
+      <td>0.9058</td>
+    </tr>
+    <tr>
+      <td>skilled_labor_crisis</td>
+      <td>58.9442</td>
+      <td>0.59</td>
+      <td>1.38</td>
+      <td>0.22</td>
+      <td>0.2050</td>
+      <td>0.9123</td>
+    </tr>
+  </tbody>
+</table>
+</body>
+</html>

@@ -1,0 +1,12 @@
+scenario,average_composite_maturity,average_digital_level_improvement,average_lss_level_improvement,probability_reaching_target,adoption_rate,budget_utilization_ratio
+industry_4_0_incentive_program,80.1625,1.37,2.43,0.58,0.2658,0.8917
+rapid_technology_adoption,78.8813,1.33,2.26,0.55,0.2348,0.8931
+national_digitalization_push,78.2009,1.28,2.34,0.56,0.2506,0.8955
+technology_vendor_boom,78.0071,1.29,2.32,0.55,0.2408,0.9009
+market_expansion_opportunities,76.895,1.2,2.26,0.54,0.2306,0.8878
+increased_government_funding,76.7916,1.24,2.28,0.54,0.279,0.8973
+baseline,71.6552,0.97,1.97,0.43,0.2256,0.9085
+supply_chain_disruptions,67.1581,0.86,1.79,0.33,0.1915,0.9037
+economic_downturn,64.2922,0.69,1.69,0.32,0.184,0.911
+workforce_shortages,63.0954,0.66,1.59,0.24,0.2135,0.9058
+skilled_labor_crisis,58.9442,0.59,1.38,0.22,0.205,0.9123
